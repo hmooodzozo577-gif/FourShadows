@@ -1,0 +1,356 @@
+{
+  "id": "cutscene_opening",
+  "skippable": true,
+  "music": "mus_cutscene_opening",
+  "totalDuration": 35.0,
+  "textStyle": {
+    "font": "body",
+    "size": "body_l",
+    "color": "paper",
+    "position": "bottom_centre",
+    "fadeIn": 0.4,
+    "fadeOut": 0.3,
+    "startAt": 0.6
+  },
+  "skip": {
+    "hold": 1.0,
+    "prompt": "Hold any key to skip",
+    "glyphs": [
+      "ui_glyph_key_space",
+      "ui_glyph_pad_a"
+    ]
+  },
+  "transitions": {
+    "ink_wipe": "B7 motion inkWipe 0.6 s",
+    "crossfade": "0.5 s",
+    "cut": "no transition",
+    "fade_to_black": "0.8 s, then the title screen"
+  },
+  "notes": "camera = [x offset as a fraction of the width, y offset as a fraction of the height, zoom]. The ambience cue amb_forest_dusk plays under p01 only and fades with it. p07 has no text: the logo is the title card.",
+  "panels": [
+    {
+      "id": "p01",
+      "art": "art/story/cutscene_opening_01.svg",
+      "duration": 5.5,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "to": [
+          0.03,
+          -0.01,
+          1.07
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.15
+        }
+      ],
+      "text": "Dusk. Our master trained his four apprentices.",
+      "sfx": [
+        {
+          "t": 0.0,
+          "id": "amb_forest_dusk"
+        },
+        {
+          "t": 1.6,
+          "id": "sfx_sword_swing"
+        },
+        {
+          "t": 2.4,
+          "id": "sfx_giant_block_hit"
+        },
+        {
+          "t": 3.4,
+          "id": "sfx_guns_reload"
+        }
+      ],
+      "transitionOut": "crossfade"
+    },
+    {
+      "id": "p02",
+      "art": "art/story/cutscene_opening_02.svg",
+      "duration": 4.5,
+      "camera": {
+        "from": [
+          -0.02,
+          0.0,
+          1.06
+        ],
+        "to": [
+          0.02,
+          0.0,
+          1.1
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.15
+        }
+      ],
+      "text": "Each learned a different way to fight.",
+      "sfx": [
+        {
+          "t": 1.0,
+          "id": "sfx_giant_kanabo_whoosh"
+        }
+      ],
+      "transitionOut": "ink_wipe"
+    },
+    {
+      "id": "p03",
+      "art": "art/story/cutscene_opening_03.svg",
+      "duration": 5.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.02,
+          1.12
+        ],
+        "to": [
+          0.0,
+          -0.02,
+          1.0
+        ],
+        "ease": "out"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.15
+        }
+      ],
+      "text": "Then the Ninja Lord's shadows came.",
+      "sfx": [
+        {
+          "t": 0.2,
+          "id": "sfx_boss_teleport"
+        },
+        {
+          "t": 0.9,
+          "id": "sfx_enemy_alert"
+        },
+        {
+          "t": 2.2,
+          "id": "sfx_enemy_arrow_draw"
+        },
+        {
+          "t": 3.4,
+          "id": "sfx_enemy_swing"
+        }
+      ],
+      "transitionOut": "cut"
+    },
+    {
+      "id": "p04",
+      "art": "art/story/cutscene_opening_04.svg",
+      "duration": 5.0,
+      "camera": {
+        "from": [
+          0.02,
+          0.0,
+          1.0
+        ],
+        "to": [
+          -0.03,
+          0.01,
+          1.12
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.15
+        }
+      ],
+      "text": "Our master fell to the Lord's finest blade.",
+      "sfx": [
+        {
+          "t": 0.0,
+          "id": "sfx_boss_strike"
+        },
+        {
+          "t": 0.6,
+          "id": "sfx_world_bridge_collapse"
+        },
+        {
+          "t": 2.5,
+          "id": "sfx_boss_intro_gong"
+        }
+      ],
+      "transitionOut": "ink_wipe"
+    },
+    {
+      "id": "p05",
+      "art": "art/story/cutscene_opening_05.svg",
+      "duration": 4.5,
+      "camera": {
+        "from": [
+          0.03,
+          0.0,
+          1.08
+        ],
+        "to": [
+          -0.03,
+          0.0,
+          1.08
+        ],
+        "ease": "linear"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.15
+        }
+      ],
+      "text": "They carried him off into the night.",
+      "sfx": [
+        {
+          "t": 0.4,
+          "id": "sfx_movement_footstep_grass"
+        },
+        {
+          "t": 1.3,
+          "id": "sfx_movement_footstep_grass"
+        },
+        {
+          "t": 2.2,
+          "id": "sfx_movement_footstep_grass"
+        }
+      ],
+      "transitionOut": "crossfade"
+    },
+    {
+      "id": "p06",
+      "art": "art/story/cutscene_opening_06.svg",
+      "duration": 5.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.03,
+          1.15
+        ],
+        "to": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.15
+        }
+      ],
+      "text": "We swore to bring him home before dawn.",
+      "sfx": [
+        {
+          "t": 2.0,
+          "id": "sfx_ui_banner_stamp"
+        }
+      ],
+      "transitionOut": "ink_wipe"
+    },
+    {
+      "id": "p07",
+      "art": "art/story/cutscene_opening_07.svg",
+      "duration": 5.5,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.04
+        ],
+        "to": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ease": "out"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.2
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.05
+        }
+      ],
+      "text": null,
+      "sfx": [
+        {
+          "t": 0.3,
+          "id": "sfx_ui_banner_stamp"
+        },
+        {
+          "t": 0.3,
+          "id": "sfx_boss_intro_gong"
+        }
+      ],
+      "transitionOut": "fade_to_black"
+    }
+  ]
+}

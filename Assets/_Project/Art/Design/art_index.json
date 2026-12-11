@@ -1,0 +1,8184 @@
+{
+ "note": "Made by Tools/art/build_design_art.py from DesignHandoff; do not edit.",
+ "sources": {
+  "art/keyart/keyart_cover_a4.svg": {
+   "id": "art_keyart_cover_a4",
+   "package": "P0",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/keyart/keyart_main_1920x1080.svg": {
+   "id": "art_keyart_main_1920x1080",
+   "package": "P0",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_app.svg": {
+   "id": "icon_app",
+   "package": "P0",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/logo_ar_dark.svg": {
+   "id": "ui_logo_ar_dark",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/logo_ar_light.svg": {
+   "id": "ui_logo_ar_light",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/logo_dark.svg": {
+   "id": "ui_logo_dark",
+   "package": "P0",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/logo_light.svg": {
+   "id": "ui_logo_light",
+   "package": "P0",
+   "version": "2.0",
+   "status": "final"
+  },
+  "review/style_guide.html": {
+   "id": "review_style_guide",
+   "package": "P0",
+   "version": "2.2",
+   "status": "final"
+  },
+  "style/fonts.json": {
+   "id": "style_fonts",
+   "package": "P0",
+   "version": "2.2",
+   "status": "final"
+  },
+  "style/fonts/bebas_neue/BebasNeue-Regular.ttf": {
+   "id": "style_font_bebas_neue_regular",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/bebas_neue/OFL.txt": {
+   "id": "style_font_bebas_neue_ofl",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/inter/Inter-Bold.ttf": {
+   "id": "style_font_inter_bold",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/inter/Inter-Regular.ttf": {
+   "id": "style_font_inter_regular",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/inter/Inter-SemiBold.ttf": {
+   "id": "style_font_inter_semibold",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/inter/OFL.txt": {
+   "id": "style_font_inter_ofl",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/noto_kufi_arabic/NotoKufiArabic-Bold.ttf": {
+   "id": "style_font_noto_kufi_arabic_bold",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/noto_kufi_arabic/NotoKufiArabic-Regular.ttf": {
+   "id": "style_font_noto_kufi_arabic_regular",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/noto_kufi_arabic/OFL.txt": {
+   "id": "style_font_noto_kufi_arabic_ofl",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/yuji_syuku/OFL.txt": {
+   "id": "style_font_yuji_syuku_ofl",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/fonts/yuji_syuku/YujiSyuku-Regular.ttf": {
+   "id": "style_font_yuji_syuku_regular",
+   "package": "P0",
+   "version": "1.0",
+   "status": "final"
+  },
+  "style/tokens.json": {
+   "id": "style_tokens",
+   "package": "P0",
+   "version": "2.0",
+   "status": "final"
+  },
+  "bundle_P0.html": {
+   "id": "bundle_p0",
+   "package": "P0",
+   "version": "1.1",
+   "status": "final"
+  },
+  "art/bosses/boss_finest_ninja_arena.svg": {
+   "id": "boss_finest_ninja_arena",
+   "package": "P1",
+   "version": "2.0",
+   "status": "final"
+  },
+  "levels/L0_gym.meta.json": {
+   "id": "L0_gym_meta",
+   "package": "P1",
+   "version": "2.0",
+   "status": "final"
+  },
+  "levels/L0_gym.txt": {
+   "id": "L0_gym_map",
+   "package": "P1",
+   "version": "2.0",
+   "status": "final"
+  },
+  "levels/L0_gym_design.md": {
+   "id": "L0_gym_design",
+   "package": "P1",
+   "version": "2.1",
+   "status": "final"
+  },
+  "levels/L1_forest.meta.json": {
+   "id": "L1_forest_meta",
+   "package": "P1",
+   "version": "2.1",
+   "status": "final"
+  },
+  "levels/L1_forest.txt": {
+   "id": "L1_forest_map",
+   "package": "P1",
+   "version": "2.1",
+   "status": "final"
+  },
+  "levels/L1_forest_design.md": {
+   "id": "L1_forest_design",
+   "package": "P1",
+   "version": "2.1",
+   "status": "final"
+  },
+  "review/level_viewer.html": {
+   "id": "review_level_viewer",
+   "package": "P1",
+   "version": "2.1",
+   "status": "final"
+  },
+  "specs/bosses/boss_finest_ninja.json": {
+   "id": "spec_boss_finest_ninja",
+   "package": "P1",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/enemies/enemy_archer.json": {
+   "id": "spec_enemy_archer",
+   "package": "P1",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/enemies/enemy_swordsman.json": {
+   "id": "spec_enemy_swordsman",
+   "package": "P1",
+   "version": "2.0",
+   "status": "final"
+  },
+  "bundle_P1.html": {
+   "id": "bundle_p1",
+   "package": "P1",
+   "version": "1.1",
+   "status": "final"
+  },
+  "art/bosses/boss_finest_ninja.svg": {
+   "id": "boss_finest_ninja",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/characters/ninja_giant.svg": {
+   "id": "ninja_giant",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/characters/ninja_guns.svg": {
+   "id": "ninja_guns",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/characters/ninja_smoke.svg": {
+   "id": "ninja_smoke",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/characters/ninja_sword.svg": {
+   "id": "ninja_sword",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/enemies/enemy_archer.svg": {
+   "id": "enemy_archer",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/enemies/enemy_swordsman.svg": {
+   "id": "enemy_swordsman",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_giant_primary.svg": {
+   "id": "icon_giant_primary",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_giant_resource.svg": {
+   "id": "icon_giant_resource",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_giant_special.svg": {
+   "id": "icon_giant_special",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_guns_primary.svg": {
+   "id": "icon_guns_primary",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_guns_resource.svg": {
+   "id": "icon_guns_resource",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_guns_special.svg": {
+   "id": "icon_guns_special",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_smoke_primary.svg": {
+   "id": "icon_smoke_primary",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_smoke_resource.svg": {
+   "id": "icon_smoke_resource",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_smoke_special.svg": {
+   "id": "icon_smoke_special",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_squad_fallen.svg": {
+   "id": "icon_squad_fallen",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_squad_giant.svg": {
+   "id": "icon_squad_giant",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_squad_guns.svg": {
+   "id": "icon_squad_guns",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_squad_smoke.svg": {
+   "id": "icon_squad_smoke",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_squad_sword.svg": {
+   "id": "icon_squad_sword",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_sword_primary.svg": {
+   "id": "icon_sword_primary",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_sword_resource.svg": {
+   "id": "icon_sword_resource",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_sword_special.svg": {
+   "id": "icon_sword_special",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/portrait_ninja_giant.svg": {
+   "id": "portrait_ninja_giant",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/portrait_ninja_guns.svg": {
+   "id": "portrait_ninja_guns",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/portrait_ninja_smoke.svg": {
+   "id": "portrait_ninja_smoke",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/portrait_ninja_sword.svg": {
+   "id": "portrait_ninja_sword",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "review/animation_lab.html": {
+   "id": "review_animation_lab",
+   "package": "P2",
+   "version": "2.1",
+   "status": "final"
+  },
+  "review/character_sheet.html": {
+   "id": "review_character_sheet",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/boss_finest_ninja.anim.json": {
+   "id": "anim_boss_finest_ninja",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/enemy_archer.anim.json": {
+   "id": "anim_enemy_archer",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/enemy_swordsman.anim.json": {
+   "id": "anim_enemy_swordsman",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/ninja_base.anim.json": {
+   "id": "anim_ninja_base",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/ninja_giant.anim.json": {
+   "id": "anim_ninja_giant",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/ninja_guns.anim.json": {
+   "id": "anim_ninja_guns",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/ninja_smoke.anim.json": {
+   "id": "anim_ninja_smoke",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/anim/ninja_sword.anim.json": {
+   "id": "anim_ninja_sword",
+   "package": "P2",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/balance.json": {
+   "id": "spec_balance",
+   "package": "P2",
+   "version": "1.0",
+   "status": "final"
+  },
+  "bundle_P2.html": {
+   "id": "bundle_p2",
+   "package": "P2",
+   "version": "1.1",
+   "status": "final"
+  },
+  "art/backgrounds/L1_bg_far.svg": {
+   "id": "L1_bg_far",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/backgrounds/L1_bg_mid.svg": {
+   "id": "L1_bg_mid",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/backgrounds/L1_bg_near.svg": {
+   "id": "L1_bg_near",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/backgrounds/L1_bg_sky.svg": {
+   "id": "L1_bg_sky",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/backgrounds/L1_fg.svg": {
+   "id": "L1_fg",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_archer_watch_platform.svg": {
+   "id": "L1_archer_watch_platform",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_arena_gate_closed.svg": {
+   "id": "L1_arena_gate_closed",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_arena_gate_open.svg": {
+   "id": "L1_arena_gate_open",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bamboo_large.svg": {
+   "id": "L1_bamboo_large",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bamboo_medium.svg": {
+   "id": "L1_bamboo_medium",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bamboo_small.svg": {
+   "id": "L1_bamboo_small",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bamboo_spikes.svg": {
+   "id": "L1_bamboo_spikes",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bridge_plank.svg": {
+   "id": "L1_bridge_plank",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bridge_plank_debris_1.svg": {
+   "id": "L1_bridge_plank_debris_1",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bridge_plank_debris_2.svg": {
+   "id": "L1_bridge_plank_debris_2",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_bridge_plank_debris_3.svg": {
+   "id": "L1_bridge_plank_debris_3",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_checkpoint_lantern_lit.svg": {
+   "id": "L1_checkpoint_lantern_lit",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_checkpoint_lantern_unlit.svg": {
+   "id": "L1_checkpoint_lantern_unlit",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_pickup_glow_orb.svg": {
+   "id": "L1_pickup_glow_orb",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_pickup_glow_scroll.svg": {
+   "id": "L1_pickup_glow_scroll",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_pickup_orb.svg": {
+   "id": "L1_pickup_orb",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_pickup_scroll.svg": {
+   "id": "L1_pickup_scroll",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_raft_platform.svg": {
+   "id": "L1_raft_platform",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_rock_1.svg": {
+   "id": "L1_rock_1",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_rock_2.svg": {
+   "id": "L1_rock_2",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_rope_post.svg": {
+   "id": "L1_rope_post",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_signpost.svg": {
+   "id": "L1_signpost",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_swinging_log.svg": {
+   "id": "L1_swinging_log",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_torii_gate.svg": {
+   "id": "L1_torii_gate",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/props/L1/L1_training_dummy.svg": {
+   "id": "L1_training_dummy",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/tiles/L1_edgecaps.svg": {
+   "id": "L1_edgecaps",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/tiles/L1_tileset.svg": {
+   "id": "L1_tileset",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_pickup_orb.svg": {
+   "id": "icon_pickup_orb",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_pickup_scroll.svg": {
+   "id": "icon_pickup_scroll",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "review/l1_mockup.html": {
+   "id": "review_l1_mockup",
+   "package": "P3",
+   "version": "2.0",
+   "status": "final"
+  },
+  "bundle_P3.html": {
+   "id": "bundle_p3",
+   "package": "P3",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_01.svg": {
+   "id": "story_cutscene_opening_01",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_02.svg": {
+   "id": "story_cutscene_opening_02",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_03.svg": {
+   "id": "story_cutscene_opening_03",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_04.svg": {
+   "id": "story_cutscene_opening_04",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_05.svg": {
+   "id": "story_cutscene_opening_05",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_06.svg": {
+   "id": "story_cutscene_opening_06",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/story/cutscene_opening_07.svg": {
+   "id": "story_cutscene_opening_07",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/button_disabled.svg": {
+   "id": "ui_button_disabled",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/button_normal.svg": {
+   "id": "ui_button_normal",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/button_pressed.svg": {
+   "id": "ui_button_pressed",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/button_selected.svg": {
+   "id": "ui_button_selected",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/frame_banner.svg": {
+   "id": "ui_frame_banner",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/frame_panel.svg": {
+   "id": "ui_frame_panel",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/frame_prompt.svg": {
+   "id": "ui_frame_prompt",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_a.svg": {
+   "id": "ui_glyph_key_a",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_d.svg": {
+   "id": "ui_glyph_key_d",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_down.svg": {
+   "id": "ui_glyph_key_down",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_esc.svg": {
+   "id": "ui_glyph_key_esc",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_j.svg": {
+   "id": "ui_glyph_key_j",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_k.svg": {
+   "id": "ui_glyph_key_k",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_left.svg": {
+   "id": "ui_glyph_key_left",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_r.svg": {
+   "id": "ui_glyph_key_r",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_right.svg": {
+   "id": "ui_glyph_key_right",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/glyph_key_space.svg": {
+   "id": "ui_glyph_key_space",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_mouse_left.svg": {
+   "id": "ui_glyph_mouse_left",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/glyph_mouse_right.svg": {
+   "id": "ui_glyph_mouse_right",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_a.svg": {
+   "id": "ui_glyph_pad_a",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_b.svg": {
+   "id": "ui_glyph_pad_b",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_ls.svg": {
+   "id": "ui_glyph_pad_ls",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_rb.svg": {
+   "id": "ui_glyph_pad_rb",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_start.svg": {
+   "id": "ui_glyph_pad_start",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_x.svg": {
+   "id": "ui_glyph_pad_x",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/glyph_pad_y.svg": {
+   "id": "ui_glyph_pad_y",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/hud_bar_fill.svg": {
+   "id": "ui_hud_bar_fill",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_bar_frame.svg": {
+   "id": "ui_hud_bar_frame",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_boss_divider.svg": {
+   "id": "ui_hud_boss_divider",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_boss_frame.svg": {
+   "id": "ui_hud_boss_frame",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_pip_off.svg": {
+   "id": "ui_hud_pip_off",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_pip_on.svg": {
+   "id": "ui_hud_pip_on",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_ring_fill.svg": {
+   "id": "ui_hud_ring_fill",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/hud_ring_track.svg": {
+   "id": "ui_hud_ring_track",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/icon_audio.svg": {
+   "id": "icon_audio",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_back.svg": {
+   "id": "icon_back",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_confirm.svg": {
+   "id": "icon_confirm",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_controller.svg": {
+   "id": "icon_controller",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_keyboard.svg": {
+   "id": "icon_keyboard",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/icon_settings.svg": {
+   "id": "icon_settings",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/stamp_fallen.svg": {
+   "id": "ui_stamp_fallen",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "art/ui/ui_slider.svg": {
+   "id": "ui_ui_slider",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/ui_slider_knob.svg": {
+   "id": "ui_ui_slider_knob",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/ui_toggle_off.svg": {
+   "id": "ui_ui_toggle_off",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/ui/ui_toggle_on.svg": {
+   "id": "ui_ui_toggle_on",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "art/vfx/tex_ember.svg": {
+   "id": "tex_ember",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_leaf.svg": {
+   "id": "tex_leaf",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_ring.svg": {
+   "id": "tex_ring",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_slash_arc.svg": {
+   "id": "tex_slash_arc",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_smoke_curl.svg": {
+   "id": "tex_smoke_curl",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_soft_round.svg": {
+   "id": "tex_soft_round",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_spark.svg": {
+   "id": "tex_spark",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "art/vfx/tex_streak.svg": {
+   "id": "tex_streak",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "review/ui_screens.html": {
+   "id": "review_ui_screens",
+   "package": "P4",
+   "version": "2.1",
+   "status": "final"
+  },
+  "review/vfx_board.html": {
+   "id": "review_vfx_board",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_amb_dust_motes.json": {
+   "id": "vfx_amb_dust_motes",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_amb_fireflies.json": {
+   "id": "vfx_amb_fireflies",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_amb_leaves.json": {
+   "id": "vfx_amb_leaves",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_block_spark.json": {
+   "id": "vfx_block_spark",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_boss_phase_change.json": {
+   "id": "vfx_boss_phase_change",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_boss_slam.json": {
+   "id": "vfx_boss_slam",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_boss_slash.json": {
+   "id": "vfx_boss_slash",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_boss_teleport.json": {
+   "id": "vfx_boss_teleport",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_checkpoint_ignite.json": {
+   "id": "vfx_checkpoint_ignite",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_dash_trail.json": {
+   "id": "vfx_dash_trail",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_defeat_smoke.json": {
+   "id": "vfx_defeat_smoke",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_dust_land.json": {
+   "id": "vfx_dust_land",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_dust_run.json": {
+   "id": "vfx_dust_run",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_grenade_explosion.json": {
+   "id": "vfx_grenade_explosion",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_guard_break.json": {
+   "id": "vfx_guard_break",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_hit_spark.json": {
+   "id": "vfx_hit_spark",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_hover.json": {
+   "id": "vfx_hover",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_kanabo_impact.json": {
+   "id": "vfx_kanabo_impact",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_lantern_flame.json": {
+   "id": "vfx_lantern_flame",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_muzzle_guns.json": {
+   "id": "vfx_muzzle_guns",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_parry_flash.json": {
+   "id": "vfx_parry_flash",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_phase_in.json": {
+   "id": "vfx_phase_in",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_phase_out.json": {
+   "id": "vfx_phase_out",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_pickup_orb.json": {
+   "id": "vfx_pickup_orb",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_pickup_scroll.json": {
+   "id": "vfx_pickup_scroll",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_player_hurt.json": {
+   "id": "vfx_player_hurt",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_recipe_notes.md": {
+   "id": "vfx_recipe_notes",
+   "package": "P4",
+   "version": "1.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_slash_sword.json": {
+   "id": "vfx_slash_sword",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_smoke_bolt.json": {
+   "id": "vfx_smoke_bolt",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_smoke_bolt_hit.json": {
+   "id": "vfx_smoke_bolt_hit",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_swap_burst.json": {
+   "id": "vfx_swap_burst",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_telegraph_glint.json": {
+   "id": "vfx_telegraph_glint",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/vfx/vfx_tracer.json": {
+   "id": "vfx_tracer",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "story/cutscene_opening.json": {
+   "id": "story_cutscene_opening",
+   "package": "P4",
+   "version": "2.0",
+   "status": "final"
+  },
+  "bundle_P4.html": {
+   "id": "bundle_p4",
+   "package": "P4",
+   "version": "1.1",
+   "status": "final"
+  },
+  "review/sound_lab.html": {
+   "id": "review_sound_lab",
+   "package": "P5",
+   "version": "2.1",
+   "status": "final"
+  },
+  "specs/audio/amb_forest_dusk.json": {
+   "id": "amb_forest_dusk",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/amb_title_wind.json": {
+   "id": "amb_title_wind",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/cues.json": {
+   "id": "spec_audio_cues",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/mix_notes.md": {
+   "id": "spec_audio_mix_notes",
+   "package": "P5",
+   "version": "1.1",
+   "status": "final"
+  },
+  "specs/audio/mus_boss_finest_ninja.json": {
+   "id": "mus_boss_finest_ninja",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/mus_cutscene_opening.json": {
+   "id": "mus_cutscene_opening",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/mus_forest_explore.json": {
+   "id": "mus_forest_explore",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/mus_sting_level_clear.json": {
+   "id": "mus_sting_level_clear",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/mus_sting_mission_failed.json": {
+   "id": "mus_sting_mission_failed",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/mus_title.json": {
+   "id": "mus_title",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_defeat.json": {
+   "id": "sfx_boss_defeat",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_intro_gong.json": {
+   "id": "sfx_boss_intro_gong",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_kunai_throw.json": {
+   "id": "sfx_boss_kunai_throw",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_phase_change.json": {
+   "id": "sfx_boss_phase_change",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_shuriken_throw.json": {
+   "id": "sfx_boss_shuriken_throw",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_strike.json": {
+   "id": "sfx_boss_strike",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_telegraph_glint.json": {
+   "id": "sfx_boss_telegraph_glint",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_boss_teleport.json": {
+   "id": "sfx_boss_teleport",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_alert.json": {
+   "id": "sfx_enemy_alert",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_arrow_draw.json": {
+   "id": "sfx_enemy_arrow_draw",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_arrow_hit.json": {
+   "id": "sfx_enemy_arrow_hit",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_arrow_release.json": {
+   "id": "sfx_enemy_arrow_release",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_defeat_poof.json": {
+   "id": "sfx_enemy_defeat_poof",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_hit.json": {
+   "id": "sfx_enemy_hit",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_enemy_swing.json": {
+   "id": "sfx_enemy_swing",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_giant_block_hit.json": {
+   "id": "sfx_giant_block_hit",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_giant_guard_break.json": {
+   "id": "sfx_giant_guard_break",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_giant_kanabo_impact.json": {
+   "id": "sfx_giant_kanabo_impact",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_giant_kanabo_whoosh.json": {
+   "id": "sfx_giant_kanabo_whoosh",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_giant_parry.json": {
+   "id": "sfx_giant_parry",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_guns_dry_fire.json": {
+   "id": "sfx_guns_dry_fire",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_guns_grenade_bounce.json": {
+   "id": "sfx_guns_grenade_bounce",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_guns_grenade_explosion.json": {
+   "id": "sfx_guns_grenade_explosion",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_guns_grenade_throw.json": {
+   "id": "sfx_guns_grenade_throw",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_guns_reload.json": {
+   "id": "sfx_guns_reload",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_guns_shot.json": {
+   "id": "sfx_guns_shot",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_movement_double_jump.json": {
+   "id": "sfx_movement_double_jump",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_movement_footstep_grass.json": {
+   "id": "sfx_movement_footstep_grass",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_movement_footstep_wood.json": {
+   "id": "sfx_movement_footstep_wood",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_movement_jump.json": {
+   "id": "sfx_movement_jump",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_movement_land.json": {
+   "id": "sfx_movement_land",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_movement_wall_slide.json": {
+   "id": "sfx_movement_wall_slide",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_player_fall.json": {
+   "id": "sfx_player_fall",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_player_hurt.json": {
+   "id": "sfx_player_hurt",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_player_swap_whoosh.json": {
+   "id": "sfx_player_swap_whoosh",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_smoke_bolt_cast.json": {
+   "id": "sfx_smoke_bolt_cast",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_smoke_bolt_hit.json": {
+   "id": "sfx_smoke_bolt_hit",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_smoke_hover.json": {
+   "id": "sfx_smoke_hover",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_smoke_phase_in.json": {
+   "id": "sfx_smoke_phase_in",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_smoke_phase_out.json": {
+   "id": "sfx_smoke_phase_out",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_sword_dash_slash.json": {
+   "id": "sfx_sword_dash_slash",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_sword_hit.json": {
+   "id": "sfx_sword_hit",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_sword_swing.json": {
+   "id": "sfx_sword_swing",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_ui_back.json": {
+   "id": "sfx_ui_back",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_ui_banner_stamp.json": {
+   "id": "sfx_ui_banner_stamp",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_ui_confirm.json": {
+   "id": "sfx_ui_confirm",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_ui_move.json": {
+   "id": "sfx_ui_move",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_ui_pause.json": {
+   "id": "sfx_ui_pause",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_bridge_collapse.json": {
+   "id": "sfx_world_bridge_collapse",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_bridge_creak.json": {
+   "id": "sfx_world_bridge_creak",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_checkpoint_ignite.json": {
+   "id": "sfx_world_checkpoint_ignite",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_log_swing.json": {
+   "id": "sfx_world_log_swing",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_orb_pickup.json": {
+   "id": "sfx_world_orb_pickup",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_platform_move.json": {
+   "id": "sfx_world_platform_move",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_scroll_pickup.json": {
+   "id": "sfx_world_scroll_pickup",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "specs/audio/sfx_world_spikes_hit.json": {
+   "id": "sfx_world_spikes_hit",
+   "package": "P5",
+   "version": "2.0",
+   "status": "final"
+  },
+  "bundle_P5.html": {
+   "id": "bundle_p5",
+   "package": "P5",
+   "version": "1.1",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_giant.png": {
+   "id": "template_deck_asset_bg_night_giant_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_giant.svg": {
+   "id": "template_deck_asset_bg_night_giant",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_gold.png": {
+   "id": "template_deck_asset_bg_night_gold_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_gold.svg": {
+   "id": "template_deck_asset_bg_night_gold",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_guns.png": {
+   "id": "template_deck_asset_bg_night_guns_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_guns.svg": {
+   "id": "template_deck_asset_bg_night_guns",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_smoke.png": {
+   "id": "template_deck_asset_bg_night_smoke_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_smoke.svg": {
+   "id": "template_deck_asset_bg_night_smoke",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_sword.png": {
+   "id": "template_deck_asset_bg_night_sword_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_sword.svg": {
+   "id": "template_deck_asset_bg_night_sword",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_vermilion.png": {
+   "id": "template_deck_asset_bg_night_vermilion_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_night_vermilion.svg": {
+   "id": "template_deck_asset_bg_night_vermilion",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_paper.png": {
+   "id": "template_deck_asset_bg_paper_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_paper.svg": {
+   "id": "template_deck_asset_bg_paper",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_title.png": {
+   "id": "template_deck_asset_bg_title_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/bg_title.svg": {
+   "id": "template_deck_asset_bg_title",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_giant.png": {
+   "id": "template_deck_asset_brush_rule_giant_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_giant.svg": {
+   "id": "template_deck_asset_brush_rule_giant",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_gold.png": {
+   "id": "template_deck_asset_brush_rule_gold_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_gold.svg": {
+   "id": "template_deck_asset_brush_rule_gold",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_guns.png": {
+   "id": "template_deck_asset_brush_rule_guns_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_guns.svg": {
+   "id": "template_deck_asset_brush_rule_guns",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_smoke.png": {
+   "id": "template_deck_asset_brush_rule_smoke_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_smoke.svg": {
+   "id": "template_deck_asset_brush_rule_smoke",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_sword.png": {
+   "id": "template_deck_asset_brush_rule_sword_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_sword.svg": {
+   "id": "template_deck_asset_brush_rule_sword",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_vermilion.png": {
+   "id": "template_deck_asset_brush_rule_vermilion_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/brush_rule_vermilion.svg": {
+   "id": "template_deck_asset_brush_rule_vermilion",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/card_frame.png": {
+   "id": "template_deck_asset_card_frame_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/card_frame.svg": {
+   "id": "template_deck_asset_card_frame",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/diagram_kit.png": {
+   "id": "template_deck_asset_diagram_kit_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/diagram_kit.svg": {
+   "id": "template_deck_asset_diagram_kit",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_emotional_guns.png": {
+   "id": "template_deck_asset_icon_emotional_guns_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_emotional_guns.svg": {
+   "id": "template_deck_asset_icon_emotional_guns",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_environmental_giant.png": {
+   "id": "template_deck_asset_icon_environmental_giant_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_environmental_giant.svg": {
+   "id": "template_deck_asset_icon_environmental_giant",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_ethical_gold.png": {
+   "id": "template_deck_asset_icon_ethical_gold_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_ethical_gold.svg": {
+   "id": "template_deck_asset_icon_ethical_gold",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_physical_sword.png": {
+   "id": "template_deck_asset_icon_physical_sword_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_physical_sword.svg": {
+   "id": "template_deck_asset_icon_physical_sword",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_temporal_smoke.png": {
+   "id": "template_deck_asset_icon_temporal_smoke_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/icon_temporal_smoke.svg": {
+   "id": "template_deck_asset_icon_temporal_smoke",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_01.png": {
+   "id": "template_deck_asset_kanji_01_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_01.svg": {
+   "id": "template_deck_asset_kanji_01",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_02.png": {
+   "id": "template_deck_asset_kanji_02_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_02.svg": {
+   "id": "template_deck_asset_kanji_02",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_03.png": {
+   "id": "template_deck_asset_kanji_03_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_03.svg": {
+   "id": "template_deck_asset_kanji_03",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_04.png": {
+   "id": "template_deck_asset_kanji_04_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_04.svg": {
+   "id": "template_deck_asset_kanji_04",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_05.png": {
+   "id": "template_deck_asset_kanji_05_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_05.svg": {
+   "id": "template_deck_asset_kanji_05",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_06.png": {
+   "id": "template_deck_asset_kanji_06_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_06.svg": {
+   "id": "template_deck_asset_kanji_06",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_07.png": {
+   "id": "template_deck_asset_kanji_07_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/kanji_07.svg": {
+   "id": "template_deck_asset_kanji_07",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/logo_dark.png": {
+   "id": "template_deck_asset_logo_dark_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/logo_dark.svg": {
+   "id": "template_deck_asset_logo_dark",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/logo_light.png": {
+   "id": "template_deck_asset_logo_light_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/logo_light.svg": {
+   "id": "template_deck_asset_logo_light",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/play_mark.png": {
+   "id": "template_deck_asset_play_mark_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/play_mark.svg": {
+   "id": "template_deck_asset_play_mark",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_boss.png": {
+   "id": "template_deck_asset_sample_boss_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_boss.svg": {
+   "id": "template_deck_asset_sample_boss",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_cutscene_03.png": {
+   "id": "template_deck_asset_sample_cutscene_03_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_cutscene_03.svg": {
+   "id": "template_deck_asset_sample_cutscene_03",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_keyart.png": {
+   "id": "template_deck_asset_sample_keyart_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_keyart.svg": {
+   "id": "template_deck_asset_sample_keyart",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_giant.png": {
+   "id": "template_deck_asset_sample_portrait_giant_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_giant.svg": {
+   "id": "template_deck_asset_sample_portrait_giant",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_guns.png": {
+   "id": "template_deck_asset_sample_portrait_guns_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_guns.svg": {
+   "id": "template_deck_asset_sample_portrait_guns",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_smoke.png": {
+   "id": "template_deck_asset_sample_portrait_smoke_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_smoke.svg": {
+   "id": "template_deck_asset_sample_portrait_smoke",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_sword.png": {
+   "id": "template_deck_asset_sample_portrait_sword_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/sample_portrait_sword.svg": {
+   "id": "template_deck_asset_sample_portrait_sword",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/screenshot_frame.png": {
+   "id": "template_deck_asset_screenshot_frame_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/screenshot_frame.svg": {
+   "id": "template_deck_asset_screenshot_frame",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/scrim_bottom.png": {
+   "id": "template_deck_asset_scrim_bottom_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/scrim_bottom.svg": {
+   "id": "template_deck_asset_scrim_bottom",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/scrim_left.png": {
+   "id": "template_deck_asset_scrim_left_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/scrim_left.svg": {
+   "id": "template_deck_asset_scrim_left",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/scrim_top.png": {
+   "id": "template_deck_asset_scrim_top_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/scrim_top.svg": {
+   "id": "template_deck_asset_scrim_top",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/assets/seal_mark.png": {
+   "id": "template_deck_asset_seal_mark_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/seal_mark.svg": {
+   "id": "template_deck_asset_seal_mark",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/squad_lineup.png": {
+   "id": "template_deck_asset_squad_lineup_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/squad_lineup.svg": {
+   "id": "template_deck_asset_squad_lineup",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/timeline_line.png": {
+   "id": "template_deck_asset_timeline_line_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/assets/timeline_line.svg": {
+   "id": "template_deck_asset_timeline_line",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/deck/deck_template.html": {
+   "id": "template_deck_html",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/deck_template.pdf": {
+   "id": "template_deck_pdf",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/deck/deck_template.pptx": {
+   "id": "template_deck_pptx",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/deck/diagram_kit.svg": {
+   "id": "template_deck_diagram_kit",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/layouts_samples.html": {
+   "id": "template_deck_layouts_samples",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/deck/layouts_samples.pdf": {
+   "id": "template_deck_layouts_samples_pdf",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/deck/placeholders.json": {
+   "id": "template_deck_placeholders",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/deck/spec.json": {
+   "id": "template_deck_spec",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/back_cover.png": {
+   "id": "template_report_asset_back_cover_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/back_cover.svg": {
+   "id": "template_report_asset_back_cover",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_circle.png": {
+   "id": "template_report_asset_brush_circle_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_circle.svg": {
+   "id": "template_report_asset_brush_circle",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule.png": {
+   "id": "template_report_asset_brush_rule_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule.svg": {
+   "id": "template_report_asset_brush_rule",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_giant.png": {
+   "id": "template_report_asset_brush_rule_giant_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_giant.svg": {
+   "id": "template_report_asset_brush_rule_giant",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_gold.png": {
+   "id": "template_report_asset_brush_rule_gold_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_gold.svg": {
+   "id": "template_report_asset_brush_rule_gold",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_guns.png": {
+   "id": "template_report_asset_brush_rule_guns_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_guns.svg": {
+   "id": "template_report_asset_brush_rule_guns",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_smoke.png": {
+   "id": "template_report_asset_brush_rule_smoke_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_smoke.svg": {
+   "id": "template_report_asset_brush_rule_smoke",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_sword.png": {
+   "id": "template_report_asset_brush_rule_sword_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_sword.svg": {
+   "id": "template_report_asset_brush_rule_sword",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_vermilion.png": {
+   "id": "template_report_asset_brush_rule_vermilion_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/brush_rule_vermilion.svg": {
+   "id": "template_report_asset_brush_rule_vermilion",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/callout_box.png": {
+   "id": "template_report_asset_callout_box_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/callout_box.svg": {
+   "id": "template_report_asset_callout_box",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_01.png": {
+   "id": "template_report_asset_chapter_opener_01_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_01.svg": {
+   "id": "template_report_asset_chapter_opener_01",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_02.png": {
+   "id": "template_report_asset_chapter_opener_02_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_02.svg": {
+   "id": "template_report_asset_chapter_opener_02",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_03.png": {
+   "id": "template_report_asset_chapter_opener_03_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_03.svg": {
+   "id": "template_report_asset_chapter_opener_03",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_04.png": {
+   "id": "template_report_asset_chapter_opener_04_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_04.svg": {
+   "id": "template_report_asset_chapter_opener_04",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_05.png": {
+   "id": "template_report_asset_chapter_opener_05_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_05.svg": {
+   "id": "template_report_asset_chapter_opener_05",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_06.png": {
+   "id": "template_report_asset_chapter_opener_06_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_06.svg": {
+   "id": "template_report_asset_chapter_opener_06",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_07.png": {
+   "id": "template_report_asset_chapter_opener_07_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/chapter_opener_07.svg": {
+   "id": "template_report_asset_chapter_opener_07",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/code_panel.png": {
+   "id": "template_report_asset_code_panel_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/code_panel.svg": {
+   "id": "template_report_asset_code_panel",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/cover_art.png": {
+   "id": "template_report_asset_cover_art_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/cover_art.svg": {
+   "id": "template_report_asset_cover_art",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/diagram_kit.png": {
+   "id": "template_report_asset_diagram_kit_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/diagram_kit.svg": {
+   "id": "template_report_asset_diagram_kit",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/footer_ornament.png": {
+   "id": "template_report_asset_footer_ornament_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/footer_ornament.svg": {
+   "id": "template_report_asset_footer_ornament",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/header_ornament.png": {
+   "id": "template_report_asset_header_ornament_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/header_ornament.svg": {
+   "id": "template_report_asset_header_ornament",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_01.png": {
+   "id": "template_report_asset_kanji_01_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_01.svg": {
+   "id": "template_report_asset_kanji_01",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_02.png": {
+   "id": "template_report_asset_kanji_02_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_02.svg": {
+   "id": "template_report_asset_kanji_02",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_03.png": {
+   "id": "template_report_asset_kanji_03_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_03.svg": {
+   "id": "template_report_asset_kanji_03",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_04.png": {
+   "id": "template_report_asset_kanji_04_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_04.svg": {
+   "id": "template_report_asset_kanji_04",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_05.png": {
+   "id": "template_report_asset_kanji_05_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_05.svg": {
+   "id": "template_report_asset_kanji_05",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_06.png": {
+   "id": "template_report_asset_kanji_06_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_06.svg": {
+   "id": "template_report_asset_kanji_06",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_07.png": {
+   "id": "template_report_asset_kanji_07_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/kanji_07.svg": {
+   "id": "template_report_asset_kanji_07",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/logo_dark.png": {
+   "id": "template_report_asset_logo_dark_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/logo_dark.svg": {
+   "id": "template_report_asset_logo_dark",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/logo_light.png": {
+   "id": "template_report_asset_logo_light_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/logo_light.svg": {
+   "id": "template_report_asset_logo_light",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/screenshot_frame.png": {
+   "id": "template_report_asset_screenshot_frame_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/screenshot_frame.svg": {
+   "id": "template_report_asset_screenshot_frame",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_boss_finest_ninja.png": {
+   "id": "template_report_asset_silhouette_boss_finest_ninja_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_boss_finest_ninja.svg": {
+   "id": "template_report_asset_silhouette_boss_finest_ninja",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_enemy_archer.png": {
+   "id": "template_report_asset_silhouette_enemy_archer_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_enemy_archer.svg": {
+   "id": "template_report_asset_silhouette_enemy_archer",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_giant.png": {
+   "id": "template_report_asset_silhouette_ninja_giant_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_giant.svg": {
+   "id": "template_report_asset_silhouette_ninja_giant",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_guns.png": {
+   "id": "template_report_asset_silhouette_ninja_guns_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_guns.svg": {
+   "id": "template_report_asset_silhouette_ninja_guns",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_smoke.png": {
+   "id": "template_report_asset_silhouette_ninja_smoke_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_smoke.svg": {
+   "id": "template_report_asset_silhouette_ninja_smoke",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_sword.png": {
+   "id": "template_report_asset_silhouette_ninja_sword_png",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/assets/silhouette_ninja_sword.svg": {
+   "id": "template_report_asset_silhouette_ninja_sword",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/washi_paper.png": {
+   "id": "template_report_asset_washi_paper_png",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/assets/washi_paper.svg": {
+   "id": "template_report_asset_washi_paper",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/diagram_kit.svg": {
+   "id": "template_report_diagram_kit",
+   "package": "P6",
+   "version": "2.0",
+   "status": "final"
+  },
+  "templates/report/placeholders.json": {
+   "id": "template_report_placeholders",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/report/report_samples.html": {
+   "id": "template_report_samples",
+   "package": "P6",
+   "version": "1.0",
+   "status": "final"
+  },
+  "templates/report/report_samples.pdf": {
+   "id": "template_report_samples_pdf",
+   "package": "P6",
+   "version": "1.1",
+   "status": "final"
+  },
+  "templates/report/report_template.html": {
+   "id": "template_report_html",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/report/report_template.pdf": {
+   "id": "template_report_pdf",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "templates/report/spec.json": {
+   "id": "template_report_spec",
+   "package": "P6",
+   "version": "2.1",
+   "status": "final"
+  },
+  "bundle_P6.html": {
+   "id": "bundle_p6",
+   "package": "P6",
+   "version": "1.1",
+   "status": "final"
+  },
+  "art/bosses/boss_ninja_lord.svg": {
+   "id": "boss_ninja_lord",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/bosses/boss_street_overlord.svg": {
+   "id": "boss_street_overlord",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/bosses/boss_war_machine.svg": {
+   "id": "boss_war_machine",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_armed_guard.svg": {
+   "id": "enemy_armed_guard",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_drone_operator.svg": {
+   "id": "enemy_drone_operator",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_knife_thrower.svg": {
+   "id": "enemy_knife_thrower",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_machine_pilot.svg": {
+   "id": "enemy_machine_pilot",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_rocket_trooper.svg": {
+   "id": "enemy_rocket_trooper",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_shielded_brute.svg": {
+   "id": "enemy_shielded_brute",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/enemies/enemy_street_thug.svg": {
+   "id": "enemy_street_thug",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/keyart/L2_keyart_1920x1080.png": {
+   "id": "L2_keyart_1920x1080_png",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/keyart/L2_keyart_1920x1080.svg": {
+   "id": "L2_keyart_1920x1080",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/keyart/L3_keyart_1920x1080.png": {
+   "id": "L3_keyart_1920x1080_png",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/keyart/L3_keyart_1920x1080.svg": {
+   "id": "L3_keyart_1920x1080",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/keyart/L4_keyart_1920x1080.png": {
+   "id": "L4_keyart_1920x1080_png",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "art/keyart/L4_keyart_1920x1080.svg": {
+   "id": "L4_keyart_1920x1080",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "review/future_levels.html": {
+   "id": "review_future_levels",
+   "package": "P7a",
+   "version": "2.0",
+   "status": "draft"
+  },
+  "bundle_P7a.html": {
+   "id": "bundle_p7a",
+   "package": "P7a",
+   "version": "1.0",
+   "status": "final"
+  }
+ },
+ "rigs": [
+  {
+   "rig": "boss_finest_ninja",
+   "source": "art/bosses/boss_finest_ninja.svg",
+   "height": 1.9,
+   "parts": [
+    {
+     "name": "scarf_3",
+     "parent": "scarf_2",
+     "pivot": [
+      -0.5827,
+      1.0539
+     ],
+     "z": 2,
+     "file": "Rigs/boss_finest_ninja/scarf_3.png",
+     "spritePivot": [
+      0.9024242424242422,
+      0.8733333333333334
+     ],
+     "size": [
+      66,
+      60
+     ]
+    },
+    {
+     "name": "scarf_2",
+     "parent": "scarf_1",
+     "pivot": [
+      -0.31670000000000004,
+      1.2565
+     ],
+     "z": 3,
+     "file": "Rigs/boss_finest_ninja/scarf_2.png",
+     "spritePivot": [
+      0.9054545454545453,
+      0.858245614035088
+     ],
+     "size": [
+      66,
+      57
+     ]
+    },
+    {
+     "name": "scarf_1",
+     "parent": "torso",
+     "pivot": [
+      -0.0633,
+      1.4084999999999999
+     ],
+     "z": 4,
+     "file": "Rigs/boss_finest_ninja/scarf_1.png",
+     "spritePivot": [
+      0.8975,
+      0.8386666666666666
+     ],
+     "size": [
+      64,
+      60
+     ]
+    },
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.0443,
+      1.3655000000000002
+     ],
+     "z": 8,
+     "file": "Rigs/boss_finest_ninja/arm_upper_b.png",
+     "spritePivot": [
+      0.49333333333333357,
+      0.8181132075471701
+     ],
+     "size": [
+      39,
+      106
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      -0.0317,
+      1.0108
+     ],
+     "z": 9,
+     "file": "Rigs/boss_finest_ninja/arm_lower_b.png",
+     "spritePivot": [
+      0.4775757575757573,
+      0.8197777777777778
+     ],
+     "size": [
+      33,
+      90
+     ]
+    },
+    {
+     "name": "weapon_b",
+     "parent": "hand_b",
+     "pivot": [
+      0.0,
+      0.6485
+     ],
+     "z": 9,
+     "file": "Rigs/boss_finest_ninja/weapon_b.png",
+     "spritePivot": [
+      0.167156862745098,
+      0.7843902439024389
+     ],
+     "size": [
+      204,
+      82
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      -0.0127,
+      0.7068000000000001
+     ],
+     "z": 11,
+     "file": "Rigs/boss_finest_ninja/hand_b.png",
+     "spritePivot": [
+      0.4282352941176471,
+      0.8478787878787885
+     ],
+     "size": [
+      34,
+      33
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.038,
+      0.9177
+     ],
+     "z": 12,
+     "file": "Rigs/boss_finest_ninja/leg_upper_b.png",
+     "spritePivot": [
+      0.5,
+      0.8061788617886179
+     ],
+     "size": [
+      47,
+      123
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.019,
+      0.513
+     ],
+     "z": 13,
+     "file": "Rigs/boss_finest_ninja/leg_lower_b.png",
+     "spritePivot": [
+      0.49459459459459415,
+      0.8323214285714289
+     ],
+     "size": [
+      37,
+      112
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.0317,
+      0.11779999999999999
+     ],
+     "z": 14,
+     "file": "Rigs/boss_finest_ninja/foot_b.png",
+     "spritePivot": [
+      0.2901333333333332,
+      0.6889473684210528
+     ],
+     "size": [
+      75,
+      38
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      0.9595
+     ],
+     "z": 18,
+     "file": "Rigs/boss_finest_ninja/hip.png",
+     "spritePivot": [
+      0.4945205479452054,
+      0.7108771929824563
+     ],
+     "size": [
+      73,
+      57
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      1.0165
+     ],
+     "z": 20,
+     "file": "Rigs/boss_finest_ninja/torso.png",
+     "spritePivot": [
+      0.48181818181818176,
+      0.05178947368421072
+     ],
+     "size": [
+      77,
+      95
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.0317,
+      0.9177
+     ],
+     "z": 24,
+     "file": "Rigs/boss_finest_ninja/leg_upper_f.png",
+     "spritePivot": [
+      0.4987234042553191,
+      0.8061788617886179
+     ],
+     "size": [
+      47,
+      123
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.0507,
+      0.513
+     ],
+     "z": 25,
+     "file": "Rigs/boss_finest_ninja/leg_lower_f.png",
+     "spritePivot": [
+      0.4929729729729732,
+      0.8323214285714289
+     ],
+     "size": [
+      37,
+      112
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.038,
+      0.11779999999999999
+     ],
+     "z": 26,
+     "file": "Rigs/boss_finest_ninja/foot_f.png",
+     "spritePivot": [
+      0.28933333333333316,
+      0.6889473684210528
+     ],
+     "size": [
+      75,
+      38
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.0253,
+      1.4465000000000001
+     ],
+     "z": 30,
+     "file": "Rigs/boss_finest_ninja/head.png",
+     "spritePivot": [
+      0.44739130434782604,
+      0.19930434782608708
+     ],
+     "size": [
+      92,
+      115
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.038,
+      1.6861000000000002
+     ],
+     "z": 31,
+     "file": "Rigs/boss_finest_ninja/headgear.png",
+     "spritePivot": [
+      0.6255813953488372,
+      0.3769369369369372
+     ],
+     "size": [
+      129,
+      111
+     ]
+    },
+    {
+     "name": "weapon_f",
+     "parent": "hand_f",
+     "pivot": [
+      0.095,
+      0.6485
+     ],
+     "z": 39,
+     "file": "Rigs/boss_finest_ninja/weapon_f.png",
+     "spritePivot": [
+      0.16790697674418603,
+      0.6235897435897434
+     ],
+     "size": [
+      215,
+      39
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.038,
+      1.3655000000000002
+     ],
+     "z": 40,
+     "file": "Rigs/boss_finest_ninja/arm_upper_f.png",
+     "spritePivot": [
+      0.47499999999999976,
+      0.8104672897196264
+     ],
+     "size": [
+      52,
+      107
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.057,
+      1.0108
+     ],
+     "z": 41,
+     "file": "Rigs/boss_finest_ninja/arm_lower_f.png",
+     "spritePivot": [
+      0.45588235294117646,
+      0.8289887640449438
+     ],
+     "size": [
+      34,
+      89
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.0823,
+      0.7068000000000001
+     ],
+     "z": 43,
+     "file": "Rigs/boss_finest_ninja/hand_f.png",
+     "spritePivot": [
+      0.4282352941176471,
+      0.8478787878787885
+     ],
+     "size": [
+      34,
+      33
+     ]
+    }
+   ],
+   "locators": {
+    "blade_tip_b": {
+     "part": "weapon_b",
+     "x": 0.8331999999999999,
+     "y": 0.3453
+    },
+    "blade_tip": {
+     "part": "weapon_f",
+     "x": 0.9768000000000001,
+     "y": 0.5559000000000001
+    },
+    "throw": {
+     "part": "hand_f",
+     "x": 0.1963,
+     "y": 0.6485
+    }
+   },
+   "bind": "Rigs/boss_finest_ninja/_bind.png",
+   "bindPivot": [
+    0.47477675440647066,
+    0.031120053655264934
+   ]
+  },
+  {
+   "rig": "enemy_archer",
+   "source": "art/enemies/enemy_archer.svg",
+   "height": 1.5,
+   "parts": [
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.035,
+      1.078
+     ],
+     "z": 8,
+     "file": "Rigs/enemy_archer/arm_upper_b.png",
+     "spritePivot": [
+      0.5200000000000001,
+      0.8126190476190478
+     ],
+     "size": [
+      31,
+      84
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      -0.025,
+      0.7979999999999999
+     ],
+     "z": 9,
+     "file": "Rigs/enemy_archer/arm_lower_b.png",
+     "spritePivot": [
+      0.4859259259259261,
+      0.8205633802816904
+     ],
+     "size": [
+      27,
+      71
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      -0.01,
+      0.5579999999999999
+     ],
+     "z": 11,
+     "file": "Rigs/enemy_archer/hand_b.png",
+     "spritePivot": [
+      0.44888888888888906,
+      0.8244444444444452
+     ],
+     "size": [
+      27,
+      27
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.03,
+      0.7245
+     ],
+     "z": 12,
+     "file": "Rigs/enemy_archer/leg_upper_b.png",
+     "spritePivot": [
+      0.5167567567567569,
+      0.8098969072164952
+     ],
+     "size": [
+      37,
+      97
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.015,
+      0.405
+     ],
+     "z": 13,
+     "file": "Rigs/enemy_archer/leg_lower_b.png",
+     "spritePivot": [
+      0.5040000000000001,
+      0.8276404494382026
+     ],
+     "size": [
+      30,
+      89
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.025,
+      0.09300000000000001
+     ],
+     "z": 14,
+     "file": "Rigs/enemy_archer/foot_b.png",
+     "spritePivot": [
+      0.3071186440677967,
+      0.6753333333333349
+     ],
+     "size": [
+      59,
+      30
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      0.7575
+     ],
+     "z": 18,
+     "file": "Rigs/enemy_archer/hip.png",
+     "spritePivot": [
+      0.5020000000000001,
+      0.6109090909090917
+     ],
+     "size": [
+      60,
+      33
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      0.8025
+     ],
+     "z": 20,
+     "file": "Rigs/enemy_archer/torso.png",
+     "spritePivot": [
+      0.6679166666666667,
+      0.03586206896551747
+     ],
+     "size": [
+      96,
+      116
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.025,
+      0.7245
+     ],
+     "z": 24,
+     "file": "Rigs/enemy_archer/leg_upper_f.png",
+     "spritePivot": [
+      0.5167567567567569,
+      0.8098969072164952
+     ],
+     "size": [
+      37,
+      97
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.04,
+      0.405
+     ],
+     "z": 25,
+     "file": "Rigs/enemy_archer/leg_lower_f.png",
+     "spritePivot": [
+      0.5040000000000001,
+      0.8276404494382026
+     ],
+     "size": [
+      30,
+      89
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.03,
+      0.09300000000000001
+     ],
+     "z": 26,
+     "file": "Rigs/enemy_archer/foot_f.png",
+     "spritePivot": [
+      0.3071186440677967,
+      0.6753333333333349
+     ],
+     "size": [
+      59,
+      30
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.02,
+      1.1420000000000001
+     ],
+     "z": 30,
+     "file": "Rigs/enemy_archer/head.png",
+     "spritePivot": [
+      0.4630769230769231,
+      0.20717391304347854
+     ],
+     "size": [
+      78,
+      92
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.03,
+      1.317
+     ],
+     "z": 31,
+     "file": "Rigs/enemy_archer/headgear.png",
+     "spritePivot": [
+      0.715187969924812,
+      0.50125
+     ],
+     "size": [
+      133,
+      48
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.03,
+      1.078
+     ],
+     "z": 40,
+     "file": "Rigs/enemy_archer/arm_upper_f.png",
+     "spritePivot": [
+      0.5037500000000001,
+      0.8126190476190478
+     ],
+     "size": [
+      32,
+      84
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.045,
+      0.7979999999999999
+     ],
+     "z": 41,
+     "file": "Rigs/enemy_archer/arm_lower_f.png",
+     "spritePivot": [
+      0.46857142857142875,
+      0.8230555555555559
+     ],
+     "size": [
+      28,
+      72
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.065,
+      0.5579999999999999
+     ],
+     "z": 43,
+     "file": "Rigs/enemy_archer/hand_f.png",
+     "spritePivot": [
+      0.44888888888888906,
+      0.8244444444444452
+     ],
+     "size": [
+      27,
+      27
+     ]
+    },
+    {
+     "name": "weapon_f",
+     "parent": "hand_f",
+     "pivot": [
+      0.075,
+      0.512
+     ],
+     "z": 44,
+     "file": "Rigs/enemy_archer/weapon_f.png",
+     "spritePivot": [
+      0.27914893617021286,
+      0.49726708074534176
+     ],
+     "size": [
+      47,
+      161
+     ]
+    }
+   ],
+   "locators": {
+    "bow_point": {
+     "part": "weapon_f",
+     "x": 0.215,
+     "y": 0.512
+    },
+    "arrow_nock": {
+     "part": "weapon_f",
+     "x": 0.045,
+     "y": 0.512
+    }
+   },
+   "bind": "Rigs/enemy_archer/_bind.png",
+   "bindPivot": [
+    0.6044948540222642,
+    0.04012988604337708
+   ]
+  },
+  {
+   "rig": "enemy_swordsman",
+   "source": "art/enemies/enemy_swordsman.svg",
+   "height": 1.55,
+   "parts": [
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.0362,
+      1.1139000000000001
+     ],
+     "z": 8,
+     "file": "Rigs/enemy_swordsman/arm_upper_b.png",
+     "spritePivot": [
+      0.5064705882352941,
+      0.8062921348314609
+     ],
+     "size": [
+      34,
+      89
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      -0.0258,
+      0.8245999999999999
+     ],
+     "z": 9,
+     "file": "Rigs/enemy_swordsman/arm_lower_b.png",
+     "spritePivot": [
+      0.49310344827586194,
+      0.8229729729729731
+     ],
+     "size": [
+      29,
+      74
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      -0.0103,
+      0.5766
+     ],
+     "z": 11,
+     "file": "Rigs/enemy_swordsman/hand_b.png",
+     "spritePivot": [
+      0.4275862068965514,
+      0.8034482758620693
+     ],
+     "size": [
+      29,
+      29
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.031,
+      0.7486
+     ],
+     "z": 12,
+     "file": "Rigs/enemy_swordsman/leg_upper_b.png",
+     "spritePivot": [
+      0.5064999999999997,
+      0.8009803921568629
+     ],
+     "size": [
+      40,
+      102
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.0155,
+      0.41850000000000004
+     ],
+     "z": 13,
+     "file": "Rigs/enemy_swordsman/leg_lower_b.png",
+     "spritePivot": [
+      0.51125,
+      0.8245161290322581
+     ],
+     "size": [
+      32,
+      93
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.0258,
+      0.09609999999999999
+     ],
+     "z": 14,
+     "file": "Rigs/enemy_swordsman/foot_b.png",
+     "spritePivot": [
+      0.2969230769230769,
+      0.6823529411764719
+     ],
+     "size": [
+      65,
+      34
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      0.7828
+     ],
+     "z": 18,
+     "file": "Rigs/enemy_swordsman/hip.png",
+     "spritePivot": [
+      0.6840776699029125,
+      0.680512820512821
+     ],
+     "size": [
+      103,
+      39
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      0.8293
+     ],
+     "z": 20,
+     "file": "Rigs/enemy_swordsman/torso.png",
+     "spritePivot": [
+      0.49205882352941166,
+      0.04923076923076963
+     ],
+     "size": [
+      68,
+      78
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.0258,
+      0.7486
+     ],
+     "z": 24,
+     "file": "Rigs/enemy_swordsman/leg_upper_f.png",
+     "spritePivot": [
+      0.49049999999999977,
+      0.8009803921568629
+     ],
+     "size": [
+      40,
+      102
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.041299999999999996,
+      0.41850000000000004
+     ],
+     "z": 25,
+     "file": "Rigs/enemy_swordsman/leg_lower_f.png",
+     "spritePivot": [
+      0.49124999999999996,
+      0.8245161290322581
+     ],
+     "size": [
+      32,
+      93
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.031,
+      0.09609999999999999
+     ],
+     "z": 26,
+     "file": "Rigs/enemy_swordsman/foot_f.png",
+     "spritePivot": [
+      0.29156249999999995,
+      0.6823529411764719
+     ],
+     "size": [
+      64,
+      34
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.0207,
+      1.1801000000000001
+     ],
+     "z": 30,
+     "file": "Rigs/enemy_swordsman/head.png",
+     "spritePivot": [
+      0.4518518518518518,
+      0.20212765957446843
+     ],
+     "size": [
+      81,
+      94
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.031,
+      1.3609
+     ],
+     "z": 31,
+     "file": "Rigs/enemy_swordsman/headgear.png",
+     "spritePivot": [
+      0.4829940119760479,
+      0.07818181818181857
+     ],
+     "size": [
+      167,
+      66
+     ]
+    },
+    {
+     "name": "weapon_f",
+     "parent": "hand_f",
+     "pivot": [
+      0.0775,
+      0.5291
+     ],
+     "z": 39,
+     "file": "Rigs/enemy_swordsman/weapon_f.png",
+     "spritePivot": [
+      0.19150684931506845,
+      0.6303030303030306
+     ],
+     "size": [
+      146,
+      33
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.031,
+      1.1139000000000001
+     ],
+     "z": 40,
+     "file": "Rigs/enemy_swordsman/arm_upper_f.png",
+     "spritePivot": [
+      0.4899999999999999,
+      0.8062921348314609
+     ],
+     "size": [
+      34,
+      89
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.04650000000000001,
+      0.8245999999999999
+     ],
+     "z": 41,
+     "file": "Rigs/enemy_swordsman/arm_lower_f.png",
+     "spritePivot": [
+      0.4586666666666664,
+      0.812
+     ],
+     "size": [
+      30,
+      75
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.0672,
+      0.5766
+     ],
+     "z": 43,
+     "file": "Rigs/enemy_swordsman/hand_f.png",
+     "spritePivot": [
+      0.4448275862068963,
+      0.8100000000000004
+     ],
+     "size": [
+      29,
+      30
+     ]
+    }
+   ],
+   "locators": {
+    "blade_tip": {
+     "part": "weapon_f",
+     "x": 0.6509,
+     "y": 0.4508
+    }
+   },
+   "bind": "Rigs/enemy_swordsman/_bind.png",
+   "bindPivot": [
+    0.38934488524091804,
+    0.03845948400192312
+   ]
+  },
+  {
+   "rig": "ninja_giant",
+   "source": "art/characters/ninja_giant.svg",
+   "height": 2.8,
+   "parts": [
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.12,
+      2.02
+     ],
+     "z": 8,
+     "file": "Rigs/ninja_giant/arm_upper_b.png",
+     "spritePivot": [
+      0.3663157894736842,
+      0.7612587412587414
+     ],
+     "size": [
+      95,
+      143
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      0.04,
+      1.62
+     ],
+     "z": 9,
+     "file": "Rigs/ninja_giant/arm_lower_b.png",
+     "spritePivot": [
+      0.2618181818181818,
+      0.6727906976744187
+     ],
+     "size": [
+      110,
+      86
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      0.32,
+      1.46
+     ],
+     "z": 11,
+     "file": "Rigs/ninja_giant/hand_b.png",
+     "spritePivot": [
+      0.3016949152542375,
+      0.5738983050847459
+     ],
+     "size": [
+      59,
+      59
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.1,
+      1.24
+     ],
+     "z": 12,
+     "file": "Rigs/ninja_giant/leg_upper_b.png",
+     "spritePivot": [
+      0.5037037037037037,
+      0.7782320441988951
+     ],
+     "size": [
+      81,
+      181
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.08,
+      0.7
+     ],
+     "z": 13,
+     "file": "Rigs/ninja_giant/leg_lower_b.png",
+     "spritePivot": [
+      0.4895522388059701,
+      0.8063855421686748
+     ],
+     "size": [
+      67,
+      166
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.09,
+      0.16
+     ],
+     "z": 14,
+     "file": "Rigs/ninja_giant/foot_b.png",
+     "spritePivot": [
+      0.34912280701754383,
+      0.6896153846153849
+     ],
+     "size": [
+      114,
+      52
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      1.32
+     ],
+     "z": 18,
+     "file": "Rigs/ninja_giant/hip.png",
+     "spritePivot": [
+      0.4986111111111111,
+      0.7926027397260276
+     ],
+     "size": [
+      144,
+      73
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      1.4
+     ],
+     "z": 20,
+     "file": "Rigs/ninja_giant/torso.png",
+     "spritePivot": [
+      0.48944099378881983,
+      0.03639751552795034
+     ],
+     "size": [
+      161,
+      161
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.09,
+      1.24
+     ],
+     "z": 24,
+     "file": "Rigs/ninja_giant/leg_upper_f.png",
+     "spritePivot": [
+      0.5037037037037037,
+      0.7794505494505495
+     ],
+     "size": [
+      81,
+      182
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.12,
+      0.7
+     ],
+     "z": 25,
+     "file": "Rigs/ninja_giant/leg_lower_f.png",
+     "spritePivot": [
+      0.4969696969696971,
+      0.8063855421686748
+     ],
+     "size": [
+      66,
+      166
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.1,
+      0.16
+     ],
+     "z": 26,
+     "file": "Rigs/ninja_giant/foot_f.png",
+     "spritePivot": [
+      0.35221238938053095,
+      0.6896153846153849
+     ],
+     "size": [
+      113,
+      52
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.04,
+      2.16
+     ],
+     "z": 30,
+     "file": "Rigs/ninja_giant/head.png",
+     "spritePivot": [
+      0.44999999999999996,
+      0.25776223776223783
+     ],
+     "size": [
+      104,
+      143
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.06,
+      2.44
+     ],
+     "z": 31,
+     "file": "Rigs/ninja_giant/headgear.png",
+     "spritePivot": [
+      0.536923076923077,
+      0.3091228070175439
+     ],
+     "size": [
+      130,
+      171
+     ]
+    },
+    {
+     "name": "shield",
+     "parent": "arm_lower_b",
+     "pivot": [
+      0.32,
+      1.46
+     ],
+     "z": 46,
+     "file": "Rigs/ninja_giant/shield.png",
+     "spritePivot": [
+      0.3365517241379311,
+      0.47677811550151983
+     ],
+     "size": [
+      145,
+      329
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.12,
+      2.04
+     ],
+     "z": 50,
+     "file": "Rigs/ninja_giant/arm_upper_f.png",
+     "spritePivot": [
+      0.43953488372093036,
+      0.7761783439490446
+     ],
+     "size": [
+      86,
+      157
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.15,
+      1.58
+     ],
+     "z": 51,
+     "file": "Rigs/ninja_giant/arm_lower_f.png",
+     "spritePivot": [
+      0.4656250000000002,
+      0.797638888888889
+     ],
+     "size": [
+      64,
+      144
+     ]
+    },
+    {
+     "name": "weapon_f",
+     "parent": "hand_f",
+     "pivot": [
+      0.2,
+      1.02
+     ],
+     "z": 52,
+     "file": "Rigs/ninja_giant/weapon_f.png",
+     "spritePivot": [
+      0.19428571428571434,
+      0.811953125
+     ],
+     "size": [
+      210,
+      256
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.19,
+      1.14
+     ],
+     "z": 53,
+     "file": "Rigs/ninja_giant/hand_f.png",
+     "spritePivot": [
+      0.4721311475409838,
+      0.8993442622950822
+     ],
+     "size": [
+      61,
+      61
+     ]
+    }
+   ],
+   "locators": {
+    "shield_center": {
+     "part": "shield",
+     "x": 0.44,
+     "y": 1.5
+    },
+    "kanabo_tip": {
+     "part": "weapon_f",
+     "x": 0.8895000000000001,
+     "y": 0.1374
+    },
+    "kanabo_head": {
+     "part": "weapon_f",
+     "x": 0.7418,
+     "y": 0.32659999999999995
+    }
+   },
+   "bind": "Rigs/ninja_giant/_bind.png",
+   "bindPivot": [
+    0.3134158741551528,
+    0.022203719122953047
+   ]
+  },
+  {
+   "rig": "ninja_guns",
+   "source": "art/characters/ninja_guns.svg",
+   "height": 1.5,
+   "parts": [
+    {
+     "name": "scarf_3",
+     "parent": "scarf_2",
+     "pivot": [
+      -0.34,
+      0.902
+     ],
+     "z": 2,
+     "file": "Rigs/ninja_guns/scarf_3.png",
+     "spritePivot": [
+      0.8635294117647059,
+      0.8296969696969705
+     ],
+     "size": [
+      34,
+      33
+     ]
+    },
+    {
+     "name": "scarf_2",
+     "parent": "scarf_1",
+     "pivot": [
+      -0.2,
+      1.012
+     ],
+     "z": 3,
+     "file": "Rigs/ninja_guns/scarf_2.png",
+     "spritePivot": [
+      0.8778947368421053,
+      0.8210810810810817
+     ],
+     "size": [
+      38,
+      37
+     ]
+    },
+    {
+     "name": "scarf_1",
+     "parent": "torso",
+     "pivot": [
+      -0.05,
+      1.112
+     ],
+     "z": 4,
+     "file": "Rigs/ninja_guns/scarf_1.png",
+     "spritePivot": [
+      0.8657142857142857,
+      0.7995348837209308
+     ],
+     "size": [
+      42,
+      43
+     ]
+    },
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.035,
+      1.078
+     ],
+     "z": 8,
+     "file": "Rigs/ninja_guns/arm_upper_b.png",
+     "spritePivot": [
+      0.51125,
+      0.8185882352941178
+     ],
+     "size": [
+      32,
+      85
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      -0.025,
+      0.7979999999999999
+     ],
+     "z": 9,
+     "file": "Rigs/ninja_guns/arm_lower_b.png",
+     "spritePivot": [
+      0.47714285714285715,
+      0.816164383561644
+     ],
+     "size": [
+      28,
+      73
+     ]
+    },
+    {
+     "name": "weapon_b",
+     "parent": "hand_b",
+     "pivot": [
+      0.0,
+      0.512
+     ],
+     "z": 9,
+     "file": "Rigs/ninja_guns/weapon_b.png",
+     "spritePivot": [
+      0.20262295081967213,
+      0.5090476190476196
+     ],
+     "size": [
+      61,
+      42
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      -0.01,
+      0.5579999999999999
+     ],
+     "z": 11,
+     "file": "Rigs/ninja_guns/hand_b.png",
+     "spritePivot": [
+      0.4414285714285714,
+      0.8421428571428575
+     ],
+     "size": [
+      28,
+      28
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.03,
+      0.7245
+     ],
+     "z": 12,
+     "file": "Rigs/ninja_guns/leg_upper_b.png",
+     "spritePivot": [
+      0.5094736842105263,
+      0.8048979591836737
+     ],
+     "size": [
+      38,
+      98
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.015,
+      0.405
+     ],
+     "z": 13,
+     "file": "Rigs/ninja_guns/leg_lower_b.png",
+     "spritePivot": [
+      0.512,
+      0.83123595505618
+     ],
+     "size": [
+      30,
+      89
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.025,
+      0.09300000000000001
+     ],
+     "z": 14,
+     "file": "Rigs/ninja_guns/foot_b.png",
+     "spritePivot": [
+      0.30098360655737705,
+      0.6961290322580658
+     ],
+     "size": [
+      61,
+      31
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      0.7575
+     ],
+     "z": 18,
+     "file": "Rigs/ninja_guns/hip.png",
+     "spritePivot": [
+      0.5058064516129032,
+      0.5851428571428576
+     ],
+     "size": [
+      62,
+      35
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      0.8025
+     ],
+     "z": 20,
+     "file": "Rigs/ninja_guns/torso.png",
+     "spritePivot": [
+      0.49,
+      0.03397260273972624
+     ],
+     "size": [
+      64,
+      73
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.025,
+      0.7245
+     ],
+     "z": 24,
+     "file": "Rigs/ninja_guns/leg_upper_f.png",
+     "spritePivot": [
+      0.5094736842105266,
+      0.8048979591836737
+     ],
+     "size": [
+      38,
+      98
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.04,
+      0.405
+     ],
+     "z": 25,
+     "file": "Rigs/ninja_guns/leg_lower_f.png",
+     "spritePivot": [
+      0.4954838709677424,
+      0.83123595505618
+     ],
+     "size": [
+      31,
+      89
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.03,
+      0.09300000000000001
+     ],
+     "z": 26,
+     "file": "Rigs/ninja_guns/foot_f.png",
+     "spritePivot": [
+      0.30098360655737727,
+      0.6961290322580658
+     ],
+     "size": [
+      61,
+      31
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.02,
+      1.1420000000000001
+     ],
+     "z": 30,
+     "file": "Rigs/ninja_guns/head.png",
+     "spritePivot": [
+      0.46615384615384614,
+      0.20197802197802228
+     ],
+     "size": [
+      78,
+      91
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.03,
+      1.317
+     ],
+     "z": 31,
+     "file": "Rigs/ninja_guns/headgear.png",
+     "spritePivot": [
+      0.4386956521739132,
+      0.13516129032258062
+     ],
+     "size": [
+      92,
+      62
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.03,
+      1.078
+     ],
+     "z": 40,
+     "file": "Rigs/ninja_guns/arm_upper_f.png",
+     "spritePivot": [
+      0.4707692307692311,
+      0.8185882352941178
+     ],
+     "size": [
+      39,
+      85
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.045,
+      0.7979999999999999
+     ],
+     "z": 41,
+     "file": "Rigs/ninja_guns/arm_lower_f.png",
+     "spritePivot": [
+      0.4606896551724143,
+      0.816164383561644
+     ],
+     "size": [
+      29,
+      73
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.065,
+      0.5579999999999999
+     ],
+     "z": 43,
+     "file": "Rigs/ninja_guns/hand_f.png",
+     "spritePivot": [
+      0.4414285714285719,
+      0.8421428571428575
+     ],
+     "size": [
+      28,
+      28
+     ]
+    },
+    {
+     "name": "weapon_f",
+     "parent": "hand_f",
+     "pivot": [
+      0.075,
+      0.512
+     ],
+     "z": 43,
+     "file": "Rigs/ninja_guns/weapon_f.png",
+     "spritePivot": [
+      0.20600000000000024,
+      0.5090476190476196
+     ],
+     "size": [
+      60,
+      42
+     ]
+    }
+   ],
+   "locators": {
+    "muzzle_b": {
+     "part": "weapon_b",
+     "x": 0.235,
+     "y": 0.5720000000000001
+    },
+    "throw": {
+     "part": "hand_f",
+     "x": 0.095,
+     "y": 0.532
+    },
+    "muzzle": {
+     "part": "weapon_f",
+     "x": 0.31,
+     "y": 0.5720000000000001
+    }
+   },
+   "bind": "Rigs/ninja_guns/_bind.png",
+   "bindPivot": [
+    0.5809003578828404,
+    0.038889199307146516
+   ]
+  },
+  {
+   "rig": "ninja_smoke",
+   "source": "art/characters/ninja_smoke.svg",
+   "height": 1.5,
+   "parts": [
+    {
+     "name": "cloak",
+     "parent": "torso",
+     "pivot": [
+      -0.08,
+      1.068
+     ],
+     "z": 6,
+     "file": "Rigs/ninja_smoke/cloak.png",
+     "spritePivot": [
+      0.7019230769230769,
+      0.9574257425742575
+     ],
+     "size": [
+      104,
+      202
+     ]
+    },
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.035,
+      1.078
+     ],
+     "z": 8,
+     "file": "Rigs/ninja_smoke/arm_upper_b.png",
+     "spritePivot": [
+      0.5,
+      0.8164705882352942
+     ],
+     "size": [
+      32,
+      85
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      -0.025,
+      0.7979999999999999
+     ],
+     "z": 9,
+     "file": "Rigs/ninja_smoke/arm_lower_b.png",
+     "spritePivot": [
+      0.48148148148148145,
+      0.8136986301369864
+     ],
+     "size": [
+      27,
+      73
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      -0.01,
+      0.5579999999999999
+     ],
+     "z": 11,
+     "file": "Rigs/ninja_smoke/hand_b.png",
+     "spritePivot": [
+      0.42857142857142855,
+      0.8357142857142859
+     ],
+     "size": [
+      28,
+      28
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.03,
+      0.7245
+     ],
+     "z": 12,
+     "file": "Rigs/ninja_smoke/leg_upper_b.png",
+     "spritePivot": [
+      0.5,
+      0.8050505050505052
+     ],
+     "size": [
+      38,
+      99
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.015,
+      0.405
+     ],
+     "z": 13,
+     "file": "Rigs/ninja_smoke/leg_lower_b.png",
+     "spritePivot": [
+      0.5,
+      0.8311111111111112
+     ],
+     "size": [
+      30,
+      90
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.025,
+      0.09300000000000001
+     ],
+     "z": 14,
+     "file": "Rigs/ninja_smoke/foot_b.png",
+     "spritePivot": [
+      0.29508196721311475,
+      0.7000000000000011
+     ],
+     "size": [
+      61,
+      32
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      0.7575
+     ],
+     "z": 18,
+     "file": "Rigs/ninja_smoke/hip.png",
+     "spritePivot": [
+      0.5,
+      0.5970588235294121
+     ],
+     "size": [
+      62,
+      34
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      0.8025
+     ],
+     "z": 20,
+     "file": "Rigs/ninja_smoke/torso.png",
+     "spritePivot": [
+      0.4852941176470588,
+      0.05657894736842117
+     ],
+     "size": [
+      68,
+      76
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.025,
+      0.7245
+     ],
+     "z": 24,
+     "file": "Rigs/ninja_smoke/leg_upper_f.png",
+     "spritePivot": [
+      0.5,
+      0.8050505050505052
+     ],
+     "size": [
+      38,
+      99
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.04,
+      0.405
+     ],
+     "z": 25,
+     "file": "Rigs/ninja_smoke/leg_lower_f.png",
+     "spritePivot": [
+      0.5,
+      0.8311111111111112
+     ],
+     "size": [
+      30,
+      90
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.03,
+      0.09300000000000001
+     ],
+     "z": 26,
+     "file": "Rigs/ninja_smoke/foot_f.png",
+     "spritePivot": [
+      0.29508196721311475,
+      0.7000000000000011
+     ],
+     "size": [
+      61,
+      32
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.02,
+      1.1420000000000001
+     ],
+     "z": 30,
+     "file": "Rigs/ninja_smoke/head.png",
+     "spritePivot": [
+      0.47368421052631576,
+      0.20000000000000018
+     ],
+     "size": [
+      76,
+      91
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.03,
+      1.317
+     ],
+     "z": 31,
+     "file": "Rigs/ninja_smoke/headgear.png",
+     "spritePivot": [
+      0.5981308411214953,
+      0.5072164948453607
+     ],
+     "size": [
+      107,
+      97
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.03,
+      1.078
+     ],
+     "z": 40,
+     "file": "Rigs/ninja_smoke/arm_upper_f.png",
+     "spritePivot": [
+      0.5,
+      0.8164705882352942
+     ],
+     "size": [
+      32,
+      85
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.045,
+      0.7979999999999999
+     ],
+     "z": 41,
+     "file": "Rigs/ninja_smoke/arm_lower_f.png",
+     "spritePivot": [
+      0.4642857142857143,
+      0.8136986301369864
+     ],
+     "size": [
+      28,
+      73
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.065,
+      0.5579999999999999
+     ],
+     "z": 43,
+     "file": "Rigs/ninja_smoke/hand_f.png",
+     "spritePivot": [
+      0.3111111111111111,
+      0.5783783783783785
+     ],
+     "size": [
+      45,
+      37
+     ]
+    }
+   ],
+   "locators": {
+    "cast": {
+     "part": "hand_f",
+     "x": 0.255,
+     "y": 0.532
+    }
+   },
+   "bind": "Rigs/ninja_smoke/_bind.png",
+   "bindPivot": [
+    0.5988335763382628,
+    0.039531977734863166
+   ]
+  },
+  {
+   "rig": "ninja_sword",
+   "source": "art/characters/ninja_sword.svg",
+   "height": 1.5,
+   "parts": [
+    {
+     "name": "scarf_3",
+     "parent": "scarf_2",
+     "pivot": [
+      -0.4,
+      0.902
+     ],
+     "z": 2,
+     "file": "Rigs/ninja_sword/scarf_3.png",
+     "spritePivot": [
+      0.8914893617021278,
+      0.8315000000000005
+     ],
+     "size": [
+      47,
+      40
+     ]
+    },
+    {
+     "name": "scarf_2",
+     "parent": "scarf_1",
+     "pivot": [
+      -0.22,
+      1.022
+     ],
+     "z": 3,
+     "file": "Rigs/ninja_sword/scarf_2.png",
+     "spritePivot": [
+      0.8914893617021278,
+      0.8157142857142862
+     ],
+     "size": [
+      47,
+      42
+     ]
+    },
+    {
+     "name": "scarf_1",
+     "parent": "torso",
+     "pivot": [
+      -0.05,
+      1.112
+     ],
+     "z": 4,
+     "file": "Rigs/ninja_sword/scarf_1.png",
+     "spritePivot": [
+      0.8866666666666668,
+      0.7967441860465121
+     ],
+     "size": [
+      45,
+      43
+     ]
+    },
+    {
+     "name": "arm_upper_b",
+     "parent": "torso",
+     "pivot": [
+      -0.035,
+      1.078
+     ],
+     "z": 8,
+     "file": "Rigs/ninja_sword/arm_upper_b.png",
+     "spritePivot": [
+      0.5129032258064518,
+      0.8171764705882354
+     ],
+     "size": [
+      31,
+      85
+     ]
+    },
+    {
+     "name": "arm_lower_b",
+     "parent": "arm_upper_b",
+     "pivot": [
+      -0.025,
+      0.7979999999999999
+     ],
+     "z": 9,
+     "file": "Rigs/ninja_sword/arm_lower_b.png",
+     "spritePivot": [
+      0.47777777777777797,
+      0.823380281690141
+     ],
+     "size": [
+      27,
+      71
+     ]
+    },
+    {
+     "name": "hand_b",
+     "parent": "arm_lower_b",
+     "pivot": [
+      -0.01,
+      0.5579999999999999
+     ],
+     "z": 11,
+     "file": "Rigs/ninja_sword/hand_b.png",
+     "spritePivot": [
+      0.44074074074074093,
+      0.8318518518518522
+     ],
+     "size": [
+      27,
+      27
+     ]
+    },
+    {
+     "name": "leg_upper_b",
+     "parent": "hip",
+     "pivot": [
+      -0.03,
+      0.7245
+     ],
+     "z": 12,
+     "file": "Rigs/ninja_sword/leg_upper_b.png",
+     "spritePivot": [
+      0.5108108108108109,
+      0.8119587628865981
+     ],
+     "size": [
+      37,
+      97
+     ]
+    },
+    {
+     "name": "leg_lower_b",
+     "parent": "leg_upper_b",
+     "pivot": [
+      -0.015,
+      0.405
+     ],
+     "z": 13,
+     "file": "Rigs/ninja_sword/leg_lower_b.png",
+     "spritePivot": [
+      0.49666666666666687,
+      0.8298876404494384
+     ],
+     "size": [
+      30,
+      89
+     ]
+    },
+    {
+     "name": "foot_b",
+     "parent": "leg_lower_b",
+     "pivot": [
+      -0.025,
+      0.09300000000000001
+     ],
+     "z": 14,
+     "file": "Rigs/ninja_sword/foot_b.png",
+     "spritePivot": [
+      0.29137931034482767,
+      0.6922580645161303
+     ],
+     "size": [
+      58,
+      31
+     ]
+    },
+    {
+     "name": "hip",
+     "parent": "",
+     "pivot": [
+      0.0,
+      0.7575
+     ],
+     "z": 18,
+     "file": "Rigs/ninja_sword/hip.png",
+     "spritePivot": [
+      0.5720588235294118,
+      0.6211111111111115
+     ],
+     "size": [
+      68,
+      36
+     ]
+    },
+    {
+     "name": "torso",
+     "parent": "hip",
+     "pivot": [
+      0.0,
+      0.8025
+     ],
+     "z": 20,
+     "file": "Rigs/ninja_sword/torso.png",
+     "spritePivot": [
+      0.48166666666666674,
+      0.057368421052631735
+     ],
+     "size": [
+      60,
+      76
+     ]
+    },
+    {
+     "name": "leg_upper_f",
+     "parent": "hip",
+     "pivot": [
+      0.025,
+      0.7245
+     ],
+     "z": 24,
+     "file": "Rigs/ninja_sword/leg_upper_f.png",
+     "spritePivot": [
+      0.5108108108108109,
+      0.8119587628865981
+     ],
+     "size": [
+      37,
+      97
+     ]
+    },
+    {
+     "name": "leg_lower_f",
+     "parent": "leg_upper_f",
+     "pivot": [
+      0.04,
+      0.405
+     ],
+     "z": 25,
+     "file": "Rigs/ninja_sword/leg_lower_f.png",
+     "spritePivot": [
+      0.49666666666666687,
+      0.8298876404494384
+     ],
+     "size": [
+      30,
+      89
+     ]
+    },
+    {
+     "name": "foot_f",
+     "parent": "leg_lower_f",
+     "pivot": [
+      0.03,
+      0.09300000000000001
+     ],
+     "z": 26,
+     "file": "Rigs/ninja_sword/foot_f.png",
+     "spritePivot": [
+      0.29137931034482767,
+      0.6922580645161303
+     ],
+     "size": [
+      58,
+      31
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "torso",
+     "pivot": [
+      0.02,
+      1.1420000000000001
+     ],
+     "z": 30,
+     "file": "Rigs/ninja_sword/head.png",
+     "spritePivot": [
+      0.4432098765432099,
+      0.20065934065934088
+     ],
+     "size": [
+      81,
+      91
+     ]
+    },
+    {
+     "name": "headgear",
+     "parent": "head",
+     "pivot": [
+      0.03,
+      1.317
+     ],
+     "z": 31,
+     "file": "Rigs/ninja_sword/headgear.png",
+     "spritePivot": [
+      0.603125,
+      -0.06692307692307731
+     ],
+     "size": [
+      96,
+      26
+     ]
+    },
+    {
+     "name": "weapon_f",
+     "parent": "hand_f",
+     "pivot": [
+      0.075,
+      0.512
+     ],
+     "z": 39,
+     "file": "Rigs/ninja_sword/weapon_f.png",
+     "spritePivot": [
+      0.16450000000000004,
+      0.7168888888888894
+     ],
+     "size": [
+      200,
+      45
+     ]
+    },
+    {
+     "name": "arm_upper_f",
+     "parent": "torso",
+     "pivot": [
+      0.03,
+      1.078
+     ],
+     "z": 40,
+     "file": "Rigs/ninja_sword/arm_upper_f.png",
+     "spritePivot": [
+      0.48064516129032275,
+      0.8150000000000001
+     ],
+     "size": [
+      31,
+      84
+     ]
+    },
+    {
+     "name": "arm_lower_f",
+     "parent": "arm_upper_f",
+     "pivot": [
+      0.045,
+      0.7979999999999999
+     ],
+     "z": 41,
+     "file": "Rigs/ninja_sword/arm_lower_f.png",
+     "spritePivot": [
+      0.4607142857142859,
+      0.8258333333333334
+     ],
+     "size": [
+      28,
+      72
+     ]
+    },
+    {
+     "name": "hand_f",
+     "parent": "arm_lower_f",
+     "pivot": [
+      0.065,
+      0.5579999999999999
+     ],
+     "z": 43,
+     "file": "Rigs/ninja_sword/hand_f.png",
+     "spritePivot": [
+      0.44074074074074093,
+      0.8318518518518522
+     ],
+     "size": [
+      27,
+      27
+     ]
+    }
+   ],
+   "locators": {
+    "blade_tip": {
+     "part": "weapon_f",
+     "x": 0.8941,
+     "y": 0.3776
+    },
+    "blade_mid": {
+     "part": "weapon_f",
+     "x": 0.5236999999999999,
+     "y": 0.465
+    }
+   },
+   "bind": "Rigs/ninja_sword/_bind.png",
+   "bindPivot": [
+    0.41407693599865614,
+    0.039086171373166945
+   ]
+  }
+ ],
+ "sprites": [
+  {
+   "id": "L1_archer_watch_platform",
+   "file": "Props/L1/L1_archer_watch_platform.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.6513761467889908
+   ],
+   "size": [
+    800,
+    2180
+   ],
+   "size-units": "4.00,10.90",
+   "locators": {
+    "deck": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "L1_arena_gate_closed",
+   "file": "Props/L1/L1_arena_gate_closed.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.004950495049504955
+   ],
+   "size": [
+    256,
+    808
+   ],
+   "size-units": "1.28,4.04"
+  },
+  {
+   "id": "L1_arena_gate_open",
+   "file": "Props/L1/L1_arena_gate_open.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.004950495049504955
+   ],
+   "size": [
+    256,
+    808
+   ],
+   "size-units": "1.28,4.04"
+  },
+  {
+   "id": "L1_bamboo_large",
+   "file": "Props/L1/L1_bamboo_large.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.017393119282012037
+   ],
+   "size": [
+    600,
+    1150
+   ],
+   "size-units": "3.00,5.75"
+  },
+  {
+   "id": "L1_bamboo_medium",
+   "file": "Props/L1/L1_bamboo_medium.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.023810657650364275
+   ],
+   "size": [
+    516,
+    840
+   ],
+   "size-units": "2.58,4.20"
+  },
+  {
+   "id": "L1_bamboo_small",
+   "file": "Props/L1/L1_bamboo_small.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.03850003850003847
+   ],
+   "size": [
+    432,
+    519
+   ],
+   "size-units": "2.16,2.60"
+  },
+  {
+   "id": "L1_bamboo_spikes",
+   "file": "Props/L1/L1_bamboo_spikes.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.07843137254901966
+   ],
+   "size": [
+    440,
+    204
+   ],
+   "size-units": "2.20,1.02"
+  },
+  {
+   "id": "L1_bg_far",
+   "file": "Backgrounds/L1_bg_far.png",
+   "kind": "parallax",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2400,
+    1200
+   ],
+   "parallax": "0.15"
+  },
+  {
+   "id": "L1_bg_mid",
+   "file": "Backgrounds/L1_bg_mid.png",
+   "kind": "parallax",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2400,
+    1200
+   ],
+   "parallax": "0.35"
+  },
+  {
+   "id": "L1_bg_near",
+   "file": "Backgrounds/L1_bg_near.png",
+   "kind": "parallax",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2400,
+    1200
+   ],
+   "parallax": "0.6"
+  },
+  {
+   "id": "L1_bg_sky",
+   "file": "Backgrounds/L1_bg_sky.png",
+   "kind": "parallax",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2400,
+    1200
+   ],
+   "parallax": "0.0"
+  },
+  {
+   "id": "L1_bridge_plank",
+   "file": "Props/L1/L1_bridge_plank.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.01941747572815533
+   ],
+   "size": [
+    200,
+    206
+   ],
+   "size-units": "1.00,1.03"
+  },
+  {
+   "id": "L1_bridge_plank_debris_1",
+   "file": "Props/L1/L1_bridge_plank_debris_1.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    112,
+    56
+   ],
+   "size-units": "0.56,0.28"
+  },
+  {
+   "id": "L1_bridge_plank_debris_2",
+   "file": "Props/L1/L1_bridge_plank_debris_2.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    112,
+    56
+   ],
+   "size-units": "0.56,0.28"
+  },
+  {
+   "id": "L1_bridge_plank_debris_3",
+   "file": "Props/L1/L1_bridge_plank_debris_3.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    112,
+    56
+   ],
+   "size-units": "0.56,0.28"
+  },
+  {
+   "id": "L1_checkpoint_lantern_lit",
+   "file": "Props/L1/L1_checkpoint_lantern_lit.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.04424778761061943
+   ],
+   "size": [
+    480,
+    452
+   ],
+   "size-units": "2.40,2.26",
+   "locators": {
+    "flame": [
+     0.0,
+     1.11
+    ]
+   }
+  },
+  {
+   "id": "L1_checkpoint_lantern_unlit",
+   "file": "Props/L1/L1_checkpoint_lantern_unlit.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.052631578947368474
+   ],
+   "size": [
+    224,
+    380
+   ],
+   "size-units": "1.12,1.90",
+   "locators": {
+    "flame": [
+     0.0,
+     1.11
+    ]
+   }
+  },
+  {
+   "id": "L1_edgecaps_0",
+   "file": "Tiles/L1_edgecaps/edgecap_0.png",
+   "kind": "edgecap",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.0
+   ],
+   "size": [
+    200,
+    80
+   ],
+   "variant": "grass_short"
+  },
+  {
+   "id": "L1_edgecaps_1",
+   "file": "Tiles/L1_edgecaps/edgecap_1.png",
+   "kind": "edgecap",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.0
+   ],
+   "size": [
+    200,
+    80
+   ],
+   "variant": "grass_tall"
+  },
+  {
+   "id": "L1_edgecaps_2",
+   "file": "Tiles/L1_edgecaps/edgecap_2.png",
+   "kind": "edgecap",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.0
+   ],
+   "size": [
+    200,
+    80
+   ],
+   "variant": "moss"
+  },
+  {
+   "id": "L1_edgecaps_3",
+   "file": "Tiles/L1_edgecaps/edgecap_3.png",
+   "kind": "edgecap",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.0
+   ],
+   "size": [
+    200,
+    80
+   ],
+   "variant": "grass_stones"
+  },
+  {
+   "id": "L1_fg",
+   "file": "Backgrounds/L1_fg.png",
+   "kind": "parallax",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2400,
+    1200
+   ],
+   "parallax": "1.2"
+  },
+  {
+   "id": "L1_pickup_glow_orb",
+   "file": "Props/L1/L1_pickup_glow_orb.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    320,
+    320
+   ],
+   "size-units": "1.60,1.60"
+  },
+  {
+   "id": "L1_pickup_glow_scroll",
+   "file": "Props/L1/L1_pickup_glow_scroll.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    320,
+    232
+   ],
+   "size-units": "1.60,1.16"
+  },
+  {
+   "id": "L1_pickup_orb",
+   "file": "Props/L1/L1_pickup_orb.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    124,
+    124
+   ],
+   "size-units": "0.62,0.62"
+  },
+  {
+   "id": "L1_pickup_scroll",
+   "file": "Props/L1/L1_pickup_scroll.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    128,
+    64
+   ],
+   "size-units": "0.64,0.32"
+  },
+  {
+   "id": "L1_raft_platform",
+   "file": "Props/L1/L1_raft_platform.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.8846153846153846
+   ],
+   "size": [
+    720,
+    104
+   ],
+   "size-units": "3.60,0.52",
+   "locators": {
+    "deck": [
+     0.0,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "L1_rock_1",
+   "file": "Props/L1/L1_rock_1.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.07999999999999996
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "size-units": "1.60,1.00"
+  },
+  {
+   "id": "L1_rock_2",
+   "file": "Props/L1/L1_rock_2.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.46551724137931033,
+    0.1333333333333333
+   ],
+   "size": [
+    232,
+    120
+   ],
+   "size-units": "1.16,0.60"
+  },
+  {
+   "id": "L1_rope_post",
+   "file": "Props/L1/L1_rope_post.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.32558139534883723,
+    0.051948051948051965
+   ],
+   "size": [
+    172,
+    308
+   ],
+   "size-units": "0.86,1.54"
+  },
+  {
+   "id": "L1_signpost",
+   "file": "Props/L1/L1_signpost.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.38461538461538464,
+    0.04597701149425293
+   ],
+   "size": [
+    260,
+    348
+   ],
+   "size-units": "1.30,1.74"
+  },
+  {
+   "id": "L1_swinging_log",
+   "file": "Props/L1/L1_swinging_log.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.974910394265233
+   ],
+   "size": [
+    560,
+    1116
+   ],
+   "size-units": "2.80,5.58",
+   "locators": {
+    "pivot": [
+     0.0,
+     -0.0
+    ],
+    "log": [
+     0.0,
+     -5.1
+    ]
+   }
+  },
+  {
+   "id": "L1_tileset_tile_00",
+   "file": "Tiles/L1_tileset/tile_00.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 0
+  },
+  {
+   "id": "L1_tileset_tile_01",
+   "file": "Tiles/L1_tileset/tile_01.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 1
+  },
+  {
+   "id": "L1_tileset_tile_02",
+   "file": "Tiles/L1_tileset/tile_02.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 2
+  },
+  {
+   "id": "L1_tileset_tile_03",
+   "file": "Tiles/L1_tileset/tile_03.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 3
+  },
+  {
+   "id": "L1_tileset_tile_04",
+   "file": "Tiles/L1_tileset/tile_04.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 4
+  },
+  {
+   "id": "L1_tileset_tile_05",
+   "file": "Tiles/L1_tileset/tile_05.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 5
+  },
+  {
+   "id": "L1_tileset_tile_06",
+   "file": "Tiles/L1_tileset/tile_06.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 6
+  },
+  {
+   "id": "L1_tileset_tile_07",
+   "file": "Tiles/L1_tileset/tile_07.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 7
+  },
+  {
+   "id": "L1_tileset_tile_08",
+   "file": "Tiles/L1_tileset/tile_08.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 8
+  },
+  {
+   "id": "L1_tileset_tile_09",
+   "file": "Tiles/L1_tileset/tile_09.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 9
+  },
+  {
+   "id": "L1_tileset_tile_10",
+   "file": "Tiles/L1_tileset/tile_10.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 10
+  },
+  {
+   "id": "L1_tileset_tile_11",
+   "file": "Tiles/L1_tileset/tile_11.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 11
+  },
+  {
+   "id": "L1_tileset_tile_12",
+   "file": "Tiles/L1_tileset/tile_12.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 12
+  },
+  {
+   "id": "L1_tileset_tile_13",
+   "file": "Tiles/L1_tileset/tile_13.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 13
+  },
+  {
+   "id": "L1_tileset_tile_14",
+   "file": "Tiles/L1_tileset/tile_14.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 14
+  },
+  {
+   "id": "L1_tileset_tile_15",
+   "file": "Tiles/L1_tileset/tile_15.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "solid",
+   "mask": 15
+  },
+  {
+   "id": "L1_tileset_tile_16",
+   "file": "Tiles/L1_tileset/tile_16.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "oneway_left",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_17",
+   "file": "Tiles/L1_tileset/tile_17.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "oneway_mid",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_18",
+   "file": "Tiles/L1_tileset/tile_18.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "oneway_right",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_19",
+   "file": "Tiles/L1_tileset/tile_19.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "spikes",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_20",
+   "file": "Tiles/L1_tileset/tile_20.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "bridge_plank",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_21",
+   "file": "Tiles/L1_tileset/tile_21.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "background_wall",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_22",
+   "file": "Tiles/L1_tileset/tile_22.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "water_surface",
+   "mask": -1
+  },
+  {
+   "id": "L1_tileset_tile_23",
+   "file": "Tiles/L1_tileset/tile_23.png",
+   "kind": "tile",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "tileKind": "water_body",
+   "mask": -1
+  },
+  {
+   "id": "L1_torii_gate",
+   "file": "Props/L1/L1_torii_gate.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.030612244897959218
+   ],
+   "size": [
+    1080,
+    784
+   ],
+   "size-units": "5.40,3.92"
+  },
+  {
+   "id": "L1_training_dummy",
+   "file": "Props/L1/L1_training_dummy.png",
+   "kind": "prop",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.0444444444444444
+   ],
+   "size": [
+    240,
+    360
+   ],
+   "size-units": "1.20,1.80"
+  },
+  {
+   "id": "L2_keyart_1920x1080",
+   "file": "KeyArt/L2_keyart_1920x1080.png",
+   "kind": "keyart",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "L3_keyart_1920x1080",
+   "file": "KeyArt/L3_keyart_1920x1080.png",
+   "kind": "keyart",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "L4_keyart_1920x1080",
+   "file": "KeyArt/L4_keyart_1920x1080.png",
+   "kind": "keyart",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "boss_finest_ninja_arena",
+   "file": "Boards/boss_finest_ninja_arena.png",
+   "kind": "board",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1480,
+    710
+   ]
+  },
+  {
+   "id": "boss_ninja_lord",
+   "file": "Concepts/boss_ninja_lord.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    384,
+    400
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "boss_street_overlord",
+   "file": "Concepts/boss_street_overlord.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    293,
+    329
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "boss_war_machine",
+   "file": "Concepts/boss_war_machine.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    536,
+    458
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "cutscene_opening_01_bg",
+   "file": "Story/cutscene_opening_01_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_01_chars",
+   "file": "Story/cutscene_opening_01_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_01_fg",
+   "file": "Story/cutscene_opening_01_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_01_full",
+   "file": "Story/Full/cutscene_opening_01.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "1"
+  },
+  {
+   "id": "cutscene_opening_02_bg",
+   "file": "Story/cutscene_opening_02_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_02_chars",
+   "file": "Story/cutscene_opening_02_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_02_fg",
+   "file": "Story/cutscene_opening_02_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_02_full",
+   "file": "Story/Full/cutscene_opening_02.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "2"
+  },
+  {
+   "id": "cutscene_opening_03_bg",
+   "file": "Story/cutscene_opening_03_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_03_chars",
+   "file": "Story/cutscene_opening_03_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_03_fg",
+   "file": "Story/cutscene_opening_03_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_03_full",
+   "file": "Story/Full/cutscene_opening_03.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "3"
+  },
+  {
+   "id": "cutscene_opening_04_bg",
+   "file": "Story/cutscene_opening_04_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_04_chars",
+   "file": "Story/cutscene_opening_04_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_04_fg",
+   "file": "Story/cutscene_opening_04_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_04_full",
+   "file": "Story/Full/cutscene_opening_04.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "4"
+  },
+  {
+   "id": "cutscene_opening_05_bg",
+   "file": "Story/cutscene_opening_05_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_05_chars",
+   "file": "Story/cutscene_opening_05_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_05_fg",
+   "file": "Story/cutscene_opening_05_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_05_full",
+   "file": "Story/Full/cutscene_opening_05.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "5"
+  },
+  {
+   "id": "cutscene_opening_06_bg",
+   "file": "Story/cutscene_opening_06_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_06_chars",
+   "file": "Story/cutscene_opening_06_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_06_fg",
+   "file": "Story/cutscene_opening_06_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_06_full",
+   "file": "Story/Full/cutscene_opening_06.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "6"
+  },
+  {
+   "id": "cutscene_opening_07_bg",
+   "file": "Story/cutscene_opening_07_bg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_07_chars",
+   "file": "Story/cutscene_opening_07_chars.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_07_fg",
+   "file": "Story/cutscene_opening_07_fg.png",
+   "kind": "story",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2120,
+    1280
+   ],
+   "pad": 100.0
+  },
+  {
+   "id": "cutscene_opening_07_full",
+   "file": "Story/Full/cutscene_opening_07.png",
+   "kind": "story_full",
+   "ppu": 50.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "panel": "7"
+  },
+  {
+   "id": "enemy_armed_guard",
+   "file": "Concepts/enemy_armed_guard.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    125,
+    202
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "enemy_drone_operator",
+   "file": "Concepts/enemy_drone_operator.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    203,
+    242
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "enemy_knife_thrower",
+   "file": "Concepts/enemy_knife_thrower.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    182,
+    198
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "enemy_machine_pilot",
+   "file": "Concepts/enemy_machine_pilot.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    202,
+    234
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "enemy_rocket_trooper",
+   "file": "Concepts/enemy_rocket_trooper.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    168,
+    202
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "enemy_shielded_brute",
+   "file": "Concepts/enemy_shielded_brute.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    260,
+    280
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "enemy_street_thug",
+   "file": "Concepts/enemy_street_thug.png",
+   "kind": "concept",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    126,
+    198
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "icon_app",
+   "file": "UI/icon_app.png",
+   "kind": "ui",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  {
+   "id": "icon_audio",
+   "file": "UI/icon_audio.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_back",
+   "file": "UI/icon_back.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_confirm",
+   "file": "UI/icon_confirm.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_controller",
+   "file": "UI/icon_controller.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_giant_primary",
+   "file": "UI/icon_giant_primary.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_giant_resource",
+   "file": "UI/icon_giant_resource.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_giant_special",
+   "file": "UI/icon_giant_special.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_guns_primary",
+   "file": "UI/icon_guns_primary.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_guns_resource",
+   "file": "UI/icon_guns_resource.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_guns_special",
+   "file": "UI/icon_guns_special.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_keyboard",
+   "file": "UI/icon_keyboard.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_pickup_orb",
+   "file": "UI/icon_pickup_orb.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_pickup_scroll",
+   "file": "UI/icon_pickup_scroll.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_settings",
+   "file": "UI/icon_settings.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_smoke_primary",
+   "file": "UI/icon_smoke_primary.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_smoke_resource",
+   "file": "UI/icon_smoke_resource.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_smoke_special",
+   "file": "UI/icon_smoke_special.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_squad_fallen",
+   "file": "UI/icon_squad_fallen.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "icon_squad_giant",
+   "file": "UI/icon_squad_giant.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "icon_squad_guns",
+   "file": "UI/icon_squad_guns.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "icon_squad_smoke",
+   "file": "UI/icon_squad_smoke.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "icon_squad_sword",
+   "file": "UI/icon_squad_sword.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "icon_sword_primary",
+   "file": "UI/icon_sword_primary.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_sword_resource",
+   "file": "UI/icon_sword_resource.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "icon_sword_special",
+   "file": "UI/icon_sword_special.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "keyart_cover_a4",
+   "file": "KeyArt/keyart_cover_a4.png",
+   "kind": "keyart",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1240,
+    1754
+   ]
+  },
+  {
+   "id": "keyart_main_1920x1080",
+   "file": "KeyArt/keyart_main_1920x1080.png",
+   "kind": "keyart",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "logo_ar_dark",
+   "file": "UI/logo_ar_dark.png",
+   "kind": "ui",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1200,
+    420
+   ]
+  },
+  {
+   "id": "logo_ar_light",
+   "file": "UI/logo_ar_light.png",
+   "kind": "ui",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1200,
+    420
+   ]
+  },
+  {
+   "id": "logo_dark",
+   "file": "UI/logo_dark.png",
+   "kind": "ui",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1200,
+    420
+   ]
+  },
+  {
+   "id": "logo_light",
+   "file": "UI/logo_light.png",
+   "kind": "ui",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1200,
+    420
+   ]
+  },
+  {
+   "id": "portrait_ninja_giant",
+   "file": "UI/portrait_ninja_giant.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  {
+   "id": "portrait_ninja_guns",
+   "file": "UI/portrait_ninja_guns.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  {
+   "id": "portrait_ninja_smoke",
+   "file": "UI/portrait_ninja_smoke.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  {
+   "id": "portrait_ninja_sword",
+   "file": "UI/portrait_ninja_sword.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  {
+   "id": "tex_ember",
+   "file": "VFX/tex_ember.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    64,
+    64
+   ]
+  },
+  {
+   "id": "tex_leaf",
+   "file": "VFX/tex_leaf.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    128,
+    128
+   ]
+  },
+  {
+   "id": "tex_ring",
+   "file": "VFX/tex_ring.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tex_slash_arc",
+   "file": "VFX/tex_slash_arc.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tex_smoke_curl",
+   "file": "VFX/tex_smoke_curl.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tex_soft_round",
+   "file": "VFX/tex_soft_round.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    128,
+    128
+   ]
+  },
+  {
+   "id": "tex_spark",
+   "file": "VFX/tex_spark.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    128,
+    128
+   ]
+  },
+  {
+   "id": "tex_streak",
+   "file": "VFX/tex_streak.png",
+   "kind": "vfx",
+   "ppu": 100.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    64
+   ]
+  },
+  {
+   "id": "ui_button_disabled",
+   "file": "UI/button_disabled.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    880,
+    192
+   ],
+   "border": [
+    88.0,
+    60.0,
+    88.0,
+    60.0
+   ]
+  },
+  {
+   "id": "ui_button_normal",
+   "file": "UI/button_normal.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    880,
+    192
+   ],
+   "border": [
+    88.0,
+    60.0,
+    88.0,
+    60.0
+   ]
+  },
+  {
+   "id": "ui_button_pressed",
+   "file": "UI/button_pressed.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    880,
+    192
+   ],
+   "border": [
+    88.0,
+    60.0,
+    88.0,
+    60.0
+   ]
+  },
+  {
+   "id": "ui_button_selected",
+   "file": "UI/button_selected.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    880,
+    192
+   ],
+   "border": [
+    88.0,
+    60.0,
+    88.0,
+    60.0
+   ]
+  },
+  {
+   "id": "ui_frame_banner",
+   "file": "UI/frame_banner.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    1440,
+    300
+   ],
+   "border": [
+    280.0,
+    0.0,
+    280.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ui_frame_panel",
+   "file": "UI/frame_panel.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    384,
+    384
+   ],
+   "border": [
+    96.0,
+    96.0,
+    96.0,
+    96.0
+   ]
+  },
+  {
+   "id": "ui_frame_prompt",
+   "file": "UI/frame_prompt.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    352,
+    160
+   ],
+   "border": [
+    56.0,
+    48.0,
+    56.0,
+    48.0
+   ]
+  },
+  {
+   "id": "ui_glyph_key_a",
+   "file": "UI/glyph_key_a.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_d",
+   "file": "UI/glyph_key_d.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_down",
+   "file": "UI/glyph_key_down.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_esc",
+   "file": "UI/glyph_key_esc.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_j",
+   "file": "UI/glyph_key_j.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_k",
+   "file": "UI/glyph_key_k.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_left",
+   "file": "UI/glyph_key_left.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_r",
+   "file": "UI/glyph_key_r.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_right",
+   "file": "UI/glyph_key_right.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_key_space",
+   "file": "UI/glyph_key_space.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    512,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_mouse_left",
+   "file": "UI/glyph_mouse_left.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    160,
+    224
+   ]
+  },
+  {
+   "id": "ui_glyph_mouse_right",
+   "file": "UI/glyph_mouse_right.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    160,
+    224
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_a",
+   "file": "UI/glyph_pad_a.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_b",
+   "file": "UI/glyph_pad_b.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_ls",
+   "file": "UI/glyph_pad_ls.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_rb",
+   "file": "UI/glyph_pad_rb.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    256,
+    160
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_start",
+   "file": "UI/glyph_pad_start.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_x",
+   "file": "UI/glyph_pad_x.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_glyph_pad_y",
+   "file": "UI/glyph_pad_y.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    192,
+    192
+   ]
+  },
+  {
+   "id": "ui_hud_bar_fill",
+   "file": "UI/hud_bar_fill.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    800,
+    40
+   ],
+   "border": [
+    16.0,
+    0.0,
+    16.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ui_hud_bar_frame",
+   "file": "UI/hud_bar_frame.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    880,
+    80
+   ],
+   "border": [
+    48.0,
+    0.0,
+    48.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ui_hud_boss_divider",
+   "file": "UI/hud_boss_divider.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    32,
+    88
+   ]
+  },
+  {
+   "id": "ui_hud_boss_frame",
+   "file": "UI/hud_boss_frame.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    2080,
+    128
+   ],
+   "border": [
+    160.0,
+    0.0,
+    160.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ui_hud_pip_off",
+   "file": "UI/hud_pip_off.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    64,
+    64
+   ]
+  },
+  {
+   "id": "ui_hud_pip_on",
+   "file": "UI/hud_pip_on.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    64,
+    64
+   ]
+  },
+  {
+   "id": "ui_hud_ring_fill",
+   "file": "UI/hud_ring_fill.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    144,
+    144
+   ]
+  },
+  {
+   "id": "ui_hud_ring_track",
+   "file": "UI/hud_ring_track.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    144,
+    144
+   ]
+  },
+  {
+   "id": "ui_stamp_fallen",
+   "file": "UI/stamp_fallen.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    840,
+    320
+   ]
+  },
+  {
+   "id": "ui_ui_slider",
+   "file": "UI/ui_slider.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    960,
+    64
+   ],
+   "border": [
+    28.0,
+    0.0,
+    28.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ui_ui_slider_knob",
+   "file": "UI/ui_slider_knob.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "ui_ui_toggle_off",
+   "file": "UI/ui_toggle_off.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    240,
+    112
+   ]
+  },
+  {
+   "id": "ui_ui_toggle_on",
+   "file": "UI/ui_toggle_on.png",
+   "kind": "ui",
+   "ppu": 200.0,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    240,
+    112
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+# Four Shadows: Arabic text. One entry per line: the English text, a tab, the Arabic text.
+# The English text is the key (as written in the code and the design data); "\n" is a line break.
+# Arabic is written without short-vowel marks (the game drops them). Brand and key names stay in Latin.
+# Checked by Tools/loc/check_loc.py, which lists English text the game shows that has no entry here.
+
+# ---- title, main menu, shell screens
+FOUR SHADOWS	الظلال الأربعة
+Four Shadows	الظلال الأربعة
+Press any key	اضغط أي زر
+Play	ابدأ اللعب
+Settings	الإعدادات
+Credits	الشكر والتقدير
+Quit	خروج
+END OF THE DEMO	نهاية النسخة التجريبية
+Thank you for playing Four Shadows: The Bamboo Forest.	شكرا للعبك الظلال الأربعة: غابة الخيزران.
+Level 1 cleared in {0}, attempt {1}, with {2} of 4 ninja fallen.	أنهيت المستوى 1 في {0}، في المحاولة {1}، وسقط {2} من 4 نينجا.
+Level 1 cleared.	أنهيت المستوى 1.
+Result	النتيجة
+Next	التالي
+The full game continues through the city streets, the Lord's headquarters and his office tower.	تستمر اللعبة الكاملة عبر شوارع المدينة ومقر السيد وبرج مكاتبه.
+Main Menu	القائمة الرئيسية
+A 2D action-platformer with roguelite elements	لعبة منصات وحركة ثنائية الأبعاد بعناصر روغلايت
+PRODUCED AND DEVELOPED BY	إنتاج وتطوير
+MADE WITH	صنعت باستخدام
+Unity 6 (Universal Render Pipeline, Input System, TextMeshPro)	Unity 6 (Universal Render Pipeline وInput System وTextMeshPro)
+Fonts: Bebas Neue, Inter, Yuji Syuku and Noto Kufi Arabic, SIL Open Font License 1.1	الخطوط: Bebas Neue وInter وYuji Syuku وNoto Kufi Arabic، برخصة SIL Open Font License 1.1
+Music and sound effects rendered from the project's own recipes	الموسيقى والمؤثرات الصوتية مولدة من وصفات المشروع نفسه
+Thank you for playing.	شكرا للعبك.
+
+# ---- level menus
+PAUSED	إيقاف مؤقت
+Resume	متابعة
+Restart Level	إعادة المستوى
+Quit to Menu	العودة إلى القائمة
+Restart Level reshuffles the squad.	إعادة المستوى تعيد ترتيب الفرقة عشوائيا.
+MISSION FAILED	فشلت المهمة
+The squad has fallen	سقطت الفرقة كلها
+The whole squad has fallen. The level restarts with the squad reshuffled.	سقطت الفرقة كلها. يبدأ المستوى من جديد بترتيب جديد للفرقة.
+LEVEL CLEAR	اكتمل المستوى
+Time	الوقت
+Ninja fallen	النينجا الساقطون
+{0} of 4	{0} من 4
+Attempt	المحاولة
+Continue	متابعة
+
+# ---- settings and controls
+SETTINGS	الإعدادات
+Master volume	مستوى الصوت العام
+Music volume	مستوى الموسيقى
+SFX volume	مستوى المؤثرات
+Fullscreen	ملء الشاشة
+Resolution	دقة العرض
+Screen shake	اهتزاز الشاشة
+Language	اللغة
+Controls	التحكم
+Back	رجوع
+CONTROLS	التحكم
+Action	الحركة
+Keyboard	لوحة المفاتيح
+Gamepad	يد التحكم
+Move	تحرك
+Jump	قفز
+Attack	هجوم
+Special	المهارة الخاصة
+Drop through	النزول عبر المنصة
+Hover (Smoke)	التحليق (الدخان)
+Reload (Guns)	إعادة التعبئة (المسدسات)
+Pause	إيقاف مؤقت
+A / D or arrow keys	A / D أو الأسهم
+J or left mouse	J أو زر الفأرة الأيسر
+K or right mouse	K أو زر الفأرة الأيمن
+Left stick	العصا اليسرى
+Y or RB	Y أو RB
+Down + Space	الأسفل + Space
+Down + A	الأسفل + A
+Hold Space while falling	اضغط Space مطولا أثناء السقوط
+Hold A while falling	اضغط A مطولا أثناء السقوط
+Space	Space
+Esc	Esc
+Start	Start
+Specials: Sword dash-slash, Smoke phase, Guns grenade, Giant block (press just before a hit to parry).	المهارات الخاصة: السيف ضربة الاندفاع، الدخان التلاشي، المسدسات القنبلة، العملاق الصد (اضغط قبيل الضربة مباشرة لترد الهجوم).
+
+# ---- HUD and banners
+CHECKPOINT	نقطة حفظ
+Lantern {0} of 3 lit	أضيء الفانوس {0} من 3
+Lantern {0} of {1}	الفانوس {0} من {1}
+FALLEN: {0}	سقط: {0}
+NEXT: {0}	التالي: {0}
+PHASE {0}	المرحلة {0}
+Duel: punish the recoveries	مبارزة: عاقبه بعد كل هجوم
+Kunai storms and teleports	عاصفة كوناي وانتقال خاطف
+He fights from the ledges	يقاتل من فوق الحواف
+Heavy charges: watch for the gold glint	اندفاعات ثقيلة: راقب الوميض الذهبي
+BOSS DEFEATED	هزمت الزعيم
+Boss of the Bamboo Forest	زعيم غابة الخيزران
+The way through the forest is open	انفتح الطريق عبر الغابة
+
+# ---- cutscene
+Esc / Start: skip     any key: next	Esc / Start: تخط     أي زر: التالي
+Dusk. Our master trained his four apprentices.	الغسق. درب معلمنا تلاميذه الأربعة.
+Each learned a different way to fight.	تعلم كل واحد منهم أسلوبا مختلفا في القتال.
+Then the Ninja Lord's shadows came.	ثم جاءت ظلال سيد النينجا.
+Our master fell to the Lord's finest blade.	سقط معلمنا أمام أمهر سيوف السيد.
+They carried him off into the night.	وحملوه بعيدا في الليل.
+We swore to bring him home before dawn.	أقسمنا أن نعيده إلى بيته قبل الفجر.
+
+# ---- squad, bosses, enemies, levels
+Sword	السيف
+Smoke	الدخان
+Guns	المسدسات
+Armored Giant	العملاق المدرع
+Dash-slash	ضربة الاندفاع
+Phase	التلاشي
+Grenade	القنبلة
+Block and parry	الصد ورد الهجوم
+The Lord's Finest Ninja	أمهر نينجا السيد
+Trainee Archer	رامي متدرب
+Scout Swordsman	سياف كشاف
+The Bamboo Forest	غابة الخيزران
+Test Gym	ساحة التدريب
+
+# ---- tutorial prompts (B5 meta)
+Move: A / D or Arrow Keys	تحرك: A / D أو الأسهم
+Move: Left Stick	تحرك: العصا اليسرى
+Attack: J or Left Mouse	هجوم: J أو زر الفأرة الأيسر
+Attack: X	هجوم: X
+Jump: Space	قفز: Space
+Jump: A	قفز: A
+Special: K or Right Mouse	المهارة الخاصة: K أو زر الفأرة الأيمن
+Special: Y or RB	المهارة الخاصة: Y أو RB
+Phase through attacks (uses 1 smoke charge)	تلاش عبر الهجمات (يستهلك شحنة دخان واحدة)
+Throw a grenade	ارم قنبلة
+Hold to block; tap just before a hit to parry	اضغط مطولا للصد، واضغط قبيل الضربة لترد الهجوم
+Reload: R	إعادة التعبئة: R
+Reload: B	إعادة التعبئة: B
+Hold Jump while falling to hover	اضغط القفز مطولا أثناء السقوط لتحلق
+Hold A while falling to hover	اضغط A مطولا أثناء السقوط لتحلق
+Drop through: Down + Space	النزول عبر المنصة: الأسفل + Space
+Drop through: Down + A	النزول عبر المنصة: الأسفل + A
+Lantern lit: the next ninja starts here	أضيء الفانوس: النينجا التالي يبدأ من هنا
+A fallen ninja is gone for this level. The next one takes over at the last lit lantern.	النينجا الساقط يخرج من هذا المستوى. يتولى التالي المهمة من آخر فانوس مضاء.
+Gold glint: the Giant can parry this	وميض ذهبي: يستطيع العملاق رد هذا الهجوم

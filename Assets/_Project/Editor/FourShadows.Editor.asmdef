@@ -1,0 +1,25 @@
+{
+  "name": "FourShadows.Editor",
+  "rootNamespace": "FourShadows.EditorTools",
+  "references": [
+    "FourShadows.Runtime",
+    "Unity.InputSystem",
+    "Unity.InputSystem.ForUI",
+    "Unity.UI",
+    "Unity.TextMeshPro",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.2D.Runtime",
+    "Unity.2D.Tilemap.Extras"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

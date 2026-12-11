@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0367db511ff75c74cb19697f4e973dcb, type: 3}
+  m_Name: VfxLibrary
+  m_EditorClassIdentifier: FourShadows.Runtime::FourShadows.VFX.VfxLibrary
+  effects:
+  - id: vfx_amb_dust_motes
+    prefab: {fileID: 1711576618256246711, guid: f945f3531a8b3ca4f846093941b54cc8, type: 3}
+    loop: 1
+    tintable: 0
+  - id: vfx_amb_fireflies
+    prefab: {fileID: 5375955932922351657, guid: c0c38fe989e92314f96ae55143fe4308, type: 3}
+    loop: 1
+    tintable: 0
+  - id: vfx_amb_leaves
+    prefab: {fileID: 3133949236848285019, guid: 405a01977d2737a4a904ade42d17faca, type: 3}
+    loop: 1
+    tintable: 0
+  - id: vfx_block_spark
+    prefab: {fileID: 4771559156029540522, guid: 440b7eb227b129e4db79f7528758a406, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_boss_phase_change
+    prefab: {fileID: 509424513933816224, guid: db518fed3c2039c49b1ca14297145372, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_boss_slam
+    prefab: {fileID: 6866998155576590817, guid: 5109432508995214c8477e8c2e539575, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_boss_slash
+    prefab: {fileID: 4223716990186093480, guid: 593324e84ee11974aa1d8f81cc124773, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_boss_teleport
+    prefab: {fileID: 1534755447624325092, guid: d92681175065ad3478e03cab56d50177, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_bridge_debris
+    prefab: {fileID: 7178634931218002768, guid: 13f3c3891018f4a4cb2620c46f0749e0, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_checkpoint_ignite
+    prefab: {fileID: 5300843262396203293, guid: e8ed216e80f3d8144a9b0c89abbfaae3, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_dash_trail
+    prefab: {fileID: 2275365463428407110, guid: 65b231df6a69ce847a552086838b2e15, type: 3}
+    loop: 0
+    tintable: 1
+  - id: vfx_defeat_smoke
+    prefab: {fileID: 2719601582813284053, guid: f46c68f24781ef44c9c147b59b406b47, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_dust_land
+    prefab: {fileID: 6596874762809593615, guid: 67cab20bd8c846942bed9d766befe1c7, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_dust_run
+    prefab: {fileID: 3836127348022416724, guid: c6a4604367c931449ab4b04a9249ba3b, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_grenade_explosion
+    prefab: {fileID: 5863462510460210088, guid: c64874f735c8bf4418b51f497fab7862, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_guard_break
+    prefab: {fileID: 2382056584063057415, guid: 882a09425dd0ff240887175332cb1f08, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_hit_spark
+    prefab: {fileID: 860179306382409497, guid: 0073484bc98b1d5469940208348b4045, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_hover
+    prefab: {fileID: 3841891645390631879, guid: a5b622e31e3cf25448d2fa57e062f3de, type: 3}
+    loop: 1
+    tintable: 0
+  - id: vfx_kanabo_impact
+    prefab: {fileID: 5650158834322970932, guid: 04c7e519f296d034797e1362f53ccbd7, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_lantern_flame
+    prefab: {fileID: 3965889150489031625, guid: 0e2de8e9435aafc4f893bef1d31e95eb, type: 3}
+    loop: 1
+    tintable: 0
+  - id: vfx_muzzle_guns
+    prefab: {fileID: 4682817551906246252, guid: ebd04d732b879654d9cec1d9a10c26fa, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_parry_flash
+    prefab: {fileID: 192107601145750820, guid: e9130aa9ab7690a47914117d286f1caa, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_phase_in
+    prefab: {fileID: 5324928243973419721, guid: c6e4342240d558044bf0f3ac27ea33a4, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_phase_out
+    prefab: {fileID: 7162058179456433845, guid: 6944ef380846be74aba225a7b298e996, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_pickup_orb
+    prefab: {fileID: 5896634469135860349, guid: 9308e4b84f66e864c9337d5991bdd146, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_pickup_scroll
+    prefab: {fileID: 7800702933937669255, guid: 643c06a8e7685cd4a8d4e293b5ca6880, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_player_hurt
+    prefab: {fileID: 1213372685030578132, guid: 6bf3e906f1ae84e4d9861b4583b2f856, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_slash_enemy
+    prefab: {fileID: 271670649315727743, guid: 138de80985eb59347b221e0346099358, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_slash_sword
+    prefab: {fileID: 7039823541117972767, guid: eea1cb97925b1a541a04677cb3cbc67e, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_smoke_bolt
+    prefab: {fileID: 7216195644931690008, guid: a6699ae195a5ba14fb4bd24ab7936d1b, type: 3}
+    loop: 1
+    tintable: 0
+  - id: vfx_smoke_bolt_hit
+    prefab: {fileID: 8855967598861700207, guid: 46a4cf5b4d8ab2a4599160fbb53672fc, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_stun_stars
+    prefab: {fileID: 6380305929693817410, guid: 0a4c2589fc4cdbf47a8699e51a36c403, type: 3}
+    loop: 0
+    tintable: 0
+  - id: vfx_swap_burst
+    prefab: {fileID: 4410574535184197029, guid: 38a153941eaa5f44d87f1f730779f3a1, type: 3}
+    loop: 0
+    tintable: 1
+  - id: vfx_telegraph_glint
+    prefab: {fileID: 3514263743803931982, guid: 403482ad23c86ca44ad244e147328e3d, type: 3}
+    loop: 0
+    tintable: 1
+  - id: vfx_tracer
+    prefab: {fileID: 4616432028724596108, guid: 0c9167897d92a90498898da19dcf7ab9, type: 3}
+    loop: 1
+    tintable: 0

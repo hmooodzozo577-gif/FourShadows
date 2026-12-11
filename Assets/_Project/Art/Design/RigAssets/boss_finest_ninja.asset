@@ -1,0 +1,8067 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d6031dd61e71584dabf42f8bc11b8a6, type: 3}
+  m_Name: boss_finest_ninja
+  m_EditorClassIdentifier: FourShadows.Runtime::FourShadows.VFX.RigData
+  rigId: boss_finest_ninja
+  height: 1.9
+  parts:
+  - name: scarf_3
+    parent: 1
+    pivot: {x: -0.5827, y: 1.0539}
+    z: 2
+    sprite: {fileID: 21300000, guid: 4ec56897c15c0bf4780b5cd74d3b04b0, type: 3}
+  - name: scarf_2
+    parent: 2
+    pivot: {x: -0.3167, y: 1.2565}
+    z: 3
+    sprite: {fileID: 21300000, guid: a182dec542f916f41b349360ca241312, type: 3}
+  - name: scarf_1
+    parent: 11
+    pivot: {x: -0.0633, y: 1.4085}
+    z: 4
+    sprite: {fileID: 21300000, guid: 09e9f5e164b99bd43b3cde1bd34e2c11, type: 3}
+  - name: arm_upper_b
+    parent: 11
+    pivot: {x: -0.0443, y: 1.3655}
+    z: 8
+    sprite: {fileID: 21300000, guid: 13a78cbb6e45ac54990132b9ee7439fb, type: 3}
+  - name: arm_lower_b
+    parent: 3
+    pivot: {x: -0.0317, y: 1.0108}
+    z: 9
+    sprite: {fileID: 21300000, guid: 60330dbc84b3c92438bc761efcabe517, type: 3}
+  - name: weapon_b
+    parent: 6
+    pivot: {x: 0, y: 0.6485}
+    z: 9
+    sprite: {fileID: 21300000, guid: 3adf5f817408d8e4d98ae4da1f6db948, type: 3}
+  - name: hand_b
+    parent: 4
+    pivot: {x: -0.0127, y: 0.7068}
+    z: 11
+    sprite: {fileID: 21300000, guid: 386a6128204d53b409ac9cb1a24b1212, type: 3}
+  - name: leg_upper_b
+    parent: 10
+    pivot: {x: -0.038, y: 0.9177}
+    z: 12
+    sprite: {fileID: 21300000, guid: 1686deb25aee9d847a987f8c025a4ce1, type: 3}
+  - name: leg_lower_b
+    parent: 7
+    pivot: {x: -0.019, y: 0.513}
+    z: 13
+    sprite: {fileID: 21300000, guid: 5194f00271cb7fd45948f33103e16954, type: 3}
+  - name: foot_b
+    parent: 8
+    pivot: {x: -0.0317, y: 0.1178}
+    z: 14
+    sprite: {fileID: 21300000, guid: 148e3521d617a4048b584dfd94e757eb, type: 3}
+  - name: hip
+    parent: -1
+    pivot: {x: 0, y: 0.9595}
+    z: 18
+    sprite: {fileID: 21300000, guid: 23e80a763df872f4c892b34cecb9b157, type: 3}
+  - name: torso
+    parent: 10
+    pivot: {x: 0, y: 1.0165}
+    z: 20
+    sprite: {fileID: 21300000, guid: 106354027cba6394f9bf5a7bd3242d4b, type: 3}
+  - name: leg_upper_f
+    parent: 10
+    pivot: {x: 0.0317, y: 0.9177}
+    z: 24
+    sprite: {fileID: 21300000, guid: bce72aeee2d53f947adaef7a05e95a8e, type: 3}
+  - name: leg_lower_f
+    parent: 12
+    pivot: {x: 0.0507, y: 0.513}
+    z: 25
+    sprite: {fileID: 21300000, guid: 97fd7277ffca0e541b415bbca1867e20, type: 3}
+  - name: foot_f
+    parent: 13
+    pivot: {x: 0.038, y: 0.1178}
+    z: 26
+    sprite: {fileID: 21300000, guid: baca69655f13f3c42b3b5acf23bebff0, type: 3}
+  - name: head
+    parent: 11
+    pivot: {x: 0.0253, y: 1.4465}
+    z: 30
+    sprite: {fileID: 21300000, guid: 6ec833078c41da74a9ca217d1fbc60e1, type: 3}
+  - name: headgear
+    parent: 15
+    pivot: {x: 0.038, y: 1.6861}
+    z: 31
+    sprite: {fileID: 21300000, guid: 56364cfa9dcf128478d319e7f833b92a, type: 3}
+  - name: weapon_f
+    parent: 20
+    pivot: {x: 0.095, y: 0.6485}
+    z: 39
+    sprite: {fileID: 21300000, guid: be2571b7a4644dd43b9fa64417e8f720, type: 3}
+  - name: arm_upper_f
+    parent: 11
+    pivot: {x: 0.038, y: 1.3655}
+    z: 40
+    sprite: {fileID: 21300000, guid: 6dd9872c50bb1d2478c32e8fe2cea798, type: 3}
+  - name: arm_lower_f
+    parent: 18
+    pivot: {x: 0.057, y: 1.0108}
+    z: 41
+    sprite: {fileID: 21300000, guid: 880cc98a0b03c444aa1334127b45be60, type: 3}
+  - name: hand_f
+    parent: 19
+    pivot: {x: 0.0823, y: 0.7068}
+    z: 43
+    sprite: {fileID: 21300000, guid: 6b14d8470930fc643a771cd51dbd532d, type: 3}
+  locators:
+  - name: blade_tip_b
+    part: 5
+    position: {x: 0.8332, y: 0.3453}
+  - name: blade_tip
+    part: 17
+    position: {x: 0.9768, y: 0.5559}
+  - name: throw
+    part: 20
+    position: {x: 0.1963, y: 0.6485}
+  clips:
+  - name: charge_slash
+    length: 0.3
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -10
+      - -8
+      - -8
+      eases: 010000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -10
+      - -8
+      - -8
+      eases: 010000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -40
+      - -75
+      - -75
+      eases: 010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -70
+      - 85
+      - 85
+      eases: 010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 20
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -85
+      - -32
+      - -32
+      eases: 010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 4.66
+      - -39.37
+      - -39.37
+      eases: 010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -79.95
+      - -28.83
+      - -28.83
+      eases: 010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 35.29
+      - 18.2
+      - 18.2
+      eases: 010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -0.1
+      - 0.12
+      - 0.12
+      eases: 010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -0.26
+      - -0.26
+      - -0.26
+      eases: 010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -20
+      - -38
+      - -38
+      eases: 010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 66.26
+      - 65.92
+      - 65.92
+      eases: 010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -60.34
+      - -71.48
+      - -71.48
+      eases: 010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -5.93
+      - 5.56
+      - 5.56
+      eases: 010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 18
+      - 30
+      - 30
+      eases: 010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -60
+      - 95
+      - 95
+      eases: 010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - 20
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.3
+      values:
+      - -104
+      - -41
+      - -41
+      eases: 010000000000000000000000
+    events:
+    - t: 0
+      type: hitbox
+      id: 
+      json: '{"t":0,"type":"hitbox","on":true,"box":[0,0.2,1.8,1.2],"attack":"boss_finest_ninja.charge_slash"}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0
+      type: vfx
+      id: vfx_dash_trail
+      json: '{"t":0,"type":"vfx","id":"vfx_dash_trail"}'
+    - t: 0.06
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.06,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip"}'
+    - t: 0.3
+      type: hitbox
+      id: 
+      json: '{"t":0.3,"type":"hitbox","on":false}'
+  - name: charge_slash_recover
+    length: 1
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -8
+      - -6
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -8
+      - -6
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -75
+      - -40
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 85
+      - -60
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 0
+      - 20
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -32
+      - -80
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -39.37
+      - -25.11
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -28.83
+      - -38.33
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 18.2
+      - 23.44
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 0.12
+      - 0.12
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -0.26
+      - -0.22
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -38
+      - -30
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 65.92
+      - 58.6
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -71.48
+      - -69.77
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 5.56
+      - 11.17
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 30
+      - 24
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 95
+      - 60
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - 0
+      - 10
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1
+      values:
+      - -41
+      - -64
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: charge_slash_windup
+    length: 0.9
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 10
+      - -10
+      - -10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 14
+      - -10
+      - -10
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 22
+      - -40
+      - -40
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -10
+      - -70
+      - -70
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 70
+      - 20
+      - 20
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -182
+      - -85
+      - -85
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -3.38
+      - 4.66
+      - 4.66
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -26.66
+      - -79.95
+      - -79.95
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 30.04
+      - 35.29
+      - 35.29
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - -0.1
+      - -0.1
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -0.059
+      - -0.26
+      - -0.26
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -8
+      - -20
+      - -24
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 28.2
+      - 66.26
+      - 66.26
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -32.41
+      - -60.34
+      - -60.34
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 4.21
+      - -5.93
+      - -5.93
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 5
+      - 18
+      - 18
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 40
+      - -60
+      - -60
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 55
+      - 20
+      - 20
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -61
+      - -104
+      - -104
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_blade_tip","vfx":"vfx_telegraph_glint","tint":"gold","parryable":true}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  - name: dash_cut
+    length: 0.25
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -4
+      - -8
+      - -6
+      eases: 010000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -4
+      - -8
+      - -6
+      eases: 010000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -20
+      - -70
+      - -40
+      eases: 010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -30
+      - -70
+      - -60
+      eases: 010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 40
+      - 10
+      - 20
+      eases: 010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -120
+      - -50
+      - -80
+      eases: 010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 2.61
+      - -30.97
+      - -25.11
+      eases: 010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -70.58
+      - -42.08
+      - -38.33
+      eases: 010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 27.97
+      - 23.05
+      - 23.44
+      eases: 010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -0.06
+      - 0.1
+      - 0.12
+      eases: 010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -0.22
+      - -0.26
+      - -0.22
+      eases: 010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -30
+      - -40
+      - -30
+      eases: 010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 60.22
+      - 65.92
+      - 58.6
+      eases: 010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -57.56
+      - -71.48
+      - -69.77
+      eases: 010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -2.66
+      - 5.56
+      - 11.17
+      eases: 010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 24
+      - 32
+      - 24
+      eases: 010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -40
+      - 88
+      - 60
+      eases: 010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - 30
+      - 0
+      - 10
+      eases: 010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.25
+      values:
+      - -124
+      - -40
+      - -64
+      eases: 010000000000000000000000
+    events:
+    - t: 0
+      type: hitbox
+      id: 
+      json: '{"t":0,"type":"hitbox","on":true,"box":[0,0.3,1.6,1],"attack":"boss_finest_ninja.dash_cut"}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0
+      type: vfx
+      id: vfx_dash_trail
+      json: '{"t":0,"type":"vfx","id":"vfx_dash_trail"}'
+    - t: 0.05
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.05,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip"}'
+    - t: 0.25
+      type: hitbox
+      id: 
+      json: '{"t":0.25,"type":"hitbox","on":false}'
+  - name: dash_cut_recover
+    length: 0.8
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -6
+      - -6
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -6
+      - -6
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -40
+      - -40
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -60
+      - -60
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 20
+      - 20
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -80
+      - -80
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -25.11
+      - -25.11
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -38.33
+      - -38.33
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 23.44
+      - 23.44
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 0.12
+      - 0.12
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -0.22
+      - -0.22
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -30
+      - -30
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 58.6
+      - 58.6
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -69.77
+      - -69.77
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 11.17
+      - 11.17
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 24
+      - 24
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 60
+      - 60
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 10
+      - 10
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -64
+      - -64
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: dash_cut_windup
+    length: 0.55
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 10
+      - -4
+      - -4
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 14
+      - -4
+      - -4
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 22
+      - -20
+      - -20
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -10
+      - -30
+      - -30
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 70
+      - 40
+      - 40
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -182
+      - -120
+      - -120
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -3.38
+      - 2.61
+      - 2.61
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -26.66
+      - -70.58
+      - -70.58
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 30.04
+      - 27.97
+      - 27.97
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 0
+      - -0.06
+      - -0.06
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -0.059
+      - -0.22
+      - -0.22
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -8
+      - -30
+      - -32
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 28.2
+      - 60.22
+      - 60.22
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -32.41
+      - -57.56
+      - -57.56
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 4.21
+      - -2.66
+      - -2.66
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 5
+      - 24
+      - 24
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 40
+      - -40
+      - -40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - 55
+      - 30
+      - 30
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.55
+      values:
+      - -61
+      - -124
+      - -124
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_blade_tip","vfx":"vfx_telegraph_glint","tint":"enemy_eye","parryable":false}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  - name: defeat
+    length: 2
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -10
+      - 10
+      - 10
+      - 10
+      eases: 00000000000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -10
+      - 10
+      - 10
+      - 10
+      eases: 00000000000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -30
+      - 20
+      - 20
+      - 20
+      eases: 00000000000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 30
+      - -20
+      - -20
+      - -20
+      eases: 00000000000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 20
+      - 30
+      - 30
+      - 30
+      eases: 00000000000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -156
+      - -60
+      - -60
+      - -60
+      eases: 00000000000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 9.61
+      - 2.89
+      - 2.89
+      - 2.89
+      eases: 00000000000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -54.92
+      - -97.34
+      - -97.34
+      - -97.34
+      eases: 00000000000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 41.31
+      - 24.46
+      - 24.46
+      - 24.46
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 4
+      - 0
+      - 0
+      - 0
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -0.04
+      - 0
+      - 0
+      - 0
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -0.12
+      - -0.44
+      - -0.44
+      - -0.44
+      eases: 00000000000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 16
+      - -30
+      - -34
+      - -36
+      eases: 00000000000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 35.65
+      - 90.58
+      - 90.58
+      - 90.58
+      eases: 00000000000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -52.36
+      - -103.12
+      - -103.12
+      - -103.12
+      eases: 00000000000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 12.72
+      - 12.54
+      - 12.54
+      - 12.54
+      eases: 00000000000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 20
+      - -18
+      - -26
+      - -28
+      eases: 00000000000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -20
+      - -10
+      - -10
+      - -10
+      eases: 00000000000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - 20
+      - 40
+      - 40
+      - 40
+      eases: 00000000000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 1.2
+      - 2
+      values:
+      - -120
+      - -94
+      - -94
+      - -94
+      eases: 00000000000000000000000000000000
+    events:
+    - t: 0
+      type: sfx
+      id: sfx_boss_defeat
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_defeat"}'
+    - t: 0
+      type: invulnerable
+      id: 
+      json: '{"t":0,"type":"invulnerable","on":true}'
+    - t: 1.4
+      type: vfx
+      id: vfx_defeat_smoke
+      json: '{"t":1.4,"type":"vfx","id":"vfx_defeat_smoke"}'
+    - t: 1.6
+      type: vfx
+      id: vfx_boss_teleport
+      json: '{"t":1.6,"type":"vfx","id":"vfx_boss_teleport"}'
+  - name: ground_slam
+    length: 0.2
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 010000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 14
+      - 14
+      - 14
+      eases: 010000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -30
+      - 30
+      - 30
+      eases: 010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 170
+      - 35
+      - 35
+      eases: 010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 10
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -72
+      - -65
+      - -65
+      eases: 010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -9.32
+      - 0.03
+      - 0.03
+      eases: 010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -13.81
+      - -94.7
+      - -94.7
+      eases: 010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 23.13
+      - 54.67
+      - 54.67
+      eases: 010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 0
+      - 0.04
+      - 0.04
+      eases: 010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -0.039
+      - -0.44
+      - -0.44
+      eases: 010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 12
+      - -40
+      - -40
+      eases: 010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 22.84
+      - 90.58
+      - 90.58
+      eases: 010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -22.21
+      - -103.12
+      - -103.12
+      eases: 010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -0.64
+      - 12.54
+      - 12.54
+      eases: 010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 12
+      - 24
+      - 24
+      eases: 010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 175
+      - 40
+      - 40
+      eases: 010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - 10
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.2
+      values:
+      - -91
+      - -84
+      - -84
+      eases: 010000000000000000000000
+    events:
+    - t: 0.05
+      type: hitbox
+      id: 
+      json: '{"t":0.05,"type":"hitbox","on":true,"box":[-1.75,0,3.5,0.6],"attack":"boss_finest_ninja.ground_slam"}'
+    - t: 0.05
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0.05,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0.05
+      type: vfx
+      id: vfx_boss_slam
+      json: '{"t":0.05,"type":"vfx","id":"vfx_boss_slam","at":"loc_blade_tip"}'
+    - t: 0.05
+      type: vfx
+      id: vfx_dust_land
+      json: '{"t":0.05,"type":"vfx","id":"vfx_dust_land"}'
+    - t: 0.2
+      type: hitbox
+      id: 
+      json: '{"t":0.2,"type":"hitbox","on":false}'
+  - name: ground_slam_recover
+    length: 1
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 14
+      - 14
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 30
+      - 30
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 35
+      - 35
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 0
+      - 0
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - -65
+      - -65
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 0.03
+      - 0.03
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - -94.7
+      - -94.7
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 54.67
+      - 54.67
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 0.04
+      - 0.04
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - -0.44
+      - -0.44
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - -40
+      - -40
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 90.58
+      - 90.58
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - -103.12
+      - -103.12
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 12.54
+      - 12.54
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 24
+      - 24
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 40
+      - 40
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - 0
+      - 0
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.6
+      - 1
+      values:
+      - -84
+      - -84
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: ground_slam_windup
+    length: 0.9
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      values:
+      - 10
+      eases: 00000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.3
+      values:
+      - 14
+      - 6
+      eases: 0000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 22
+      - 4
+      - -30
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -10
+      - -50
+      - 170
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 70
+      - 30
+      - 10
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -182
+      - -94
+      - -72
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -3.38
+      - 21.5
+      - -9.32
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -26.66
+      - -93.47
+      - -13.81
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 30.04
+      - 71.96
+      - 23.13
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -0.059
+      - -0.32
+      - -0.039
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -8
+      - -26
+      - 12
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 28.2
+      - 66.2
+      - 22.84
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -32.41
+      - -96.73
+      - -22.21
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 4.21
+      - 30.52
+      - -0.64
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 5
+      - 16
+      - 12
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 40
+      - -50
+      - 175
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - 55
+      - 30
+      - 10
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.9
+      values:
+      - -61
+      - -108
+      - -91
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_blade_tip","vfx":"vfx_telegraph_glint","tint":"gold","parryable":true}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  - name: hurt
+    length: 0.2
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -8
+      - 10
+      eases: 0000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -8
+      - 14
+      eases: 0000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -30
+      - 22
+      eases: 0000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 30
+      - -10
+      eases: 0000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 40
+      - 70
+      eases: 0000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -202
+      - -182
+      eases: 0000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 5.3
+      - -3.38
+      eases: 0000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -43.18
+      - -26.66
+      eases: 0000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 33.88
+      - 30.04
+      eases: 0000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 4
+      - 0
+      eases: 0000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.2
+      values:
+      - -0.05
+      - 0
+      eases: 0000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.2
+      values:
+      - -0.08
+      - -0.059
+      eases: 0000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 12
+      - -8
+      eases: 0000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 28.73
+      - 28.2
+      eases: 0000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -38.36
+      - -32.41
+      eases: 0000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 5.62
+      - 4.21
+      eases: 0000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 16
+      - 5
+      eases: 0000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 20
+      - 40
+      eases: 0000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - 40
+      - 55
+      eases: 0000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.2
+      values:
+      - -66
+      - -61
+      eases: 0000000000000000
+    events:
+    - t: 0
+      type: sfx
+      id: sfx_enemy_hit
+      json: '{"t":0,"type":"sfx","id":"sfx_enemy_hit"}'
+    - t: 0
+      type: vfx
+      id: vfx_hit_spark
+      json: '{"t":0,"type":"vfx","id":"vfx_hit_spark"}'
+  - name: idle
+    length: 1.4
+    loop: 1
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 10
+      - 4
+      eases: 0000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 14
+      - 8
+      eases: 0000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 22
+      - 16
+      eases: 0000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -10
+      - -10
+      eases: 0000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 70
+      - 70
+      eases: 0000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -182
+      - -182
+      eases: 0000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -3.38
+      - -0.09
+      eases: 0000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -26.66
+      - -34
+      eases: 0000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 30.04
+      - 34.09
+      eases: 0000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 0
+      - 0
+      eases: 0000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.7
+      values:
+      - 0
+      - 0
+      eases: 0000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.7
+      values:
+      - -0.059
+      - -0.075
+      eases: 0000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -8
+      - -10
+      eases: 0000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 28.2
+      - 31.67
+      eases: 0000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -32.41
+      - -38.91
+      eases: 0000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 4.21
+      - 7.24
+      eases: 0000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 5
+      - 5
+      eases: 0000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 40
+      - 40
+      eases: 0000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - 55
+      - 60
+      eases: 0000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.7
+      values:
+      - -61
+      - -66
+      eases: 0000000000000000
+    events: []
+  - name: intro
+    length: 3
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 10
+      - 10
+      - -6
+      - -10
+      - -10
+      - 10
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 10
+      - 10
+      - -10
+      - -14
+      - -14
+      - 14
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 20
+      - 20
+      - -30
+      - -60
+      - -60
+      - 22
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -20
+      - -20
+      - -14
+      - 130
+      - 130
+      - -10
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 30
+      - 30
+      - 30
+      - 30
+      - 30
+      - 70
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -60
+      - -60
+      - -93
+      - -274
+      - -274
+      - -182
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 2.89
+      - 2.89
+      - -2.84
+      - 1.38
+      - 1.38
+      - -3.38
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -97.34
+      - -97.34
+      - -21.2
+      - -41.12
+      - -41.12
+      - -26.66
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 24.46
+      - 24.46
+      - 24.04
+      - 39.74
+      - 39.74
+      - 30.04
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -0.44
+      - -0.44
+      - -0.039
+      - -0.1
+      - -0.1
+      - -0.059
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -30
+      - -30
+      - 2
+      - -6
+      - -6
+      - -8
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 90.58
+      - 90.58
+      - 22.08
+      - 37.71
+      - 37.71
+      - 28.2
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -103.12
+      - -103.12
+      - -26.54
+      - -44.06
+      - -44.06
+      - -32.41
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 12.54
+      - 12.54
+      - 4.46
+      - 6.35
+      - 6.35
+      - 4.21
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -18
+      - -18
+      - -4
+      - 6
+      - 6
+      - 5
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -10
+      - -10
+      - -14
+      - 120
+      - 120
+      - 40
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - 40
+      - 40
+      - 30
+      - 40
+      - 40
+      - 55
+      eases: 000000000000000000000000000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.9
+      - 1.5
+      - 2.1
+      - 2.6
+      - 3
+      values:
+      - -94
+      - -94
+      - -107
+      - -188
+      - -188
+      - -61
+      eases: 000000000000000000000000000000000000000000000000
+    events:
+    - t: 0
+      type: vfx
+      id: vfx_boss_teleport
+      json: '{"t":0,"type":"vfx","id":"vfx_boss_teleport"}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_teleport
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_teleport"}'
+    - t: 0
+      type: invulnerable
+      id: 
+      json: '{"t":0,"type":"invulnerable","on":true}'
+    - t: 0.9
+      type: sfx
+      id: sfx_boss_intro_gong
+      json: '{"t":0.9,"type":"sfx","id":"sfx_boss_intro_gong"}'
+    - t: 2.1
+      type: vfx
+      id: vfx_telegraph_glint
+      json: '{"t":2.1,"type":"vfx","id":"vfx_telegraph_glint","at":"loc_blade_tip"}'
+    - t: 3
+      type: invulnerable
+      id: 
+      json: '{"t":3,"type":"invulnerable","on":false}'
+  - name: kunai_fan
+    length: 0.3
+    loop: 0
+    tracks:
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -16
+      - -30
+      - -30
+      eases: 010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -50
+      - 95
+      - 95
+      eases: 010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 120
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -100
+      - -61
+      - -61
+      eases: 010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 9.03
+      - -1.2
+      - -1.2
+      eases: 010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -51.45
+      - -42.92
+      - -42.92
+      eases: 010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 42.42
+      - 44.12
+      - 44.12
+      eases: 010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -0.06
+      - 0.04
+      - 0.04
+      eases: 010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -0.12
+      - -0.12
+      - -0.12
+      eases: 010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 10
+      - -14
+      - -14
+      eases: 010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 41.27
+      - 41.27
+      - 41.27
+      eases: 010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -50.35
+      - -50.35
+      - -50.35
+      eases: 010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 9.08
+      - 9.08
+      - 9.08
+      eases: 010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 4
+      - 6
+      - 6
+      eases: 010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - 30
+      - 30
+      - 30
+      eases: 010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.3
+      values:
+      - -134
+      - -110
+      - -110
+      eases: 010000000000000000000000
+    events:
+    - t: 0.06
+      type: spawn
+      id: 
+      json: '{"t":0.06,"type":"spawn","projectile":"kunai","at":"loc_throw","count":5,"angles":[-8,-3,10,16,22],"speed":12,"attack":"boss_finest_ninja.kunai_fan"}'
+    - t: 0.06
+      type: sfx
+      id: sfx_boss_kunai_throw
+      json: '{"t":0.06,"type":"sfx","id":"sfx_boss_kunai_throw"}'
+  - name: kunai_fan_recover
+    length: 0.9
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 14
+      - 14
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -30
+      - -30
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 95
+      - 95
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -61
+      - -61
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -1.2
+      - -1.2
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -42.92
+      - -42.92
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 44.12
+      - 44.12
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0.04
+      - 0.04
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -0.12
+      - -0.12
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -14
+      - -14
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 41.27
+      - 41.27
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -50.35
+      - -50.35
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 9.08
+      - 9.08
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 6
+      - 6
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 10
+      - 10
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 30
+      - 30
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -110
+      - -110
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: kunai_fan_windup
+    length: 0.6
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      values:
+      - 10
+      eases: 00000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      values:
+      - 14
+      eases: 00000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 22
+      - -16
+      - -16
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -10
+      - -50
+      - -50
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 70
+      - 120
+      - 120
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -182
+      - -100
+      - -100
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -3.38
+      - 9.03
+      - 9.03
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -26.66
+      - -51.45
+      - -51.45
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 30.04
+      - 42.42
+      - 42.42
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 0
+      - -0.06
+      - -0.06
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -0.059
+      - -0.12
+      - -0.12
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -8
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 28.2
+      - 41.27
+      - 41.27
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -32.41
+      - -50.35
+      - -50.35
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 4.21
+      - 9.08
+      - 9.08
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 5
+      - 4
+      - 4
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 40
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 55
+      - 30
+      - 30
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -61
+      - -134
+      - -134
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_throw","vfx":"vfx_telegraph_glint","tint":"enemy_eye","parryable":false}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  - name: ledge_hop
+    length: 0.4
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 10
+      - 10
+      - 10
+      - 10
+      eases: 00000000010000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 12
+      - 12
+      - 12
+      - 12
+      eases: 00000000010000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 24
+      - 24
+      - 20
+      - 20
+      eases: 00000000010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 150
+      - 150
+      - 40
+      - 40
+      eases: 00000000010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 20
+      - 20
+      - 0
+      - 0
+      eases: 00000000010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -20
+      - -20
+      - -68
+      - -68
+      eases: 00000000010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 40
+      - 40
+      - 8.62
+      - 8.62
+      eases: 00000000010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -100
+      - -100
+      - -90.6
+      - -90.6
+      eases: 00000000010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -20
+      - -20
+      - 81.98
+      - 81.98
+      eases: 00000000010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 00000000010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 0
+      - 0
+      - 0.06
+      - 0.06
+      eases: 00000000010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 0
+      - 0
+      - -0.36
+      - -0.36
+      eases: 00000000010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -10
+      - -10
+      - -32
+      - -32
+      eases: 00000000010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 80
+      - 80
+      - 76.67
+      - 76.67
+      eases: 00000000010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -110
+      - -110
+      - -97.42
+      - -97.42
+      eases: 00000000010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -20
+      - -20
+      - 20.75
+      - 20.75
+      eases: 00000000010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 6
+      - 6
+      - 20
+      - 20
+      eases: 00000000010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 170
+      - 170
+      - 50
+      - 50
+      eases: 00000000010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - 20
+      - 20
+      - 0
+      - 0
+      eases: 00000000010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.28
+      - 0.34
+      - 0.4
+      values:
+      - -44
+      - -44
+      - -82
+      - -82
+      eases: 00000000010000000000000000000000
+    events:
+    - t: 0
+      type: sfx
+      id: sfx_movement_jump
+      json: '{"t":0,"type":"sfx","id":"sfx_movement_jump"}'
+    - t: 0.3
+      type: hitbox
+      id: 
+      json: '{"t":0.3,"type":"hitbox","on":true,"box":[-0.4,0,2,0.9],"attack":"boss_finest_ninja.ledge_hop"}'
+    - t: 0.3
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0.3,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0.3
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.3,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip"}'
+    - t: 0.32
+      type: vfx
+      id: vfx_dust_land
+      json: '{"t":0.32,"type":"vfx","id":"vfx_dust_land"}'
+    - t: 0.4
+      type: hitbox
+      id: 
+      json: '{"t":0.4,"type":"hitbox","on":false}'
+  - name: ledge_hop_recover
+    length: 0.7
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 12
+      - 12
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 20
+      - 20
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 40
+      - 40
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 0
+      - 0
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - -68
+      - -68
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 8.62
+      - 8.62
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - -90.6
+      - -90.6
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 81.98
+      - 81.98
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 0.06
+      - 0.06
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - -0.36
+      - -0.36
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - -32
+      - -32
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 76.67
+      - 76.67
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - -97.42
+      - -97.42
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 20.75
+      - 20.75
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 20
+      - 20
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 50
+      - 50
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - 0
+      - 0
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.7
+      values:
+      - -82
+      - -82
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: ledge_hop_windup
+    length: 0.5
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      values:
+      - 10
+      eases: 00000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 14
+      - 6
+      - 6
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 22
+      - 4
+      - 4
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -10
+      - -50
+      - -50
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 70
+      - 30
+      - 30
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -182
+      - -94
+      - -94
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -3.38
+      - 21.5
+      - 21.5
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -26.66
+      - -93.47
+      - -93.47
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 30.04
+      - 71.96
+      - 71.96
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -0.059
+      - -0.32
+      - -0.32
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -8
+      - -26
+      - -26
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 28.2
+      - 66.2
+      - 66.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -32.41
+      - -96.73
+      - -96.73
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 4.21
+      - 30.52
+      - 30.52
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 5
+      - 16
+      - 16
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 40
+      - -50
+      - -50
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 55
+      - 30
+      - 30
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -61
+      - -108
+      - -108
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_blade_tip","vfx":"vfx_telegraph_glint","tint":"enemy_eye","parryable":false}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  - name: phase_transition
+    length: 1
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 10
+      - -20
+      - -20
+      - 10
+      eases: 00000000000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 14
+      - -20
+      - -24
+      - 14
+      eases: 00000000000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 22
+      - -70
+      - -75
+      - 22
+      eases: 00000000000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -10
+      - -20
+      - 130
+      - -10
+      eases: 00000000000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 70
+      - 20
+      - 30
+      - 70
+      eases: 00000000000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -182
+      - -94
+      - -274
+      - -182
+      eases: 00000000000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -3.38
+      - 5.88
+      - 1.38
+      - -3.38
+      eases: 00000000000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -26.66
+      - -56.62
+      - -41.12
+      - -26.66
+      eases: 00000000000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 30.04
+      - 50.74
+      - 39.74
+      - 30.04
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -0.059
+      - -0.159
+      - -0.1
+      - -0.059
+      eases: 00000000000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -8
+      - 4
+      - -6
+      - -8
+      eases: 00000000000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 28.2
+      - 46.58
+      - 37.71
+      - 28.2
+      eases: 00000000000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -32.41
+      - -62.52
+      - -44.06
+      - -32.41
+      eases: 00000000000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 4.21
+      - 15.93
+      - 6.35
+      - 4.21
+      eases: 00000000000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 5
+      - -10
+      - 6
+      - 5
+      eases: 00000000000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 40
+      - -20
+      - 120
+      - 40
+      eases: 00000000000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - 55
+      - 20
+      - 40
+      - 55
+      eases: 00000000000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      - 1
+      values:
+      - -61
+      - -108
+      - -188
+      - -61
+      eases: 00000000000000000000000000000000
+    events:
+    - t: 0
+      type: invulnerable
+      id: 
+      json: '{"t":0,"type":"invulnerable","on":true}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_phase_change
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_phase_change"}'
+    - t: 0.3
+      type: vfx
+      id: vfx_boss_phase_change
+      json: '{"t":0.3,"type":"vfx","id":"vfx_boss_phase_change"}'
+    - t: 1
+      type: invulnerable
+      id: 
+      json: '{"t":1,"type":"invulnerable","on":false}'
+  - name: run
+    length: 0.48
+    loop: 1
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -6
+      - -4
+      - -6
+      - -4
+      eases: 00000000000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -10
+      - -16
+      - -10
+      - -16
+      eases: 00000000000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -40
+      - -34
+      - -40
+      - -34
+      eases: 00000000000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 50
+      - 10
+      - -30
+      - 10
+      eases: 00000000000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 40
+      - 50
+      - 60
+      - 50
+      eases: 00000000000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -170
+      - -158
+      - -140
+      - -158
+      eases: 00000000000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 3.58
+      - 66.53
+      - 21.85
+      - 19.85
+      eases: 00000000000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -66.15
+      - -112.39
+      - 3.96
+      - -49.91
+      eases: 00000000000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 9.58
+      - 20.86
+      - -17.81
+      - 30.06
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -2
+      - 0
+      - -2
+      - 0
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 00000000000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -0.049
+      - -0.09
+      - -0.049
+      - -0.09
+      eases: 00000000000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -20
+      - -22
+      - -20
+      - -22
+      eases: 00000000000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 21.91
+      - 19.85
+      - 3.73
+      - 66.53
+      eases: 00000000000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 3.96
+      - -49.91
+      - -66.67
+      - -112.39
+      eases: 00000000000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -17.87
+      - 30.06
+      - 9.95
+      - 20.86
+      eases: 00000000000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 14
+      - 15
+      - 14
+      - 15
+      eases: 00000000000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -30
+      - 10
+      - 50
+      - 10
+      eases: 00000000000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - 60
+      - 55
+      - 40
+      - 55
+      eases: 00000000000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.12
+      - 0.24
+      - 0.36
+      values:
+      - -64
+      - -87
+      - -94
+      - -87
+      eases: 00000000000000000000000000000000
+    events:
+    - t: 0
+      type: footstep
+      id: 
+      json: '{"t":0,"type":"footstep"}'
+    - t: 0.24
+      type: footstep
+      id: 
+      json: '{"t":0.24,"type":"footstep"}'
+  - name: shuriken_barrage
+    length: 1
+    loop: 0
+    tracks:
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -20
+      - -30
+      - -24
+      - -30
+      - -24
+      - -30
+      - -24
+      - -30
+      - -24
+      - -30
+      - -24
+      - -30
+      - -30
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -60
+      - 90
+      - -60
+      - 90
+      - -60
+      - 90
+      - -60
+      - 90
+      - -60
+      - 90
+      - -60
+      - 90
+      - 90
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 110
+      - 0
+      - 110
+      - 0
+      - 110
+      - 0
+      - 110
+      - 0
+      - 110
+      - 0
+      - 110
+      - 0
+      - 0
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -96
+      - -78
+      - -96
+      - -78
+      - -96
+      - -78
+      - -96
+      - -78
+      - -96
+      - -78
+      - -96
+      - -78
+      - -78
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 6.41
+      - -1.31
+      - 6.41
+      - -1.31
+      - 6.41
+      - -1.31
+      - 6.41
+      - -1.31
+      - 6.41
+      - -1.31
+      - 6.41
+      - -1.31
+      - -1.31
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -45.26
+      - -38.63
+      - -45.26
+      - -38.63
+      - -45.26
+      - -38.63
+      - -45.26
+      - -38.63
+      - -45.26
+      - -38.63
+      - -45.26
+      - -38.63
+      - -38.63
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 38.85
+      - 39.94
+      - 38.85
+      - 39.94
+      - 38.85
+      - 39.94
+      - 38.85
+      - 39.94
+      - 38.85
+      - 39.94
+      - 38.85
+      - 39.94
+      - 39.94
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -0.04
+      - 0.02
+      - -0.04
+      - 0.02
+      - -0.04
+      - 0.02
+      - -0.04
+      - 0.02
+      - -0.04
+      - 0.02
+      - -0.04
+      - 0.02
+      - 0.02
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      - -0.1
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 6
+      - -12
+      - 0
+      - -12
+      - 0
+      - -12
+      - 0
+      - -12
+      - 0
+      - -12
+      - 0
+      - -12
+      - -12
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 37.71
+      - 36.36
+      - 37.71
+      - 36.36
+      - 37.71
+      - 36.36
+      - 37.71
+      - 36.36
+      - 37.71
+      - 36.36
+      - 37.71
+      - 36.36
+      - 36.36
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -44.06
+      - -47.52
+      - -44.06
+      - -47.52
+      - -44.06
+      - -47.52
+      - -44.06
+      - -47.52
+      - -44.06
+      - -47.52
+      - -44.06
+      - -47.52
+      - -47.52
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 6.35
+      - 11.16
+      - 6.35
+      - 11.16
+      - 6.35
+      - 11.16
+      - 6.35
+      - 11.16
+      - 6.35
+      - 11.16
+      - 6.35
+      - 11.16
+      - 11.16
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 4
+      - 6
+      - 4
+      - 6
+      - 4
+      - 6
+      - 4
+      - 6
+      - 4
+      - 6
+      - 4
+      - 6
+      - 6
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      - 20
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      - 40
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.06
+      - 0.14
+      - 0.227
+      - 0.307
+      - 0.393
+      - 0.473
+      - 0.56
+      - 0.64
+      - 0.727
+      - 0.807
+      - 0.893
+      - 1
+      values:
+      - -120
+      - -102
+      - -120
+      - -102
+      - -120
+      - -102
+      - -120
+      - -102
+      - -120
+      - -102
+      - -120
+      - -102
+      - -102
+      eases: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000000000000
+    events:
+    - t: 0.06
+      type: spawn
+      id: 
+      json: '{"t":0.06,"type":"spawn","projectile":"shuriken","at":"loc_throw","count":1,"aim":"player","speed":10,"attack":"boss_finest_ninja.shuriken_barrage"}'
+    - t: 0.06
+      type: sfx
+      id: sfx_boss_shuriken_throw
+      json: '{"t":0.06,"type":"sfx","id":"sfx_boss_shuriken_throw"}'
+    - t: 0.227
+      type: spawn
+      id: 
+      json: '{"t":0.227,"type":"spawn","projectile":"shuriken","at":"loc_throw","count":1,"aim":"player","speed":10,"attack":"boss_finest_ninja.shuriken_barrage"}'
+    - t: 0.227
+      type: sfx
+      id: sfx_boss_shuriken_throw
+      json: '{"t":0.227,"type":"sfx","id":"sfx_boss_shuriken_throw"}'
+    - t: 0.393
+      type: spawn
+      id: 
+      json: '{"t":0.393,"type":"spawn","projectile":"shuriken","at":"loc_throw","count":1,"aim":"player","speed":10,"attack":"boss_finest_ninja.shuriken_barrage"}'
+    - t: 0.393
+      type: sfx
+      id: sfx_boss_shuriken_throw
+      json: '{"t":0.393,"type":"sfx","id":"sfx_boss_shuriken_throw"}'
+    - t: 0.56
+      type: spawn
+      id: 
+      json: '{"t":0.56,"type":"spawn","projectile":"shuriken","at":"loc_throw","count":1,"aim":"player","speed":10,"attack":"boss_finest_ninja.shuriken_barrage"}'
+    - t: 0.56
+      type: sfx
+      id: sfx_boss_shuriken_throw
+      json: '{"t":0.56,"type":"sfx","id":"sfx_boss_shuriken_throw"}'
+    - t: 0.727
+      type: spawn
+      id: 
+      json: '{"t":0.727,"type":"spawn","projectile":"shuriken","at":"loc_throw","count":1,"aim":"player","speed":10,"attack":"boss_finest_ninja.shuriken_barrage"}'
+    - t: 0.727
+      type: sfx
+      id: sfx_boss_shuriken_throw
+      json: '{"t":0.727,"type":"sfx","id":"sfx_boss_shuriken_throw"}'
+    - t: 0.893
+      type: spawn
+      id: 
+      json: '{"t":0.893,"type":"spawn","projectile":"shuriken","at":"loc_throw","count":1,"aim":"player","speed":10,"attack":"boss_finest_ninja.shuriken_barrage"}'
+    - t: 0.893
+      type: sfx
+      id: sfx_boss_shuriken_throw
+      json: '{"t":0.893,"type":"sfx","id":"sfx_boss_shuriken_throw"}'
+  - name: shuriken_barrage_recover
+    length: 0.9
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 14
+      - 14
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -30
+      - -30
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 90
+      - 90
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -78
+      - -78
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -1.31
+      - -1.31
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -38.63
+      - -38.63
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 39.94
+      - 39.94
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0.02
+      - 0.02
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -0.1
+      - -0.1
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -12
+      - -12
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 36.36
+      - 36.36
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -47.52
+      - -47.52
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 11.16
+      - 11.16
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 6
+      - 6
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 20
+      - 20
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 40
+      - 40
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -102
+      - -102
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: shuriken_barrage_windup
+    length: 0.6
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      values:
+      - 10
+      eases: 00000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      values:
+      - 14
+      eases: 00000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 22
+      - -20
+      - -20
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -10
+      - -60
+      - -60
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 70
+      - 110
+      - 110
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -182
+      - -96
+      - -96
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -3.38
+      - 6.41
+      - 6.41
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -26.66
+      - -45.26
+      - -45.26
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 30.04
+      - 38.85
+      - 38.85
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 0
+      - -0.04
+      - -0.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -0.059
+      - -0.1
+      - -0.1
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -8
+      - 6
+      - 6
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 28.2
+      - 37.71
+      - 37.71
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -32.41
+      - -44.06
+      - -44.06
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 4.21
+      - 6.35
+      - 6.35
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 5
+      - 4
+      - 4
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 40
+      - 20
+      - 20
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - 55
+      - 40
+      - 40
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.6
+      values:
+      - -61
+      - -120
+      - -120
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_throw","vfx":"vfx_telegraph_glint","tint":"enemy_eye","parryable":false}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  - name: stagger
+    length: 0.6
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -10
+      - -10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -10
+      - -10
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -40
+      - -40
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 60
+      - 60
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 20
+      - 20
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -40
+      - -40
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 11.79
+      - 11.79
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -65.3
+      - -65.3
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 47.51
+      - 47.51
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 6
+      - 6
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -0.1
+      - -0.1
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -0.159
+      - -0.159
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 20
+      - 24
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 40.76
+      - 40.76
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -60.42
+      - -60.42
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 13.67
+      - 13.67
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 24
+      - 28
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -30
+      - -30
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - 20
+      - 20
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.15
+      - 0.6
+      values:
+      - -124
+      - -124
+      - -61
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: vfx
+      id: vfx_parry_flash
+      json: '{"t":0,"type":"vfx","id":"vfx_parry_flash"}'
+    - t: 0
+      type: sfx
+      id: sfx_giant_parry
+      json: '{"t":0,"type":"sfx","id":"sfx_giant_parry"}'
+  - name: teleport_strike
+    length: 0.2
+    loop: 0
+    tracks:
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -10
+      - 8
+      - 8
+      eases: 010000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -50
+      - 14
+      - 14
+      eases: 010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 165
+      - 45
+      - 45
+      eases: 010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 10
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -45
+      - -61
+      - -61
+      eases: 010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 0.8
+      - 1.52
+      - 1.52
+      eases: 010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -36.03
+      - -75.5
+      - -75.5
+      eases: 010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 35.23
+      - 73.99
+      - 73.99
+      eases: 010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 0
+      - 0.1
+      - 0.1
+      eases: 010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -0.08
+      - -0.299
+      - -0.299
+      eases: 010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 10
+      - -34
+      - -34
+      eases: 010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 33.28
+      - 70.94
+      - 70.94
+      eases: 010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -38.95
+      - -81.13
+      - -81.13
+      eases: 010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 5.67
+      - 14.19
+      - 14.19
+      eases: 010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 12
+      - 20
+      - 20
+      eases: 010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 175
+      - 55
+      - 55
+      eases: 010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - 10
+      - 0
+      - 0
+      eases: 010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.08
+      - 0.2
+      values:
+      - -69
+      - -75
+      - -75
+      eases: 010000000000000000000000
+    events:
+    - t: 0
+      type: hitbox
+      id: 
+      json: '{"t":0,"type":"hitbox","on":true,"box":[-0.2,0,1.8,1.8],"attack":"boss_finest_ninja.teleport_strike"}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0.04
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.04,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip"}'
+    - t: 0.2
+      type: hitbox
+      id: 
+      json: '{"t":0.2,"type":"hitbox","on":false}'
+  - name: teleport_strike_recover
+    length: 0.9
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 8
+      - 8
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 14
+      - 14
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 45
+      - 45
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -61
+      - -61
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 1.52
+      - 1.52
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -75.5
+      - -75.5
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 73.99
+      - 73.99
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0.1
+      - 0.1
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -0.299
+      - -0.299
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -34
+      - -34
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 70.94
+      - 70.94
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -81.13
+      - -81.13
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 14.19
+      - 14.19
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 20
+      - 20
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 55
+      - 55
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - 0
+      - 0
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.5
+      - 0.9
+      values:
+      - -75
+      - -75
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: teleport_strike_windup
+    length: 0.7
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.3
+      values:
+      - 10
+      - -20
+      eases: 0000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 14
+      - -20
+      - -10
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 22
+      - -60
+      - -50
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -10
+      - -30
+      - 165
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 70
+      - 60
+      - 10
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -182
+      - -136
+      - -45
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -3.38
+      - 15.97
+      - 0.8
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -26.66
+      - -80.89
+      - -36.03
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 30.04
+      - 64.92
+      - 35.23
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -0.059
+      - -0.26
+      - -0.08
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -8
+      - -24
+      - 10
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 28.2
+      - 61.34
+      - 33.28
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -32.41
+      - -83.05
+      - -38.95
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 4.21
+      - 21.7
+      - 5.67
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 5
+      - 10
+      - 12
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 40
+      - -30
+      - 175
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - 55
+      - 60
+      - 10
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.3
+      - 0.7
+      values:
+      - -61
+      - -120
+      - -69
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"target","vfx":"vfx_telegraph_glint","tint":"enemy_eye","parryable":false}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+    - t: 0.3
+      type: vfx
+      id: vfx_boss_teleport
+      json: '{"t":0.3,"type":"vfx","id":"vfx_boss_teleport"}'
+    - t: 0.3
+      type: sfx
+      id: sfx_boss_teleport
+      json: '{"t":0.3,"type":"sfx","id":"sfx_boss_teleport"}'
+  - name: triple_slash
+    length: 0.6
+    loop: 0
+    tracks:
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.46
+      - 0.6
+      values:
+      - 6
+      - 6
+      - 6
+      eases: 010000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -16
+      - -34
+      - -24
+      - -40
+      - -20
+      - 10
+      - 10
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -20
+      - -30
+      - 140
+      - 80
+      - 160
+      - 50
+      - 50
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 60
+      - 60
+      - 20
+      - 0
+      - 20
+      - 0
+      - 0
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -178
+      - -144
+      - -24
+      - -62
+      - -30
+      - -60
+      - -60
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 6.41
+      - -1.46
+      - -7
+      - -17.42
+      - -31.76
+      - -23.18
+      - -23.18
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -45.26
+      - -46.57
+      - -36.92
+      - -28.06
+      - 3.95
+      - -37.85
+      - -37.85
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 38.85
+      - 48.03
+      - 43.92
+      - 45.48
+      - 27.81
+      - 61.02
+      - 61.02
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -0.04
+      - 0.08
+      - 0.1
+      - 0.18
+      - 0.18
+      - 0.26
+      - 0.26
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -0.1
+      - -0.14
+      - -0.12
+      - -0.14
+      - -0.1
+      - -0.24
+      - -0.24
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 8
+      - -16
+      - -6
+      - -18
+      - 10
+      - -30
+      - -30
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 38.18
+      - 45.23
+      - 41.27
+      - 43.73
+      - 36.36
+      - 57.6
+      - 57.6
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -41.96
+      - -54.23
+      - -50.35
+      - -57.62
+      - -47.52
+      - -80.51
+      - -80.51
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 3.79
+      - 9
+      - 9.08
+      - 13.89
+      - 11.16
+      - 26.91
+      - 26.91
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 10
+      - 10
+      - 8
+      - 10
+      - 12
+      - 18
+      - 18
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 150
+      - 70
+      - 20
+      - 10
+      - 170
+      - 60
+      - 60
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - 30
+      - 0
+      - 40
+      - 50
+      - 20
+      - 0
+      - 0
+      eases: 01000000000000000100000000000000010000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.07
+      - 0.18
+      - 0.26
+      - 0.38
+      - 0.46
+      - 0.6
+      values:
+      - -62
+      - -78
+      - -88
+      - -96
+      - -54
+      - -74
+      - -74
+      eases: 01000000000000000100000000000000010000000000000000000000
+    events:
+    - t: 0.02
+      type: hitbox
+      id: 
+      json: '{"t":0.02,"type":"hitbox","on":true,"box":[0.2,0.3,1.8,1.2],"hit":1,"attack":"boss_finest_ninja.triple_slash"}'
+    - t: 0.02
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0.02,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0.04
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.04,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip"}'
+    - t: 0.14
+      type: hitbox
+      id: 
+      json: '{"t":0.14,"type":"hitbox","on":false}'
+    - t: 0.21
+      type: hitbox
+      id: 
+      json: '{"t":0.21,"type":"hitbox","on":true,"box":[0.3,0.3,1.8,1.2],"hit":2,"attack":"boss_finest_ninja.triple_slash"}'
+    - t: 0.21
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0.21,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0.23
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.23,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip_b"}'
+    - t: 0.33
+      type: hitbox
+      id: 
+      json: '{"t":0.33,"type":"hitbox","on":false}'
+    - t: 0.41
+      type: hitbox
+      id: 
+      json: '{"t":0.41,"type":"hitbox","on":true,"box":[0.4,0,1.9,1.6],"hit":3,"attack":"boss_finest_ninja.triple_slash"}'
+    - t: 0.41
+      type: sfx
+      id: sfx_boss_strike
+      json: '{"t":0.41,"type":"sfx","id":"sfx_boss_strike"}'
+    - t: 0.43
+      type: vfx
+      id: vfx_boss_slash
+      json: '{"t":0.43,"type":"vfx","id":"vfx_boss_slash","at":"loc_blade_tip"}'
+    - t: 0.56
+      type: hitbox
+      id: 
+      json: '{"t":0.56,"type":"hitbox","on":false}'
+  - name: triple_slash_recover
+    length: 0.8
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 10
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 6
+      - 6
+      - 14
+      eases: 000000000000000000000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 10
+      - 10
+      - 22
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 50
+      - 50
+      - -10
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 0
+      - 0
+      - 70
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -60
+      - -60
+      - -182
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -23.18
+      - -23.18
+      - -3.38
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -37.85
+      - -37.85
+      - -26.66
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 61.02
+      - 61.02
+      - 30.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 0.26
+      - 0.26
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -0.24
+      - -0.24
+      - -0.059
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -30
+      - -30
+      - -8
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 57.6
+      - 57.6
+      - 28.2
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -80.51
+      - -80.51
+      - -32.41
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 26.91
+      - 26.91
+      - 4.21
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 18
+      - 18
+      - 5
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 60
+      - 60
+      - 40
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - 0
+      - 0
+      - 55
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.4
+      - 0.8
+      values:
+      - -74
+      - -74
+      - -61
+      eases: 000000000000000000000000
+    events: []
+  - name: triple_slash_windup
+    length: 0.5
+    loop: 0
+    tracks:
+    - part: 0
+      field: 0
+      times:
+      - 0
+      values:
+      - 10
+      eases: 00000000
+    - part: 1
+      field: 0
+      times:
+      - 0
+      values:
+      - 14
+      eases: 00000000
+    - part: 2
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 22
+      - -16
+      - -16
+      eases: 000000000000000000000000
+    - part: 3
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -10
+      - -20
+      - -20
+      eases: 000000000000000000000000
+    - part: 4
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 70
+      - 60
+      - 60
+      eases: 000000000000000000000000
+    - part: 6
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -182
+      - -178
+      - -178
+      eases: 000000000000000000000000
+    - part: 7
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -3.38
+      - 6.41
+      - 6.41
+      eases: 000000000000000000000000
+    - part: 8
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -26.66
+      - -45.26
+      - -45.26
+      eases: 000000000000000000000000
+    - part: 9
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 30.04
+      - 38.85
+      - 38.85
+      eases: 000000000000000000000000
+    - part: 10
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 0
+      - 0
+      - 0
+      eases: 000000000000000000000000
+    - part: 10
+      field: 1
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 0
+      - -0.04
+      - -0.04
+      eases: 000000000000000000000000
+    - part: 10
+      field: 2
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -0.059
+      - -0.1
+      - -0.1
+      eases: 000000000000000000000000
+    - part: 11
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -8
+      - 8
+      - 10
+      eases: 000000000000000000000000
+    - part: 12
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 28.2
+      - 38.18
+      - 38.18
+      eases: 000000000000000000000000
+    - part: 13
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -32.41
+      - -41.96
+      - -41.96
+      eases: 000000000000000000000000
+    - part: 14
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 4.21
+      - 3.79
+      - 3.79
+      eases: 000000000000000000000000
+    - part: 15
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 5
+      - 10
+      - 10
+      eases: 000000000000000000000000
+    - part: 18
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 40
+      - 150
+      - 150
+      eases: 000000000000000000000000
+    - part: 19
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - 55
+      - 30
+      - 30
+      eases: 000000000000000000000000
+    - part: 20
+      field: 0
+      times:
+      - 0
+      - 0.35
+      - 0.5
+      values:
+      - -61
+      - -62
+      - -62
+      eases: 000000000000000000000000
+    events:
+    - t: 0
+      type: telegraph
+      id: 
+      json: '{"t":0,"type":"telegraph","at":"loc_blade_tip","vfx":"vfx_telegraph_glint","tint":"enemy_eye","parryable":false}'
+    - t: 0
+      type: sfx
+      id: sfx_boss_telegraph_glint
+      json: '{"t":0,"type":"sfx","id":"sfx_boss_telegraph_glint"}'
+  bindSprite: {fileID: 21300000, guid: 0307e4345298ab64c8e1a4d3b7a09d55, type: 3}

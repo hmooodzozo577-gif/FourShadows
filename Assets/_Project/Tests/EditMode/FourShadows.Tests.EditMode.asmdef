@@ -1,0 +1,31 @@
+{
+  "name": "FourShadows.Tests.EditMode",
+  "rootNamespace": "FourShadows.Tests",
+  "references": [
+    "FourShadows.Runtime",
+    "FourShadows.Editor",
+    "Unity.InputSystem",
+    "Unity.InputSystem.ForUI",
+    "Unity.UI",
+    "Unity.TextMeshPro",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.2D.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

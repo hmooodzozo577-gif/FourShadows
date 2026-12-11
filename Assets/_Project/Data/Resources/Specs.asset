@@ -1,0 +1,279 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b06a561ff35fedc4cb82561294e81a5a, type: 3}
+  m_Name: Specs
+  m_EditorClassIdentifier: FourShadows.Runtime::FourShadows.Data.SpecDatabase
+  enemies:
+  - id: enemy_archer
+    rig: enemy_archer
+    behaviour: 'hold position (or its watch platform); on sight: alert 0.3 s; keep
+      6-9 u from the player, stepping back when closer than 6 u and never off its
+      platform; draw (0.6 s telegraph) and shoot once every 2 s'
+    death: smoke
+    hp: 30
+    speed: 3.5
+    sight: 10
+    loseSight: 13
+    keepDistanceMin: 6
+    keepDistanceMax: 9
+    alertSeconds: 0.3
+    backOffSeconds: 0
+    patrolRange: 0
+    attacks:
+    - id: arrow
+      telegraph: vfx_telegraph_glint
+      sfx: sfx_enemy_arrow_release
+      sfxWindup: sfx_enemy_arrow_draw
+      damage: 10
+      reach: 0
+      windup: 0.6
+      active: 0.1
+      recover: 0.9
+      knockback: 2
+      cooldown: 2
+      speed: 11
+      range: 14
+    dropScroll: 0.12
+    dropOrb: 0.08
+  - id: enemy_swordsman
+    rig: enemy_swordsman
+    behaviour: 'patrol between its group''s markers; on sight: alert 0.3 s, then
+      chase; attack when in reach; back off for 1 s after an attack'
+    death: smoke
+    hp: 40
+    speed: 4.5
+    sight: 7
+    loseSight: 10
+    keepDistanceMin: 0
+    keepDistanceMax: 0
+    alertSeconds: 0.3
+    backOffSeconds: 1
+    patrolRange: 3
+    attacks:
+    - id: slash
+      telegraph: vfx_telegraph_glint
+      sfx: sfx_enemy_swing
+      sfxWindup: 
+      damage: 12
+      reach: 1.4
+      windup: 0.4
+      active: 0.12
+      recover: 0.5
+      knockback: 4
+      cooldown: 1.2
+      speed: 0
+      range: 0
+    dropScroll: 0.12
+    dropOrb: 0.08
+  bosses:
+  - id: boss_finest_ninja
+    rig: boss_finest_ninja
+    displayName: The Lord's Finest Ninja
+    hp: 600
+    arenaWidth: 34
+    arenaHeight: 14
+    ledges:
+    - {x: 6, y: 4, z: 5}
+    - {x: 23, y: 4, z: 5}
+    - {x: 14, y: 8, z: 6}
+    transitionInvulnerable: 1
+    transitionClip: phase_transition
+    transitionVfx: vfx_boss_phase_change
+    phases:
+    - phase: 1
+      hpFrom: 600
+      hpTo: 450
+      favours: sword
+      attacks:
+      - dash_cut
+      - triple_slash
+      weights:
+      - 0.6
+      - 0.4
+      idleMin: 0.6
+      idleMax: 1
+    - phase: 2
+      hpFrom: 450
+      hpTo: 300
+      favours: smoke
+      attacks:
+      - kunai_fan
+      - teleport_strike
+      - dash_cut
+      weights:
+      - 0.45
+      - 0.4
+      - 0.15
+      idleMin: 0.5
+      idleMax: 0.9
+    - phase: 3
+      hpFrom: 300
+      hpTo: 150
+      favours: guns
+      attacks:
+      - ledge_hop
+      - shuriken_barrage
+      - kunai_fan
+      weights:
+      - 0.35
+      - 0.45
+      - 0.2
+      idleMin: 0.5
+      idleMax: 0.8
+    - phase: 4
+      hpFrom: 150
+      hpTo: 0
+      favours: giant
+      attacks:
+      - charge_slash
+      - ground_slam
+      - triple_slash
+      weights:
+      - 0.4
+      - 0.4
+      - 0.2
+      idleMin: 0.4
+      idleMax: 0.7
+    attacks:
+    - id: dash_cut
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: enemy_eye
+      damage: 15
+      windup: 0.55
+      active: 0.25
+      recover: 0.8
+      range: 6
+      speed: 24
+      knockback: 5
+      count: 1
+      parryable: 0
+      angles: []
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: triple_slash
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: enemy_eye
+      damage: 12
+      windup: 0.5
+      active: 0.6
+      recover: 0.8
+      range: 2.5
+      speed: 0
+      knockback: 5
+      count: 3
+      parryable: 0
+      angles: []
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: kunai_fan
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: enemy_eye
+      damage: 8
+      windup: 0.6
+      active: 0.3
+      recover: 0.9
+      range: 9
+      speed: 12
+      knockback: 5
+      count: 5
+      parryable: 0
+      angles:
+      - -8
+      - -3
+      - 10
+      - 16
+      - 22
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: teleport_strike
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: enemy_eye
+      damage: 18
+      windup: 0.7
+      active: 0.2
+      recover: 0.9
+      range: 3
+      speed: 0
+      knockback: 5
+      count: 1
+      parryable: 0
+      angles: []
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: ledge_hop
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: enemy_eye
+      damage: 10
+      windup: 0.5
+      active: 0.4
+      recover: 0.7
+      range: 4
+      speed: 0
+      knockback: 5
+      count: 1
+      parryable: 0
+      angles: []
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: shuriken_barrage
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: enemy_eye
+      damage: 7
+      windup: 0.6
+      active: 1
+      recover: 0.9
+      range: 14
+      speed: 10
+      knockback: 5
+      count: 6
+      parryable: 0
+      angles: []
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: charge_slash
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: gold
+      damage: 22
+      windup: 0.9
+      active: 0.3
+      recover: 1
+      range: 8
+      speed: 26.666666
+      knockback: 5
+      count: 1
+      parryable: 1
+      angles: []
+      waveHalfWidth: 0
+      waveHeight: 0
+    - id: ground_slam
+      telegraph: vfx_telegraph_glint
+      counterplay: 
+      telegraphTint: gold
+      damage: 25
+      windup: 0.9
+      active: 0.2
+      recover: 1
+      range: 3.5
+      speed: 0
+      knockback: 5
+      count: 1
+      parryable: 1
+      angles: []
+      waveHalfWidth: 1.75
+      waveHeight: 0.6

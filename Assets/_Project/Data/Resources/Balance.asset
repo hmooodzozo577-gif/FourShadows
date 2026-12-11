@@ -1,0 +1,367 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb1b1c7ed850c914eb9ac957bf2404a8, type: 3}
+  m_Name: Balance
+  m_EditorClassIdentifier: FourShadows.Runtime::FourShadows.Data.BalanceDatabase
+  Values:
+    schema: 1
+    source: Four Shadows design brief, section A (D1-D16) and Balance v1. Every gameplay
+      number lives here; the importer copies it into Assets/_Project/Data/Resources/Balance.asset.
+    assumptions:
+    - 'attacks giant.smash knockback 6.0: the brief says ''strong knockback'' without
+      a number.'
+    - 'attacks: startup, active, cancelAt, box and duration of the Sword combo, the
+      Smoke bolt speed (16 u/s; 14 u/s from the design balance P2, adopted 2026-12-04),
+      the Guns shot speed and range (30 u/s, 12 u) and the smash reach (2.2 u) are
+      not in the brief; the smash keeps the brief''s 0.8 s total with the hitbox
+      live from 0.45 to 0.55 s (B4 example).'
+    - 'heavy: combo_3, dash-slash, grenade and smash count as heavy hits (hitstop
+      0.10 s, screen shake); every other hit is light.'
+    - 'sword comboResetSeconds 0.5: time after an attack before the combo starts
+      again at hit 1.'
+    - 'guns grenadeThrowVelocity [6, 8] u/s: launch velocity of the grenade arc.'
+    - 'movement: jumpApexSeconds, fallGravityMultiplier, maxFallSpeed, jumpCutMultiplier,
+      accelerations, wall slide and wall jump speeds, hoverFallSpeed, dropThroughSeconds
+      and knockbackLockSeconds are controller tuning that the brief leaves open.'
+    - 'ninjas bodyWidth and bodyHeight: collider sizes chosen from the B1 heights
+      (1.5 u, Giant 2.8 u).'
+    - 'hazards spikeKnockback 7, logDamage 15 and logKnockback 6: the brief gives
+      spikes 20 damage and knockback without a speed, and no numbers for the swinging
+      log.'
+    - 'lifeSwap missionFailedRealSeconds 2.5: how long the MISSION FAILED banner
+      shows before the level restarts.'
+    - 'feel shakeHeavyAmplitude 0.25 u and shakeHeavySeconds 0.2: size of the heavy-hit
+      screen shake.'
+    - 'camera: lookAhead 2.0 u, followSeconds 0.18, deadZoneY 1.2 u; the orthographic
+      size 6 is from B1.'
+    ninjas:
+    - id: sword
+      displayName: Sword
+      rig: ninja_sword
+      specialName: Dash-slash
+      hp: 80
+      runSpeed: 9
+      jumpHeight: 3.5
+      doubleJumpHeight: 2.5
+      hoverSeconds: 0
+      wallSlide: 1
+      wallJump: 1
+      bodyWidth: 0.6
+      bodyHeight: 1.45
+    - id: smoke
+      displayName: Smoke
+      rig: ninja_smoke
+      specialName: Phase
+      hp: 90
+      runSpeed: 7.5
+      jumpHeight: 3.5
+      doubleJumpHeight: 0
+      hoverSeconds: 1.5
+      wallSlide: 1
+      wallJump: 1
+      bodyWidth: 0.6
+      bodyHeight: 1.45
+    - id: guns
+      displayName: Guns
+      rig: ninja_guns
+      specialName: Grenade
+      hp: 100
+      runSpeed: 7
+      jumpHeight: 3.5
+      doubleJumpHeight: 0
+      hoverSeconds: 0
+      wallSlide: 1
+      wallJump: 1
+      bodyWidth: 0.6
+      bodyHeight: 1.45
+    - id: giant
+      displayName: Armored Giant
+      rig: ninja_giant
+      specialName: Block and parry
+      hp: 200
+      runSpeed: 5
+      jumpHeight: 2.5
+      doubleJumpHeight: 0
+      hoverSeconds: 0
+      wallSlide: 1
+      wallJump: 0
+      bodyWidth: 1.1
+      bodyHeight: 2.7
+    attacks:
+    - id: sword.combo_1
+      owner: sword
+      damage: 12
+      reach: 1.6
+      duration: 0.32
+      knockback: 2.5
+      range: 0
+      interval: 0
+      radius: 0
+      startup: 0.08
+      active: 0.08
+      cancelAt: 0.2
+      speed: 0
+      heavy: 0
+      box:
+      - 0.2
+      - 0.2
+      - 1.4
+      - 1.1
+    - id: sword.combo_2
+      owner: sword
+      damage: 12
+      reach: 1.6
+      duration: 0.32
+      knockback: 2.5
+      range: 0
+      interval: 0
+      radius: 0
+      startup: 0.08
+      active: 0.08
+      cancelAt: 0.2
+      speed: 0
+      heavy: 0
+      box:
+      - 0.2
+      - 0.2
+      - 1.4
+      - 1.1
+    - id: sword.combo_3
+      owner: sword
+      damage: 20
+      reach: 1.6
+      duration: 0.42
+      knockback: 5
+      range: 0
+      interval: 0
+      radius: 0
+      startup: 0.12
+      active: 0.1
+      cancelAt: 0.34
+      speed: 0
+      heavy: 1
+      box:
+      - 0.2
+      - 0.2
+      - 1.4
+      - 1.2
+    - id: sword.dash_slash
+      owner: sword
+      damage: 20
+      reach: 4
+      duration: 0.18
+      knockback: 4
+      range: 0
+      interval: 0
+      radius: 0
+      startup: 0
+      active: 0.18
+      cancelAt: 0
+      speed: 0
+      heavy: 1
+      box:
+      - -0.3
+      - 0.2
+      - 1.3
+      - 1.1
+    - id: smoke.bolt
+      owner: smoke
+      damage: 14
+      reach: 0
+      duration: 0.3
+      knockback: 2
+      range: 7
+      interval: 0.45
+      radius: 0
+      startup: 0.1
+      active: 0
+      cancelAt: 0
+      speed: 14
+      heavy: 0
+      box: []
+    - id: guns.shot
+      owner: guns
+      damage: 14
+      reach: 0
+      duration: 0
+      knockback: 1.5
+      range: 12
+      interval: 0.2
+      radius: 0
+      startup: 0
+      active: 0
+      cancelAt: 0
+      speed: 30
+      heavy: 0
+      box: []
+    - id: guns.grenade
+      owner: guns
+      damage: 40
+      reach: 0
+      duration: 0
+      knockback: 6
+      range: 0
+      interval: 0
+      radius: 2.5
+      startup: 0
+      active: 0
+      cancelAt: 0
+      speed: 0
+      heavy: 1
+      box: []
+    - id: giant.smash
+      owner: giant
+      damage: 30
+      reach: 2.2
+      duration: 0.8
+      knockback: 6
+      range: 0
+      interval: 0
+      radius: 0
+      startup: 0.45
+      active: 0.1
+      cancelAt: 0.7
+      speed: 0
+      heavy: 1
+      box:
+      - 0.3
+      - 0
+      - 1.9
+      - 2.4
+    sword:
+      dashDistance: 4
+      dashSeconds: 0.18
+      dashCooldown: 0.8
+      comboResetSeconds: 0.5
+    smoke:
+      maxCharges: 3
+      phaseChargeCost: 1
+      chargeRegenSeconds: 5
+      phaseInvulnerableSeconds: 1
+      phaseCooldown: 4
+      hoverMaxSeconds: 1.5
+    guns:
+      magazine: 6
+      reloadSeconds: 1.2
+      grenadeFuseSeconds: 1
+      grenadeCooldown: 8
+      grenadeThrowVelocity:
+      - 6
+      - 8
+    giant:
+      guardMax: 100
+      guardRefillPerSecond: 20
+      blockDamageReduction: 0.8
+      blockSpeedMultiplier: 0.5
+      guardBreakStunSeconds: 1.5
+      parryWindowSeconds: 0.15
+      parryEnemyStunSeconds: 2
+      parryBossStaggerSeconds: 0.6
+    enemies:
+    - id: enemy_swordsman
+      displayName: Scout Swordsman
+      rig: enemy_swordsman
+      hp: 40
+      speed: 4.5
+      sight: 7
+      loseSight: 10
+      attackDamage: 12
+      reach: 1.4
+      windupSeconds: 0.4
+      keepDistanceMin: 0
+      keepDistanceMax: 0
+      arrowDamage: 0
+      arrowSpeed: 0
+      drawTelegraphSeconds: 0
+      shotCooldown: 0
+      dropScrollChance: 0.12
+      dropOrbChance: 0.08
+    - id: enemy_archer
+      displayName: Trainee Archer
+      rig: enemy_archer
+      hp: 30
+      speed: 0
+      sight: 0
+      loseSight: 0
+      attackDamage: 0
+      reach: 0
+      windupSeconds: 0
+      keepDistanceMin: 6
+      keepDistanceMax: 9
+      arrowDamage: 10
+      arrowSpeed: 11
+      drawTelegraphSeconds: 0.6
+      shotCooldown: 2
+      dropScrollChance: 0.12
+      dropOrbChance: 0.08
+    boss:
+      id: boss_finest_ninja
+      displayName: The Lord's Finest Ninja
+      rig: boss_finest_ninja
+      hp: 600
+      phaseCount: 4
+      phaseHp: 150
+      transitionInvulnerableSeconds: 1
+      telegraphMinSeconds: 0.5
+      attackRecoverMinSeconds: 0.6
+    movement:
+      coyoteSeconds: 0.1
+      jumpBufferSeconds: 0.12
+      referenceJumpHeight: 3.5
+      jumpApexSeconds: 0.42
+      fallGravityMultiplier: 1.6
+      maxFallSpeed: 20
+      jumpCutMultiplier: 0.5
+      groundAcceleration: 90
+      groundDeceleration: 110
+      airAcceleration: 55
+      wallSlideSpeed: 2.5
+      wallJumpPushSpeed: 7
+      wallJumpLockSeconds: 0.15
+      hoverFallSpeed: 0.6
+      dropThroughSeconds: 0.3
+      knockbackLockSeconds: 0.2
+    hazards:
+      spikeDamage: 20
+      spikeKnockback: 7
+      bridgeCollapseDelaySeconds: 0.6
+      bridgeReturnSeconds: 4
+      logDamage: 15
+      logKnockback: 6
+    lifeSwap:
+      slowMotionTimeScale: 0.25
+      slowMotionRealSeconds: 0.8
+      nextNinjaInvulnerableSeconds: 1.5
+      missionFailedRealSeconds: 2.5
+    pits:
+      damagePercentOfMaxHp: 0.15
+      invulnerableSeconds: 0.5
+    pickups:
+      healthScrollHeal: 30
+      scrollsPerLevelMin: 2
+      scrollsPerLevelMax: 4
+      orbsPerLevelMin: 2
+      orbsPerLevelMax: 4
+    checkpointsPerLevel: 3
+    feel:
+      hitstopLightSeconds: 0.06
+      hitstopHeavySeconds: 0.1
+      hitInvulnerableSeconds: 0.6
+      enemyTelegraphMinSeconds: 0.35
+      bossTelegraphMinSeconds: 0.5
+      shakeHeavyAmplitude: 0.25
+      shakeHeavySeconds: 0.2
+    camera:
+      orthographicSize: 6
+      lookAhead: 2
+      followSeconds: 0.18
+      deadZoneY: 1.2

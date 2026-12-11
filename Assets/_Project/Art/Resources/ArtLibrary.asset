@@ -1,0 +1,359 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7391be3805f96f479edee2dc2b4685a, type: 3}
+  m_Name: ArtLibrary
+  m_EditorClassIdentifier: FourShadows.Runtime::FourShadows.VFX.ArtLibrary
+  sprites:
+  - id: L1_archer_watch_platform
+    sprite: {fileID: 21300000, guid: 03a73ad000437584ea8f3932f2d6ef2b, type: 3}
+  - id: L1_arena_gate_closed
+    sprite: {fileID: 21300000, guid: b1ada8638f6cab643ba1836f5a6ef6d5, type: 3}
+  - id: L1_arena_gate_open
+    sprite: {fileID: 21300000, guid: ef3d6cd0eda64b94b9871ebe723fda94, type: 3}
+  - id: L1_bamboo_large
+    sprite: {fileID: 21300000, guid: 44f48a3218b7ea249a7fafb78a0104c6, type: 3}
+  - id: L1_bamboo_medium
+    sprite: {fileID: 21300000, guid: 96a54ce500a70ad4ba149eab2a2dc95a, type: 3}
+  - id: L1_bamboo_small
+    sprite: {fileID: 21300000, guid: a5e297bc419bb7b4aab3e21e0d248d3a, type: 3}
+  - id: L1_bamboo_spikes
+    sprite: {fileID: 21300000, guid: 3ceccab260d57fe4fbcb1ad0b178b9ec, type: 3}
+  - id: L1_bg_far
+    sprite: {fileID: 21300000, guid: 6f361eaccdbb5ba40b281f671abacd13, type: 3}
+  - id: L1_bg_mid
+    sprite: {fileID: 21300000, guid: 7f585301af6297944aac02a4c40f6944, type: 3}
+  - id: L1_bg_near
+    sprite: {fileID: 21300000, guid: dad460c091e31d84aae3c10ef9f7ac8b, type: 3}
+  - id: L1_bg_sky
+    sprite: {fileID: 21300000, guid: d3417d215df103f419b8efc648813bf3, type: 3}
+  - id: L1_bridge_plank
+    sprite: {fileID: 21300000, guid: fece77c7450963c4480bccc91e7674e0, type: 3}
+  - id: L1_bridge_plank_debris_1
+    sprite: {fileID: 21300000, guid: 8dc282589fa4d814bafccf08129714aa, type: 3}
+  - id: L1_bridge_plank_debris_2
+    sprite: {fileID: 21300000, guid: 51e643d66dda6bd498c350daf1e8c9b5, type: 3}
+  - id: L1_bridge_plank_debris_3
+    sprite: {fileID: 21300000, guid: 711dfa6607590e7419cea4f53db0b782, type: 3}
+  - id: L1_checkpoint_lantern_lit
+    sprite: {fileID: 21300000, guid: 0cb58e30dc7f6ae43a7c420a9facbf25, type: 3}
+  - id: L1_checkpoint_lantern_unlit
+    sprite: {fileID: 21300000, guid: abeb75f78c01d7d42b668b474fad27d9, type: 3}
+  - id: L1_edgecaps_0
+    sprite: {fileID: 21300000, guid: ead565b0ae31f8a478ae0f7b51f3c0a8, type: 3}
+  - id: L1_edgecaps_1
+    sprite: {fileID: 21300000, guid: b508e85f1da399c428bf7dde98f657ef, type: 3}
+  - id: L1_edgecaps_2
+    sprite: {fileID: 21300000, guid: b7072c31b3fa0864eb0ab583ff0b0a56, type: 3}
+  - id: L1_edgecaps_3
+    sprite: {fileID: 21300000, guid: 1a924d33a139ae243b50de7314ff78f4, type: 3}
+  - id: L1_fg
+    sprite: {fileID: 21300000, guid: 23b05ef65d8ae0542a260065d8e59380, type: 3}
+  - id: L1_pickup_glow_orb
+    sprite: {fileID: 21300000, guid: feb0bee2c4c047746b916357a269f854, type: 3}
+  - id: L1_pickup_glow_scroll
+    sprite: {fileID: 21300000, guid: 6a30f5cb837cdef49a6a448a9828f143, type: 3}
+  - id: L1_pickup_orb
+    sprite: {fileID: 21300000, guid: 457938e31c6d01c4392a862982fc740a, type: 3}
+  - id: L1_pickup_scroll
+    sprite: {fileID: 21300000, guid: 8249f98a11425be4a9f843f3d89fa268, type: 3}
+  - id: L1_raft_platform
+    sprite: {fileID: 21300000, guid: 2f14454019085bf479f4ff50d6e735a4, type: 3}
+  - id: L1_rock_1
+    sprite: {fileID: 21300000, guid: 1ecaae896d11d884d96d78c2ea50eadf, type: 3}
+  - id: L1_rock_2
+    sprite: {fileID: 21300000, guid: 0f64bf6c7c6edcd4fa30f8506bdc1e3d, type: 3}
+  - id: L1_rope_post
+    sprite: {fileID: 21300000, guid: 56dd98c3a7e48f049b4dd7e3b2f22c38, type: 3}
+  - id: L1_signpost
+    sprite: {fileID: 21300000, guid: ef720b857a508b245a7fd92e219a940a, type: 3}
+  - id: L1_swinging_log
+    sprite: {fileID: 21300000, guid: c42e60aa5393bec429816fbeada9f8d0, type: 3}
+  - id: L1_tileset_tile_00
+    sprite: {fileID: 21300000, guid: d2722fbe027230342a7653b4a07bc4b3, type: 3}
+  - id: L1_tileset_tile_01
+    sprite: {fileID: 21300000, guid: 8308f083c5ef55844be90cd2b9b5fd9f, type: 3}
+  - id: L1_tileset_tile_02
+    sprite: {fileID: 21300000, guid: 9f59e90ba5a73a94c90d9643cffa3ccb, type: 3}
+  - id: L1_tileset_tile_03
+    sprite: {fileID: 21300000, guid: 0a857afaae2aca84bbcac41b5d36221b, type: 3}
+  - id: L1_tileset_tile_04
+    sprite: {fileID: 21300000, guid: e4af0a6ad6e381f49918bebb6bcccecf, type: 3}
+  - id: L1_tileset_tile_05
+    sprite: {fileID: 21300000, guid: 07cbf7a3412fa334d9f12cbe6bede383, type: 3}
+  - id: L1_tileset_tile_06
+    sprite: {fileID: 21300000, guid: 291c91121ea655c4199ea1b2ee59bc9a, type: 3}
+  - id: L1_tileset_tile_07
+    sprite: {fileID: 21300000, guid: 982b1124aed4d3f4da2eb5b752842fc4, type: 3}
+  - id: L1_tileset_tile_08
+    sprite: {fileID: 21300000, guid: 45ee2af424e139044b4321fd5ecd7af3, type: 3}
+  - id: L1_tileset_tile_09
+    sprite: {fileID: 21300000, guid: 32ccddfa0dec6744d8a3de432d3aa1e9, type: 3}
+  - id: L1_tileset_tile_10
+    sprite: {fileID: 21300000, guid: 81f4927fea6d53d4caa22093ea29b522, type: 3}
+  - id: L1_tileset_tile_11
+    sprite: {fileID: 21300000, guid: f03606781e5b5aa42bb0129ff8cf0058, type: 3}
+  - id: L1_tileset_tile_12
+    sprite: {fileID: 21300000, guid: fd9d088a2f9110c47a66ee356ef7bf4b, type: 3}
+  - id: L1_tileset_tile_13
+    sprite: {fileID: 21300000, guid: a6720510e3a2d6f4283e98dae93a212c, type: 3}
+  - id: L1_tileset_tile_14
+    sprite: {fileID: 21300000, guid: 3a7da4d92c06bac428da94be0a453f30, type: 3}
+  - id: L1_tileset_tile_15
+    sprite: {fileID: 21300000, guid: cae9a61e0e75ff849b0336aca679049d, type: 3}
+  - id: L1_tileset_tile_16
+    sprite: {fileID: 21300000, guid: 3a15e118d5201a34196a44a144bca4c7, type: 3}
+  - id: L1_tileset_tile_17
+    sprite: {fileID: 21300000, guid: be769247803f28a449b05f275b123a10, type: 3}
+  - id: L1_tileset_tile_18
+    sprite: {fileID: 21300000, guid: 968b4094e7632f648af251afe3b78c88, type: 3}
+  - id: L1_tileset_tile_19
+    sprite: {fileID: 21300000, guid: a2d18277d07e7ca40bf8c5665b44d7d3, type: 3}
+  - id: L1_tileset_tile_20
+    sprite: {fileID: 21300000, guid: 274c774a5ee16674fa8fa2fefe982769, type: 3}
+  - id: L1_tileset_tile_21
+    sprite: {fileID: 21300000, guid: 68fd8ed0e4238bd499485c0887c07059, type: 3}
+  - id: L1_tileset_tile_22
+    sprite: {fileID: 21300000, guid: 5cbd39a1a5a0afb458bde3e7737986b5, type: 3}
+  - id: L1_tileset_tile_23
+    sprite: {fileID: 21300000, guid: 33241229142520e4b8f321d972c5a6b4, type: 3}
+  - id: L1_torii_gate
+    sprite: {fileID: 21300000, guid: d7b992255d7aba74091d6d4ade1c7628, type: 3}
+  - id: L1_training_dummy
+    sprite: {fileID: 21300000, guid: b7c3ef3ea85e7e1439d0184ef07c6c86, type: 3}
+  - id: L2_keyart_1920x1080
+    sprite: {fileID: 21300000, guid: e9fd4408b22d6ca418cd557ad1b4be6b, type: 3}
+  - id: L3_keyart_1920x1080
+    sprite: {fileID: 21300000, guid: fb94080760a27144bacbab7ca0bc6d95, type: 3}
+  - id: L4_keyart_1920x1080
+    sprite: {fileID: 21300000, guid: a203c66614dafde46ba81c468f33b148, type: 3}
+  - id: cutscene_opening_01_bg
+    sprite: {fileID: 21300000, guid: 6c9f51000f5891a409434eb93e06973c, type: 3}
+  - id: cutscene_opening_01_chars
+    sprite: {fileID: 21300000, guid: 7a16d039cfb6b45438b245af95279f06, type: 3}
+  - id: cutscene_opening_01_fg
+    sprite: {fileID: 21300000, guid: 46077f1a38c30a7428fbbac5c5711baa, type: 3}
+  - id: cutscene_opening_02_bg
+    sprite: {fileID: 21300000, guid: 8b530a53da5a8b0458a9fe94287ee251, type: 3}
+  - id: cutscene_opening_02_chars
+    sprite: {fileID: 21300000, guid: 335d677c11ec6b743b67814498e67988, type: 3}
+  - id: cutscene_opening_02_fg
+    sprite: {fileID: 21300000, guid: 32c8d74fcfa2ded479366ce84aaa0ca1, type: 3}
+  - id: cutscene_opening_03_bg
+    sprite: {fileID: 21300000, guid: 76d27ce9460a5434ea7e250ffe418004, type: 3}
+  - id: cutscene_opening_03_chars
+    sprite: {fileID: 21300000, guid: b4de306342091394e85ed89d7b45d262, type: 3}
+  - id: cutscene_opening_03_fg
+    sprite: {fileID: 21300000, guid: 89424c1ef06d5be44b10e1a3776096a4, type: 3}
+  - id: cutscene_opening_04_bg
+    sprite: {fileID: 21300000, guid: 21bfa5ccc56f10b45bfc835c11ab3d0f, type: 3}
+  - id: cutscene_opening_04_chars
+    sprite: {fileID: 21300000, guid: acee7146ac3cca448a56a7135cefc734, type: 3}
+  - id: cutscene_opening_04_fg
+    sprite: {fileID: 21300000, guid: f5c65f53bef30854199545ffe4e70598, type: 3}
+  - id: cutscene_opening_05_bg
+    sprite: {fileID: 21300000, guid: 1436a8e9d4e5686408f3f2dd4a6a3aaa, type: 3}
+  - id: cutscene_opening_05_chars
+    sprite: {fileID: 21300000, guid: eca473fdc56a43e42bda6be06eacb957, type: 3}
+  - id: cutscene_opening_05_fg
+    sprite: {fileID: 21300000, guid: f9ba5c4ef2d2bb44fb4c75e5884670c5, type: 3}
+  - id: cutscene_opening_06_bg
+    sprite: {fileID: 21300000, guid: 978a1126df44de94d8741a013dd7768e, type: 3}
+  - id: cutscene_opening_06_chars
+    sprite: {fileID: 21300000, guid: 2ac81bc19e56e3a43a1de64517a20f28, type: 3}
+  - id: cutscene_opening_06_fg
+    sprite: {fileID: 21300000, guid: bddb95773b9b9644385f5ec0c49e9e15, type: 3}
+  - id: cutscene_opening_07_bg
+    sprite: {fileID: 21300000, guid: 4cb448ae60f66624fb292bf8675b18bc, type: 3}
+  - id: cutscene_opening_07_chars
+    sprite: {fileID: 21300000, guid: 9ae16cd0f2a011940a0aba09b5d65733, type: 3}
+  - id: cutscene_opening_07_fg
+    sprite: {fileID: 21300000, guid: 22044935030d1914790ec177cd1e0733, type: 3}
+  - id: icon_app
+    sprite: {fileID: 21300000, guid: c71f62131272aeb4a927bb3bfdbdff64, type: 3}
+  - id: icon_audio
+    sprite: {fileID: 21300000, guid: f92102ba3c166d645a25c8642402ca54, type: 3}
+  - id: icon_back
+    sprite: {fileID: 21300000, guid: ff044f86fa745f84e925b741dc1ae256, type: 3}
+  - id: icon_confirm
+    sprite: {fileID: 21300000, guid: 196bc60156c97ad47b479db018ebf6fa, type: 3}
+  - id: icon_controller
+    sprite: {fileID: 21300000, guid: f8efb36d5858c454fa5f57a38c381b78, type: 3}
+  - id: icon_giant_primary
+    sprite: {fileID: 21300000, guid: f5534ef1dbb24264092a1d0fdefc6a16, type: 3}
+  - id: icon_giant_resource
+    sprite: {fileID: 21300000, guid: f79db4f6202197640975ce93d93bc8e1, type: 3}
+  - id: icon_giant_special
+    sprite: {fileID: 21300000, guid: 3ca5a78b6a24bc941aa8d79fbcf9693d, type: 3}
+  - id: icon_guns_primary
+    sprite: {fileID: 21300000, guid: ceaf3934881b87145b161f5d30e46f05, type: 3}
+  - id: icon_guns_resource
+    sprite: {fileID: 21300000, guid: 6549d5f690c970d48a6b26044db97bca, type: 3}
+  - id: icon_guns_special
+    sprite: {fileID: 21300000, guid: 81de1fae6e9442f478e94eee7f10441b, type: 3}
+  - id: icon_keyboard
+    sprite: {fileID: 21300000, guid: 49603b77189fac141b08684e2d26d9fd, type: 3}
+  - id: icon_pickup_orb
+    sprite: {fileID: 21300000, guid: bad2a74580cb13e40bfdf5bff6a783d4, type: 3}
+  - id: icon_pickup_scroll
+    sprite: {fileID: 21300000, guid: 45bc65d6bf827a14d9bdd614db535c46, type: 3}
+  - id: icon_settings
+    sprite: {fileID: 21300000, guid: ace40e44aad52d242b1bfd3f97412d56, type: 3}
+  - id: icon_smoke_primary
+    sprite: {fileID: 21300000, guid: 8e878bea24eb0c44392beb4695464981, type: 3}
+  - id: icon_smoke_resource
+    sprite: {fileID: 21300000, guid: eaaa92e86dd7b4e4db0b6b59a3fdbd9a, type: 3}
+  - id: icon_smoke_special
+    sprite: {fileID: 21300000, guid: f396abe73871e284582cad7b261b65e2, type: 3}
+  - id: icon_squad_fallen
+    sprite: {fileID: 21300000, guid: 2f64946c0233a764984b642924811b18, type: 3}
+  - id: icon_squad_giant
+    sprite: {fileID: 21300000, guid: 33925187437316a4c850b10e0c3f196f, type: 3}
+  - id: icon_squad_guns
+    sprite: {fileID: 21300000, guid: e1708147dca517c4899910bfc6a7b7aa, type: 3}
+  - id: icon_squad_smoke
+    sprite: {fileID: 21300000, guid: e687d9a4fa15b76479c9f439e1e02ba9, type: 3}
+  - id: icon_squad_sword
+    sprite: {fileID: 21300000, guid: 52eb432698cdaab4ea9248ce78084ef3, type: 3}
+  - id: icon_sword_primary
+    sprite: {fileID: 21300000, guid: e40892f097b14cb49a8f28a1ee178544, type: 3}
+  - id: icon_sword_resource
+    sprite: {fileID: 21300000, guid: ceac79da4a46c9c4599d104c8fafe3a6, type: 3}
+  - id: icon_sword_special
+    sprite: {fileID: 21300000, guid: fa560e6833f32e541957f3f077d81c23, type: 3}
+  - id: keyart_cover_a4
+    sprite: {fileID: 21300000, guid: ecc23d86ea1bd074ab2ddeb4e7eb8f8c, type: 3}
+  - id: keyart_main_1920x1080
+    sprite: {fileID: 21300000, guid: 576e112873f028849a13d8ec797006bc, type: 3}
+  - id: logo_ar_dark
+    sprite: {fileID: 21300000, guid: 5e1a761c502572e4dab9b05ccc7007f6, type: 3}
+  - id: logo_ar_light
+    sprite: {fileID: 21300000, guid: cddba09fcec325b408d847067ad3d488, type: 3}
+  - id: logo_dark
+    sprite: {fileID: 21300000, guid: 94d9d319bdb73a746bde2926dbf468ca, type: 3}
+  - id: logo_light
+    sprite: {fileID: 21300000, guid: b0571392fbb438a419b3b36e481943aa, type: 3}
+  - id: portrait_ninja_giant
+    sprite: {fileID: 21300000, guid: bae1662bf76da2145b07d902713f9420, type: 3}
+  - id: portrait_ninja_guns
+    sprite: {fileID: 21300000, guid: 30823d34e40794f4f89c98440baf6157, type: 3}
+  - id: portrait_ninja_smoke
+    sprite: {fileID: 21300000, guid: c8a53a7b871f8814ea440707be4a79ce, type: 3}
+  - id: portrait_ninja_sword
+    sprite: {fileID: 21300000, guid: 82fd522a976118e42b6505cdc488b997, type: 3}
+  - id: rig_boss_finest_ninja
+    sprite: {fileID: 21300000, guid: 0307e4345298ab64c8e1a4d3b7a09d55, type: 3}
+  - id: rig_enemy_archer
+    sprite: {fileID: 21300000, guid: 814ca7b4c844a6b40b06f5f27008d725, type: 3}
+  - id: rig_enemy_swordsman
+    sprite: {fileID: 21300000, guid: 5673221c23362074a9d23ec39285272a, type: 3}
+  - id: rig_ninja_giant
+    sprite: {fileID: 21300000, guid: 6316bae72f3082c43970ebce334bd63a, type: 3}
+  - id: rig_ninja_guns
+    sprite: {fileID: 21300000, guid: 128a5426b3f351044a2e0a3a58bd2df6, type: 3}
+  - id: rig_ninja_smoke
+    sprite: {fileID: 21300000, guid: 32af8d571a0b34d4f99d9850d7555d00, type: 3}
+  - id: rig_ninja_sword
+    sprite: {fileID: 21300000, guid: 9af54b1faa554a543baf21972e6e1437, type: 3}
+  - id: tex_ember
+    sprite: {fileID: 21300000, guid: 2eb3a25695cfb3545a950b1baf32e5a1, type: 3}
+  - id: tex_leaf
+    sprite: {fileID: 21300000, guid: 5cd2e4748138b4a4db912b9343f5d65a, type: 3}
+  - id: tex_ring
+    sprite: {fileID: 21300000, guid: 0115877d1c6c0c64a941ed62d47b8217, type: 3}
+  - id: tex_slash_arc
+    sprite: {fileID: 21300000, guid: 75399b248aaa0604db3be5a12c0dc38b, type: 3}
+  - id: tex_smoke_curl
+    sprite: {fileID: 21300000, guid: df4ad5883e9cb534fb4901aaa179f41e, type: 3}
+  - id: tex_soft_round
+    sprite: {fileID: 21300000, guid: 0c354d293ced3424cab67bcbdd535edc, type: 3}
+  - id: tex_spark
+    sprite: {fileID: 21300000, guid: c7e72ed03538eba4082822d3a3650fba, type: 3}
+  - id: tex_streak
+    sprite: {fileID: 21300000, guid: 051977527779bc9409ed0f7113f6683f, type: 3}
+  - id: ui_button_disabled
+    sprite: {fileID: 21300000, guid: 5a359203b9c66e547b459aca3cfac839, type: 3}
+  - id: ui_button_normal
+    sprite: {fileID: 21300000, guid: 919ee411e8851e345ad88a8a1e0c424e, type: 3}
+  - id: ui_button_pressed
+    sprite: {fileID: 21300000, guid: bb6ecfedf3d1ef9419725b0d74629206, type: 3}
+  - id: ui_button_selected
+    sprite: {fileID: 21300000, guid: e6630811ade168940ab5121273a006cc, type: 3}
+  - id: ui_frame_banner
+    sprite: {fileID: 21300000, guid: e6042413c030ea54a91224ca6c739081, type: 3}
+  - id: ui_frame_panel
+    sprite: {fileID: 21300000, guid: d2868faf2d0ab884aa48b2b6b18e33cd, type: 3}
+  - id: ui_frame_prompt
+    sprite: {fileID: 21300000, guid: 4359abd1c7c084b4394bc7545fbf0f63, type: 3}
+  - id: ui_glyph_key_a
+    sprite: {fileID: 21300000, guid: 000ac3c0fe81b014b8abea565ada6b9d, type: 3}
+  - id: ui_glyph_key_d
+    sprite: {fileID: 21300000, guid: 23653d40f8ea6e54087d0d422e234aa6, type: 3}
+  - id: ui_glyph_key_down
+    sprite: {fileID: 21300000, guid: dea2a039b798ae341afbd9f60f5b22bc, type: 3}
+  - id: ui_glyph_key_esc
+    sprite: {fileID: 21300000, guid: ae2648605ed995b4b9512b3516e8b2c5, type: 3}
+  - id: ui_glyph_key_j
+    sprite: {fileID: 21300000, guid: 3af3ceedbee96d04eb70f974ec7b2555, type: 3}
+  - id: ui_glyph_key_k
+    sprite: {fileID: 21300000, guid: d4d54d86c7261794c8f60e1e00423fc7, type: 3}
+  - id: ui_glyph_key_left
+    sprite: {fileID: 21300000, guid: 7604128761492f144ae127a77443dcce, type: 3}
+  - id: ui_glyph_key_r
+    sprite: {fileID: 21300000, guid: fbf12f9fff714524393cd0793c920683, type: 3}
+  - id: ui_glyph_key_right
+    sprite: {fileID: 21300000, guid: 7362f9398d9e964448b386c4f739ec61, type: 3}
+  - id: ui_glyph_key_space
+    sprite: {fileID: 21300000, guid: d101f2f787cdaf14c9c886b3198b864a, type: 3}
+  - id: ui_glyph_mouse_left
+    sprite: {fileID: 21300000, guid: b1566c812bcd2644e8de3565b6b8ee7c, type: 3}
+  - id: ui_glyph_mouse_right
+    sprite: {fileID: 21300000, guid: 3820df0a2fd93744fa45f6ea9d1035d1, type: 3}
+  - id: ui_glyph_pad_a
+    sprite: {fileID: 21300000, guid: 1131d9daebe4a0a459992709e776cb53, type: 3}
+  - id: ui_glyph_pad_b
+    sprite: {fileID: 21300000, guid: 8dfad65fedf28c44cb483a9ba2e02722, type: 3}
+  - id: ui_glyph_pad_ls
+    sprite: {fileID: 21300000, guid: b2c7d67b1558fb84b97ec269fb959a1e, type: 3}
+  - id: ui_glyph_pad_rb
+    sprite: {fileID: 21300000, guid: d2b5af05053287049b02f23bd3ab1f75, type: 3}
+  - id: ui_glyph_pad_start
+    sprite: {fileID: 21300000, guid: fff9a075c7aed014cafa3c3f6911bed5, type: 3}
+  - id: ui_glyph_pad_x
+    sprite: {fileID: 21300000, guid: 9b245e4f00a0f91449f82de200aa2526, type: 3}
+  - id: ui_glyph_pad_y
+    sprite: {fileID: 21300000, guid: bc620947ddb173c4ea70cf5d0fb159cb, type: 3}
+  - id: ui_hud_bar_fill
+    sprite: {fileID: 21300000, guid: dc572467f8dd5624cac359bd65f4d3e3, type: 3}
+  - id: ui_hud_bar_frame
+    sprite: {fileID: 21300000, guid: 3a7942b94c42cd94186a125ce8102eb7, type: 3}
+  - id: ui_hud_boss_divider
+    sprite: {fileID: 21300000, guid: 1ecd158cd05688c4695083052faf86ff, type: 3}
+  - id: ui_hud_boss_frame
+    sprite: {fileID: 21300000, guid: 17cca21feec81de4a8e94cae8b71783f, type: 3}
+  - id: ui_hud_pip_off
+    sprite: {fileID: 21300000, guid: b2c77cd4b0b877540be3ede022b58c2c, type: 3}
+  - id: ui_hud_pip_on
+    sprite: {fileID: 21300000, guid: 38d352d31ec9b6242a25c3653f96ce19, type: 3}
+  - id: ui_hud_ring_fill
+    sprite: {fileID: 21300000, guid: 476e284095ed44f4ebe231e07638e724, type: 3}
+  - id: ui_hud_ring_track
+    sprite: {fileID: 21300000, guid: 770835cff4d86b844bf5eaa29745b00b, type: 3}
+  - id: ui_stamp_fallen
+    sprite: {fileID: 21300000, guid: 93313fda4f78e7945a056839bb9fed56, type: 3}
+  - id: ui_ui_slider
+    sprite: {fileID: 21300000, guid: 562d951730fc96d4c9a9d1adda72164e, type: 3}
+  - id: ui_ui_slider_knob
+    sprite: {fileID: 21300000, guid: f86e7b0ac4ba2d541b889e5a3f5bdccf, type: 3}
+  - id: ui_ui_toggle_off
+    sprite: {fileID: 21300000, guid: 7d2c7dd1c048bb3408b40a9832f884e1, type: 3}
+  - id: ui_ui_toggle_on
+    sprite: {fileID: 21300000, guid: 76231a87cd30c8749a08eeea3070b4ab, type: 3}
